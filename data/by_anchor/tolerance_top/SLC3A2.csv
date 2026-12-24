@@ -1,0 +1,21 @@
+anchor,loss_is_ferroptosis,gene,end,rho,rank,p_fwer,rho_rank_first,rank_rank_first,p_fwer_rank_first,weakest_variant,rho_weakest,p_weakest,worst_rank,worst_rank_variant,n_variants,n_variants_p05_same_sign,holds_all_variants,n_variants_same_sign,n_variants_500,n_variants_500_p05_same_sign,holds_all_variants_500,n_lineages,n_lineages_same_sign,n_lineages_p05_same_sign,rho_pns,p_pns,reverse_rank,reverse_n_genes
+SLC3A2,annotated suppressor,SLC16A10,resistant,-0.2054,1,9.999e-05,-0.1967,1,9.999e-05,stranded_only,-0.1542,0.00121,161,ky_screened,23,23,True,23,21,21,True,18,15,5,0.03677,0.8218,4,17085
+SLC3A2,annotated suppressor,SLC35G1,resistant,-0.1531,2,0.0036,-0.1569,2,0.0015,ky_screened,-0.09868,0.1306,1600,ky_screened,23,22,False,23,21,21,True,18,16,2,-0.1857,0.2512,5,17085
+SLC3A2,annotated suppressor,PIK3R2,resistant,-0.153,3,0.0037,-0.1485,7,0.008999,without_top20_influential,-0.1115,0.0002179,211,unstranded_only,23,23,True,23,21,21,True,18,17,4,-0.01576,0.9231,5,17085
+SLC3A2,annotated suppressor,ACTR3B,resistant,-0.1476,4,0.007199,-0.1514,5,0.005399,without_top20_influential,-0.1095,0.0002829,600,ky_screened,21,21,True,21,19,19,True,18,18,4,-0.05009,0.7589,25,17085
+SLC3A2,annotated suppressor,B4GAT1,resistant,-0.1453,5,0.0112,-0.1534,4,0.0039,ky_screened,-0.0906,0.1653,1941,ky_screened,23,22,False,23,21,21,True,18,16,3,0.1041,0.5226,8,17085
+SLC3A2,annotated suppressor,PPT2,resistant,-0.1398,6,0.0281,-0.1405,14,0.0285,without_top20_influential,-0.09904,0.001027,932,ky_screened,23,22,False,23,21,21,True,,,,,,14,17085
+SLC3A2,annotated suppressor,POLR3B,resistant,-0.1394,7,0.0294,-0.1364,19,0.05299,without_top20_influential,-0.09709,0.001289,1356,ky_screened,23,22,False,23,21,21,True,,,,,,1,17085
+SLC3A2,annotated suppressor,LRP4,resistant,-0.1355,8,0.05189,-0.1401,15,0.0302,without_top20_influential,-0.09272,0.002122,264,ky_screened,23,23,True,23,21,21,True,,,,,,7,17085
+SLC3A2,annotated suppressor,SALL2,resistant,-0.1346,9,0.05969,-0.1378,17,0.0433,stranded_only,-0.07485,0.1177,2787,ky_screened,23,21,False,23,21,21,True,,,,,,45,17085
+SLC3A2,annotated suppressor,MYH10,resistant,-0.1341,10,0.06389,-0.1487,6,0.008799,without_top20_influential,-0.09351,0.001941,445,ky_screened,23,23,True,23,21,21,True,,,,,,23,17085
+SLC3A2,annotated suppressor,CATSPER1,sensitive,0.1401,1,0.0277,0.1191,9,0.4375,without_top20_influential,0.09628,0.001417,286,ky_screened,23,23,True,23,21,21,True,18,13,5,-0.04245,0.7948,52,17085
+SLC3A2,annotated suppressor,MGLL,sensitive,0.1369,2,0.0421,0.14,2,0.031,ky_screened,0.07514,0.2502,1906,ky_screened,23,22,False,23,21,21,True,18,15,3,-0.2081,0.1976,19,17085
+SLC3A2,annotated suppressor,KLF6,sensitive,0.1368,3,0.0433,0.1268,5,0.1964,without_top20_influential,0.09481,0.001677,55,without_top20_influential,23,23,True,23,21,21,True,18,14,3,0.09906,0.5431,19,17085
+SLC3A2,annotated suppressor,EREG,sensitive,0.1322,4,0.08299,0.1096,21,0.804,stranded_only,0.08337,0.08135,285,stranded_only,23,22,False,23,21,21,True,18,13,3,0.0764,0.6394,26,17085
+SLC3A2,annotated suppressor,TNF,sensitive,0.1309,5,0.1011,0.1242,7,0.2604,stranded_only,0.05866,0.2205,838,stranded_only,23,22,False,23,21,21,True,18,14,4,-0.06234,0.7024,14,17085
+SLC3A2,annotated suppressor,CSF2,sensitive,0.1274,6,0.1518,0.1162,11,0.5509,without_top20_influential,0.0863,0.004249,149,stranded_only,23,23,True,23,21,21,True,,,,,,68,17085
+SLC3A2,annotated suppressor,UNC13D,sensitive,0.1262,7,0.176,0.1506,1,0.006099,without_top20_influential,0.08247,0.006302,58,without_top20_influential,23,23,True,23,21,21,True,,,,,,34,17085
+SLC3A2,annotated suppressor,TGFA,sensitive,0.1251,8,0.2041,0.1269,4,0.1923,without_top20_influential,0.0777,0.01007,100,without_top20_influential,23,23,True,23,21,21,True,,,,,,39,17085
+SLC3A2,annotated suppressor,ZNF860,sensitive,0.1216,9,0.2972,0.1253,6,0.2333,stranded_only,-0.003985,0.9337,5615,stranded_only,23,22,False,22,21,21,True,,,,,,20,17085
+SLC3A2,annotated suppressor,PDGFB,sensitive,0.1184,10,0.4036,0.1035,35,0.9473,stranded_only,0.07616,0.1115,385,stranded_only,23,22,False,23,21,21,True,,,,,,36,17085

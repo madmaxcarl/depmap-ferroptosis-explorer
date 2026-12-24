@@ -1,0 +1,21 @@
+anchor,loss_is_ferroptosis,gene,end,rho,rank,p_fwer,rho_rank_first,rank_rank_first,p_fwer_rank_first,weakest_variant,rho_weakest,p_weakest,worst_rank,worst_rank_variant,n_variants,n_variants_p05_same_sign,holds_all_variants,n_variants_same_sign,n_variants_500,n_variants_500_p05_same_sign,holds_all_variants_500,n_lineages,n_lineages_same_sign,n_lineages_p05_same_sign,rho_pns,p_pns,reverse_rank,reverse_n_genes
+HMGCR,annotated suppressor,GJA1,resistant,-0.1931,1,9.999e-05,-0.2008,1,9.999e-05,unstranded_only,-0.1107,0.004553,60,unstranded_only,23,23,True,23,21,21,True,18,16,6,-0.03312,0.8392,32,17085
+HMGCR,annotated suppressor,COL1A1,resistant,-0.1445,2,0.0146,-0.1448,2,0.0177,ky_screened,-0.02586,0.6927,6604,ky_screened,23,21,False,23,21,20,False,18,16,3,-0.08987,0.5813,19,17085
+HMGCR,annotated suppressor,ECM2,resistant,-0.1408,3,0.0265,-0.1278,8,0.1822,ky_screened,-0.0247,0.7059,6685,ky_screened,23,21,False,23,21,20,False,18,13,6,0.05267,0.7469,6,17085
+HMGCR,annotated suppressor,PROC,resistant,-0.1379,4,0.0398,-0.1306,7,0.1259,ky_screened,-0.08065,0.2171,2898,ky_screened,23,22,False,23,21,21,True,18,16,2,-0.08488,0.6025,4,17085
+HMGCR,annotated suppressor,CXCL12,resistant,-0.1372,5,0.0432,-0.1207,12,0.3872,ky_screened,-0.03009,0.6456,6281,ky_screened,23,21,False,23,21,20,False,18,15,3,-0.1255,0.4403,4,17085
+HMGCR,annotated suppressor,PGRMC1,resistant,-0.133,6,0.07799,-0.1425,3,0.0266,without_top20_influential,-0.09119,0.002513,365,stranded_only,23,23,True,23,21,21,True,,,,,,6,17085
+HMGCR,annotated suppressor,LRIG3,resistant,-0.1321,7,0.08789,-0.1351,4,0.07009,without_top20_influential,-0.08899,0.003193,177,ky_screened,23,23,True,23,21,21,True,,,,,,2,17085
+HMGCR,annotated suppressor,PALMD,resistant,-0.1293,8,0.1251,-0.1145,21,0.6285,without_top20_influential,-0.08513,0.0048,132,ky_screened,23,23,True,23,21,21,True,,,,,,6,17085
+HMGCR,annotated suppressor,BCL11B,resistant,-0.128,9,0.1487,-0.1324,6,0.1003,without_top20_influential,-0.0874,0.003784,236,stranded_only,23,23,True,23,21,21,True,,,,,,25,17085
+HMGCR,annotated suppressor,GREM1,resistant,-0.1208,10,0.3366,-0.1175,17,0.509,unstranded_only,-0.004589,0.9067,5710,unstranded_only,23,21,False,23,21,20,False,,,,,,12,17085
+HMGCR,annotated suppressor,SLC35F6,sensitive,0.129,1,0.1309,0.1294,2,0.1474,without_top20_influential,0.08747,0.003756,386,ky_screened,23,23,True,23,21,21,True,18,15,2,0.2651,0.09829,20,17085
+HMGCR,annotated suppressor,SPIRE1,sensitive,0.1261,2,0.1884,0.1159,6,0.5737,ky_screened,0.02181,0.7388,5372,ky_screened,23,22,False,23,21,21,True,18,16,4,0.23,0.1533,6,17085
+HMGCR,annotated suppressor,PTPRJ,sensitive,0.1258,3,0.1943,0.1385,1,0.0446,without_top20_influential,0.08413,0.005321,130,stranded_only,23,23,True,23,21,21,True,18,17,1,0.0137,0.9332,31,17085
+HMGCR,annotated suppressor,MAP2K4,sensitive,0.1232,4,0.2607,0.1088,16,0.8272,stranded_only,0.03659,0.445,4444,stranded_only,23,22,False,23,21,21,True,18,15,1,0.1779,0.2722,28,17085
+HMGCR,annotated suppressor,STAM,sensitive,0.1232,5,0.2623,0.1129,8,0.6829,stranded_only,0.07334,0.1254,1564,stranded_only,23,22,False,23,21,21,True,18,15,2,0.02889,0.8595,9,17085
+HMGCR,annotated suppressor,B4GALT6,sensitive,0.1222,6,0.2919,0.1061,22,0.9014,without_top20_influential,0.08157,0.006894,1505,ky_screened,23,22,False,23,21,21,True,,,,,,24,17085
+HMGCR,annotated suppressor,HPS5,sensitive,0.1207,7,0.3407,0.1123,9,0.7086,without_top20_influential,0.08018,0.007914,661,ky_screened,23,23,True,23,21,21,True,,,,,,11,17085
+HMGCR,annotated suppressor,ABL2,sensitive,0.1201,8,0.3585,0.1117,11,0.7329,without_top20_influential,0.07748,0.01029,855,stranded_only,23,22,False,23,21,21,True,,,,,,53,17085
+HMGCR,annotated suppressor,SNX8,sensitive,0.1194,9,0.3847,0.1172,3,0.5219,without_top20_influential,0.07423,0.01396,793,ky_screened,23,22,False,23,21,21,True,,,,,,27,17085
+HMGCR,annotated suppressor,MGAT5B,sensitive,0.1175,10,0.454,0.1006,35,0.9817,without_top20_influential,0.07204,0.01706,1093,stranded_only,23,22,False,23,21,21,True,,,,,,19,17085

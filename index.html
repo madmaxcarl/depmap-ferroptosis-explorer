@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ferroptosis dependencies, DepMap</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top">
+  <div class="bar">
+    <a class="title" href="#/">Ferroptosis dependencies, DepMap</a>
+    <div class="search" role="search">
+      <label class="sr" for="q">Search a gene symbol, target or cell line</label>
+      <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="gene symbol, target or cell line"
+             role="combobox" aria-expanded="false" aria-controls="qlist" aria-autocomplete="list">
+      <ul id="qlist" role="listbox" hidden></ul>
+    </div>
+    <nav aria-label="Views">
+      <a href="#/" data-view="targets">Targets</a>
+      <a href="#/drugs" data-view="drugs">Drug response</a>
+      <a href="#/gja1" data-view="gja1">GJA1</a>
+      <a href="#/about" data-view="about">About / data</a>
+    </nav>
+  </div>
+  <p class="conv">rho = Spearman within lineage. Negative = mRNA higher in the less dependent (or less drug-sensitive) lines.</p>
+</header>
+<p id="note" class="na" hidden>This page reads its data over http. Start it with explorer.bat (or explorer.sh) in the repository folder.</p>
+<main id="view" tabindex="-1"><p class="loading">loading</p></main>
+<div id="tip" role="status" aria-live="polite" hidden></div>
+<noscript><p class="na">This page needs JavaScript. The data are plain text files under data/; start at llms.txt or data/README.md.</p></noscript>
+<script src="app/csv.js"></script>
+<script src="app/format.js"></script>
+<script src="app/help.js"></script>
+<script src="app/render.js"></script>
+<script src="app/data.js"></script>
+<script src="app/views.js"></script>
+<script src="app/main.js"></script>
+</body>
+</html>

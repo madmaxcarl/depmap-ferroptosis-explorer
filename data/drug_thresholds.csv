@@ -1,0 +1,11 @@
+drug,kind,threshold,n_rows_pass,source
+RSL3,expression,0.1638,44,data/tables/ctrp_expression.csv
+ML210,expression,0.1699,46,data/tables/ctrp_expression.csv
+ML162,expression,0.1657,74,data/tables/ctrp_expression.csv
+erastin,expression,0.1658,68,data/tables/ctrp_expression.csv
+GPX4I,expression,0.1643,64,data/tables/ctrp_expression.csv
+RSL3,dependency,0.1926,7,data/tables/ctrp_dependency.csv
+ML210,dependency,0.2103,7,data/tables/ctrp_dependency.csv
+ML162,dependency,0.2035,6,data/tables/ctrp_dependency.csv
+erastin,dependency,,0,data/tables/ctrp_dependency.csv
+GPX4I,dependency,0.1919,7,data/tables/ctrp_dependency.csv

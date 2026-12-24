@@ -1,0 +1,21 @@
+anchor,loss_is_ferroptosis,gene,end,rho,rank,p_fwer,rho_rank_first,rank_rank_first,p_fwer_rank_first,weakest_variant,rho_weakest,p_weakest,worst_rank,worst_rank_variant,n_variants,n_variants_p05_same_sign,holds_all_variants,n_variants_same_sign,n_variants_500,n_variants_500_p05_same_sign,holds_all_variants_500,n_lineages,n_lineages_same_sign,n_lineages_p05_same_sign,rho_pns,p_pns,reverse_rank,reverse_n_genes
+GSTP1,annotated suppressor,GTF2IRD1,resistant,-0.1237,1,0.2302,-0.1464,1,0.0109,partial_copy_number,-0.07185,0.02067,124,ky_screened,23,23,True,23,21,21,True,18,17,6,-0.06529,0.689,15,17085
+GSTP1,annotated suppressor,GTF2IRD2,resistant,-0.1136,2,0.5801,-0.119,2,0.4382,unstranded_only,-0.05201,0.1837,1457,unstranded_only,21,19,False,21,19,18,False,18,15,3,0.007317,0.9643,37,17085
+GSTP1,annotated suppressor,STAC3,resistant,-0.11,3,0.724,-0.1107,4,0.7676,ky_screened,-0.06768,0.3005,3259,ky_screened,23,22,False,23,21,21,True,18,13,2,-0.04371,0.7888,43,17085
+GSTP1,annotated suppressor,KRTAP5-1,resistant,-0.1042,4,0.9021,-0.1035,5,0.945,stranded_only,-0.03171,0.508,2243,stranded_only,23,22,False,23,21,21,True,18,14,2,-0.2042,0.2064,41,17085
+GSTP1,annotated suppressor,PALMD,resistant,-0.1034,5,0.9187,-0.09451,14,0.9986,without_top20_influential,-0.05758,0.0567,418,ky_screened,23,22,False,23,21,20,False,18,15,1,-0.02008,0.9021,40,17085
+GSTP1,annotated suppressor,LFNG,resistant,-0.1013,6,0.9548,-0.09781,10,0.9928,without_top20_influential,-0.05683,0.05998,1180,ky_screened,23,20,False,23,21,19,False,,,,,,45,17085
+GSTP1,annotated suppressor,CD24,resistant,-0.1007,7,0.9612,-0.0984,9,0.9901,without_top20_influential,-0.05427,0.07251,1108,ky_screened,23,21,False,23,21,20,False,,,,,,116,17085
+GSTP1,annotated suppressor,NUPR1,resistant,-0.1001,8,0.9668,-0.1034,6,0.9462,avana_only,-0.05399,0.1287,363,avana_only,23,21,False,23,21,19,False,,,,,,84,17085
+GSTP1,annotated suppressor,KDM5B,resistant,-0.0993,9,0.9755,-0.1025,7,0.9587,without_top20_influential,-0.05849,0.05289,335,stranded_only,23,21,False,23,21,20,False,,,,,,55,17085
+GSTP1,annotated suppressor,MYL11,resistant,-0.09443,10,0.9966,-0.09528,11,0.998,without_top20_influential,-0.0582,0.0541,249,primary_disease,23,20,False,23,21,19,False,,,,,,53,17085
+GSTP1,annotated suppressor,PPP1CA,sensitive,0.1977,1,9.999e-05,0.1978,1,9.999e-05,partial_copy_number,0.1084,0.0004725,55,ky_screened,23,23,True,23,21,21,True,18,17,8,0.4559,0.003112,2,17085
+GSTP1,annotated suppressor,PPP6R3,sensitive,0.1784,2,9.999e-05,0.1754,5,9.999e-05,partial_copy_number,0.09886,0.001435,78,partial_copy_number,23,23,True,23,21,21,True,18,16,7,-0.173,0.2858,1,17085
+GSTP1,annotated suppressor,EIF1AD,sensitive,0.1761,3,9.999e-05,0.1758,4,9.999e-05,partial_target_copy_number,0.125,5.424e-05,52,stranded_only,23,23,True,23,21,21,True,18,15,7,-0.1381,0.3955,2,17085
+GSTP1,annotated suppressor,RPS6KB2,sensitive,0.1732,4,9.999e-05,0.1753,6,9.999e-05,partial_copy_number,0.08352,0.007121,405,partial_copy_number,23,23,True,23,21,21,True,18,17,1,0.1377,0.3968,2,17085
+GSTP1,annotated suppressor,NDUFV1,sensitive,0.1724,5,9.999e-05,0.1796,3,9.999e-05,partial_copy_number,0.08485,0.006259,399,partial_copy_number,23,23,True,23,21,21,True,18,14,6,0.1225,0.4514,2,17085
+GSTP1,annotated suppressor,RELA,sensitive,0.1723,6,9.999e-05,0.1701,8,0.0005,ky_screened,0.08775,0.1791,789,ky_screened,23,22,False,23,21,21,True,,,,,,2,17085
+GSTP1,annotated suppressor,ZNRD2,sensitive,0.17,7,0.0002,0.182,2,9.999e-05,partial_target_copy_number,0.1163,0.0001741,35,partial_copy_number,23,23,True,23,21,21,True,,,,,,2,17085
+GSTP1,annotated suppressor,FADD,sensitive,0.1669,8,0.0002,0.1563,14,0.0021,partial_copy_number,0.1091,0.0004298,306,stranded_only,23,23,True,23,21,21,True,,,,,,4,17085
+GSTP1,annotated suppressor,SF3B2,sensitive,0.1645,9,0.0005999,0.1709,7,0.0005,partial_copy_number,0.08975,0.00382,265,partial_copy_number,23,23,True,23,21,21,True,,,,,,2,17085
+GSTP1,annotated suppressor,KDM2A,sensitive,0.1641,10,0.0005999,0.1581,13,0.0017,ky_screened,0.06904,0.2908,1341,ky_screened,23,22,False,23,21,21,True,,,,,,4,17085

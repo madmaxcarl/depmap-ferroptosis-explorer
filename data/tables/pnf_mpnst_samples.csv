@@ -1,0 +1,30 @@
+dataset,id,line,group,origin,culture,sex,age,primary_or_metastasis,model_subtype_features,has_crispr,nf1_genotype,nf1_damaging,unit,SOX10,S100B,NF1,sox10_high,library_million,pct_genes_zero,zero_percentile,percentile_of_1
+DepMap MPNST,ACH-002065,HS-PSS,MPNST without CRISPR,PT-KE06kr,,Male,,Metastatic,,False,,0,log2(TPM+1),0,0.5201,5.307,False,,19.69,9.846,40.04
+DepMap MPNST,ACH-002066,HS-Sch-2,MPNST with CRISPR,PT-coZfvw,,Female,54,Primary,,True,,1,log2(TPM+1),7.918,5.661,4.737,True,,13.66,6.83,36.14
+DepMap MPNST,ACH-002691,ST88-14,MPNST without CRISPR,PT-PbChZp,,Male,,Unknown,NF1_Mutant,False,,2,log2(TPM+1),0,0,2.565,False,,12.02,6.011,31.84
+DepMap MPNST,ACH-002693,S462,MPNST with CRISPR,PT-DyxJsT,,Female,,Unknown,NF1_Mutant,True,,2,log2(TPM+1),0,0,3.515,False,,17.49,8.746,36.82
+DepMap MPNST,ACH-002695,STS26T,MPNST without CRISPR,PT-QHZXgr,,Female,51,Unknown,,False,,0,log2(TPM+1),0,0,4.541,False,,17.26,8.631,37.07
+DepMap MPNST,ACH-002710,MPNST-724,MPNST with CRISPR,PT-nQk25T,,Unknown,,Primary,,True,,0,log2(TPM+1),0,0,5.004,False,,22.11,11.05,39.02
+DepMap MPNST,ACH-002799,NCC-MPNST1-C1,MPNST with CRISPR,PT-qqzgSc,,Female,37,Unknown,,True,,0,log2(TPM+1),0.853,0.6545,4.402,False,,12.97,6.487,34.25
+DepMap MPNST,ACH-002800,NCC-MPNST2-C1,MPNST with CRISPR,PT-WTpRkW,,Male,54,Unknown,,True,,2,log2(TPM+1),0.01227,0.08502,2.51,False,,10.82,5.412,31.44
+DepMap MPNST,ACH-002801,NCC-MPNST3-C1,MPNST with CRISPR,PT-hmiIEB,,Male,72,Unknown,,True,,1,log2(TPM+1),6.764,8.539,3.56,True,,15.73,7.867,36.16
+DepMap MPNST,ACH-002802,NCC-MPNST3-X2-C1,MPNST without CRISPR,PT-hmiIEB,,Male,72,,,False,,1,log2(TPM+1),8.235,10.71,3.654,True,,18.99,9.496,36.99
+DepMap MPNST,ACH-003060,sNF02.2,MPNST without CRISPR,PT-ubIDP3,,Male,35,Metastatic,,False,,0,log2(TPM+1),0,0.04048,4.817,False,,22.16,11.08,38.8
+DepMap MPNST,ACH-003676,HS53T,MPNST without CRISPR,PT-RekgLs,,Female,13,,,False,,0,log2(TPM+1),0,0,2.221,False,,26.77,13.38,44.25
+pNF study,pNF04.4,pNF04.4,pNF NF1-/-,04.4,primary,female,,,,,-/-,,log2(CPM+1),8.071,10.7,6.056,True,250.8,16.99,8.494,37.78
+pNF study,pNF05.5,pNF05.5,pNF NF1-/-,05.5,primary,male,,,,,-/-,,log2(CPM+1),8.294,10.65,4.313,True,79.04,17.68,8.839,36.03
+pNF study,pNF95.11bC,pNF95.11bC,pNF NF1-/-,95.11bC,primary,male,,,,,-/-,,log2(CPM+1),8.188,10.91,3.67,True,45.8,19.37,9.687,37.25
+pNF study,pNF95.6,pNF95.6,pNF NF1-/-,95.6,primary,male,,,,,-/-,,log2(CPM+1),0.1383,0.7492,4.747,False,168.9,16.11,8.053,36.49
+pNF study,ipNF04.4,ipNF04.4,pNF NF1-/-,04.4,immortalised,female,,,,,-/-,,log2(CPM+1),0.1245,0.3224,6.352,False,99.82,12.77,6.383,35.12
+pNF study,ipNF05.5 (mixed clone),ipNF05.5 (mixed clone),pNF NF1-/-,05.5,immortalised,male,,,,,-/-,,log2(CPM+1),8.513,10.84,3.758,True,69.89,19.41,9.704,38.04
+pNF study,ipNF05.5 (single clone),ipNF05.5 (single clone),pNF NF1-/-,05.5,immortalised,male,,,,,-/-,,log2(CPM+1),6.236,5.82,4.148,True,86.57,18.76,9.378,37.46
+pNF study,ipNF95.11bC,ipNF95.11bC,pNF NF1-/-,95.11bC,immortalised,male,,,,,-/-,,log2(CPM+1),7.068,6.458,4.107,True,87.39,13.02,6.509,34.28
+pNF study,ipNF95.6,ipNF95.6,pNF NF1-/-,95.6,immortalised,male,,,,,-/-,,log2(CPM+1),0,0.229,4.382,False,139.5,18.64,9.318,37.85
+pNF study,pn02.3,pn02.3,NF1+/+,02.3,primary,female,,,,,+/+,,log2(CPM+1),5.969,8.858,7.389,True,86.12,16.31,8.154,35.67
+pNF study,pn97.4,pn97.4,NF1+/+,97.4,primary,male,,,,,+/+,,log2(CPM+1),7.89,10.84,7.366,True,222.6,14.46,7.229,36.07
+pNF study,ipn02.3,ipn02.3,NF1+/+,02.3,immortalised,female,,,,,+/+,,log2(CPM+1),1.026,0.4781,6.604,False,84,19.91,9.953,40.4
+pNF study,ipn97.4,ipn97.4,NF1+/+,97.4,immortalised,male,,,,,+/+,,log2(CPM+1),0,0.02496,6.501,False,57.3,15.67,7.837,35.66
+pNF study,pnNF95.11c,pnNF95.11c,NF1+/- non-tumour,95.11c,primary,male,,,,,+/-,,log2(CPM+1),8.004,9.869,6.918,True,65.52,17.51,8.754,35.98
+pNF study,pnNF95.12B,pnNF95.12B,NF1+/- non-tumour,95.12B,primary,female,,,,,+/-,,log2(CPM+1),3.457,4.589,6.679,True,263.8,14.91,7.456,36.35
+pNF study,sipnNF95.12B,sipnNF95.12B,NF1+/- non-tumour,95.12B,immortalised,female,,,,,+/-,,log2(CPM+1),0,0,7.68,False,165.5,19.31,9.657,40.06
+pNF study,ipnNF95.11c,ipnNF95.11c,NF1+/- non-tumour,95.11c,immortalised,male,,,,,"-/-, +/-",,log2(CPM+1),0,0.1064,4.471,False,78.4,20.5,10.25,38.3

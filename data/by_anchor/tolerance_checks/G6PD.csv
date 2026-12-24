@@ -1,0 +1,837 @@
+anchor,gene,end,section,name,n_lines,n_strata,rho,p,rank,n_genes,rho_rank_first,p_rank_first,rank_rank_first
+G6PD,AIFM1,resistant,variant,lineage,1144,29,-0.1543,2.221e-07,1,15548,-0.1532,2.719e-07,1
+G6PD,AIFM1,resistant,variant,lineage_x_growth_pattern,1144,60,-0.1472,1.121e-06,2,15548,-0.1496,7.391e-07,2
+G6PD,AIFM1,resistant,variant,primary_disease,1144,82,-0.1627,9.576e-08,1,15548,-0.1589,1.914e-07,1
+G6PD,AIFM1,resistant,variant,lineage_x_library,1144,84,-0.1581,2.26e-07,1,15548,-0.1589,1.978e-07,1
+G6PD,AIFM1,resistant,variant,lineage_x_strandedness,1144,53,-0.1538,3.247e-07,1,15548,-0.1553,2.486e-07,1
+G6PD,AIFM1,resistant,variant,lineage_x_medium,1144,88,-0.1329,1.451e-05,9,15548,-0.1388,5.889e-06,5
+G6PD,AIFM1,resistant,variant,lineage_x_medium_fine,1144,147,-0.1328,2.555e-05,15,15548,-0.1367,1.473e-05,9
+G6PD,AIFM1,resistant,variant,lineage_x_fbs,1144,86,-0.1588,2.057e-07,1,15548,-0.164,8.048e-08,1
+G6PD,AIFM1,resistant,variant,adherent_only,910,29,-0.1659,7.303e-07,1,15548,-0.1651,8.185e-07,1
+G6PD,AIFM1,resistant,variant,avana_screened,1041,29,-0.1578,4.491e-07,1,15548,-0.1536,8.987e-07,1
+G6PD,AIFM1,resistant,variant,avana_only,820,28,-0.1688,1.761e-06,1,15548,-0.1637,3.586e-06,2
+G6PD,AIFM1,resistant,variant,ky_screened,254,19,-0.1356,0.03733,794,15548,-0.135,0.03824,610
+G6PD,AIFM1,resistant,variant,stranded_only,465,28,-0.1729,0.0002766,6,15548,-0.1576,0.0009354,11
+G6PD,AIFM1,resistant,variant,unstranded_only,679,25,-0.1417,0.0002755,45,15548,-0.1511,0.0001038,19
+G6PD,AIFM1,resistant,variant,no_serum_free,1137,29,-0.1567,1.558e-07,1,15548,-0.1562,1.714e-07,1
+G6PD,AIFM1,resistant,variant,partial_emt,1144,29,-0.1539,2.402e-07,1,15548,-0.1514,3.802e-07,1
+G6PD,AIFM1,resistant,variant,partial_nrf2,1144,29,-0.1632,4.237e-08,1,15548,-0.1597,8.211e-08,1
+G6PD,AIFM1,resistant,variant,partial_emt_nrf2,1144,29,-0.1608,6.798e-08,1,15548,-0.1564,1.544e-07,1
+G6PD,AIFM1,resistant,variant,partial_common_essential_mean,1144,29,-0.1537,2.498e-07,1,15548,-0.1526,3.064e-07,1
+G6PD,AIFM1,resistant,variant,copy_number_lines,1066,29,-0.16,2.191e-07,1,15548,-0.1602,2.116e-07,1
+G6PD,AIFM1,resistant,variant,partial_copy_number,1066,29,-0.1422,4.27e-06,1,15548,-0.1401,5.925e-06,2
+G6PD,AIFM1,resistant,variant,target_copy_number_lines,1066,29,-0.16,2.191e-07,1,15548,-0.1602,2.116e-07,1
+G6PD,AIFM1,resistant,variant,partial_target_copy_number,1066,29,-0.1441,3.167e-06,1,15548,-0.1437,3.362e-06,2
+G6PD,AIFM1,resistant,variant,without_top20_influential,1124,29,-0.1118,0.0002073,21,15548,-0.105,0.0004968,27
+G6PD,AIFM1,resistant,by_lineage,Lung,123,1,-0.05827,0.522,5987,15548,-0.05827,0.522,5987
+G6PD,AIFM1,resistant,by_lineage,Lymphoid,96,1,-0.1324,0.1985,3405,15548,-0.1324,0.1985,3405
+G6PD,AIFM1,resistant,by_lineage,CNS/Brain,86,1,-0.1497,0.1689,1697,15548,-0.1497,0.1689,1697
+G6PD,AIFM1,resistant,by_lineage,Skin,74,1,-0.4004,0.0004076,39,15548,-0.4004,0.0004076,39
+G6PD,AIFM1,resistant,by_lineage,Head and Neck,63,1,-0.304,0.01542,197,15548,-0.304,0.01542,197
+G6PD,AIFM1,resistant,by_lineage,Esophagus/Stomach,62,1,-0.07396,0.5678,4722,15548,-0.07396,0.5678,4722
+G6PD,AIFM1,resistant,by_lineage,Bowel,59,1,-0.1551,0.2408,1681,15548,-0.1551,0.2408,1681
+G6PD,AIFM1,resistant,by_lineage,Ovary/Fallopian Tube,56,1,-0.2308,0.08707,859,15548,-0.2308,0.08707,859
+G6PD,AIFM1,resistant,by_lineage,Breast,51,1,0.09819,0.493,12062,15548,0.09819,0.493,12062
+G6PD,AIFM1,resistant,by_lineage,Soft Tissue,49,1,-0.191,0.1886,1154,15547,-0.191,0.1886,1154
+G6PD,AIFM1,resistant,by_lineage,Bone,49,1,-0.1395,0.3391,2360,15548,-0.1395,0.3391,2360
+G6PD,AIFM1,resistant,by_lineage,Pancreas,46,1,-0.3078,0.03744,190,15548,-0.3078,0.03744,190
+G6PD,AIFM1,resistant,by_lineage,Myeloid,43,1,-0.06463,0.6805,4724,15548,-0.06463,0.6805,4724
+G6PD,AIFM1,resistant,by_lineage,Peripheral Nervous System,40,1,-0.1433,0.3776,3120,15546,-0.1433,0.3776,3120
+G6PD,AIFM1,resistant,by_lineage,Bladder/Urinary Tract,34,1,0.07257,0.6834,7044,15548,0.07257,0.6834,7044
+G6PD,AIFM1,resistant,by_lineage,Biliary Tract,34,1,-0.03866,0.8282,5455,15546,-0.03866,0.8282,5455
+G6PD,AIFM1,resistant,by_lineage,Uterus,34,1,-0.2788,0.1103,925,15548,-0.2788,0.1103,925
+G6PD,AIFM1,resistant,by_lineage,Kidney,32,1,-0.2284,0.2087,1336,15548,-0.2284,0.2087,1336
+G6PD,AIFM1,resistant,leave_one_lineage_out,Lung,1021,28,-0.1647,1.768e-07,1,15548,-0.1629,2.428e-07,1
+G6PD,AIFM1,resistant,leave_one_lineage_out,Lymphoid,1048,28,-0.1558,5.644e-07,1,15548,-0.1528,9.306e-07,1
+G6PD,AIFM1,resistant,leave_one_lineage_out,CNS/Brain,1058,28,-0.1544,6.342e-07,2,15548,-0.1554,5.353e-07,2
+G6PD,AIFM1,resistant,leave_one_lineage_out,Skin,1070,28,-0.1362,1.011e-05,5,15548,-0.1352,1.184e-05,5
+G6PD,AIFM1,resistant,leave_one_lineage_out,Head and Neck,1081,28,-0.1444,2.499e-06,1,15548,-0.1461,1.902e-06,1
+G6PD,AIFM1,resistant,leave_one_lineage_out,Esophagus/Stomach,1082,28,-0.16,1.743e-07,1,15548,-0.1587,2.192e-07,1
+G6PD,AIFM1,resistant,leave_one_lineage_out,Bowel,1085,28,-0.1539,4.899e-07,1,15548,-0.1529,5.821e-07,1
+G6PD,AIFM1,resistant,leave_one_lineage_out,Ovary/Fallopian Tube,1088,28,-0.1481,1.256e-06,1,15548,-0.1463,1.696e-06,1
+G6PD,AIFM1,resistant,leave_one_lineage_out,Breast,1093,28,-0.1665,4.513e-08,1,15548,-0.1658,5.176e-08,1
+G6PD,AIFM1,resistant,leave_one_lineage_out,Soft Tissue,1095,28,-0.1517,6.297e-07,1,15548,-0.1498,8.811e-07,1
+G6PD,AIFM1,resistant,leave_one_lineage_out,Bone,1095,28,-0.1545,3.93e-07,1,15548,-0.1522,5.861e-07,1
+G6PD,AIFM1,resistant,leave_one_lineage_out,Pancreas,1098,28,-0.1489,9.789e-07,1,15548,-0.1473,1.293e-06,1
+G6PD,AIFM1,resistant,leave_one_lineage_out,Myeloid,1101,28,-0.1576,2.093e-07,1,15548,-0.1571,2.281e-07,1
+G6PD,AIFM1,resistant,leave_one_lineage_out,Peripheral Nervous System,1104,28,-0.1541,3.767e-07,1,15548,-0.1524,4.993e-07,1
+G6PD,AIFM1,resistant,leave_one_lineage_out,Bladder/Urinary Tract,1110,28,-0.1585,1.589e-07,1,15548,-0.1576,1.869e-07,1
+G6PD,AIFM1,resistant,leave_one_lineage_out,Biliary Tract,1110,28,-0.1584,1.603e-07,1,15548,-0.157,2.068e-07,1
+G6PD,AIFM1,resistant,leave_one_lineage_out,Uterus,1110,28,-0.1507,6.269e-07,1,15548,-0.15,7.075e-07,1
+G6PD,AIFM1,resistant,leave_one_lineage_out,Kidney,1112,28,-0.153,4.135e-07,1,15548,-0.1521,4.811e-07,1
+G6PD,TXLNG,resistant,variant,lineage,1144,29,-0.1397,2.79e-06,2,15548,-0.1331,8.091e-06,7
+G6PD,TXLNG,resistant,variant,lineage_x_growth_pattern,1144,60,-0.12,7.447e-05,19,15548,-0.1188,8.757e-05,25
+G6PD,TXLNG,resistant,variant,primary_disease,1144,82,-0.1325,1.46e-05,7,15548,-0.1227,6.03e-05,21
+G6PD,TXLNG,resistant,variant,lineage_x_library,1144,84,-0.1425,3.177e-06,4,15548,-0.1377,6.77e-06,6
+G6PD,TXLNG,resistant,variant,lineage_x_strandedness,1144,53,-0.1377,4.952e-06,7,15548,-0.1355,6.97e-06,9
+G6PD,TXLNG,resistant,variant,lineage_x_medium,1144,88,-0.1322,1.608e-05,10,15548,-0.1283,2.873e-05,15
+G6PD,TXLNG,resistant,variant,lineage_x_medium_fine,1144,147,-0.1232,9.54e-05,30,15548,-0.1214,0.0001206,39
+G6PD,TXLNG,resistant,variant,lineage_x_fbs,1144,86,-0.1471,1.524e-06,5,15548,-0.1407,4.295e-06,10
+G6PD,TXLNG,resistant,variant,adherent_only,910,29,-0.1245,0.0002088,22,15548,-0.1225,0.0002671,28
+G6PD,TXLNG,resistant,variant,avana_screened,1041,29,-0.1451,3.554e-06,3,15548,-0.1378,1.079e-05,11
+G6PD,TXLNG,resistant,variant,avana_only,820,28,-0.1403,7.352e-05,10,15548,-0.1367,0.0001123,13
+G6PD,TXLNG,resistant,variant,ky_screened,254,19,-0.1462,0.02472,550,15548,-0.1316,0.04345,689
+G6PD,TXLNG,resistant,variant,stranded_only,465,28,-0.08305,0.08255,684,15548,-0.07405,0.1217,1045
+G6PD,TXLNG,resistant,variant,unstranded_only,679,25,-0.1814,2.968e-06,1,15548,-0.1805,3.325e-06,2
+G6PD,TXLNG,resistant,variant,no_serum_free,1137,29,-0.1394,3.18e-06,3,15548,-0.1336,8.05e-06,8
+G6PD,TXLNG,resistant,variant,partial_emt,1144,29,-0.1348,6.262e-06,2,15548,-0.126,2.455e-05,2
+G6PD,TXLNG,resistant,variant,partial_nrf2,1144,29,-0.139,3.198e-06,4,15548,-0.1312,1.101e-05,11
+G6PD,TXLNG,resistant,variant,partial_emt_nrf2,1144,29,-0.1347,6.452e-06,2,15548,-0.1252,2.803e-05,7
+G6PD,TXLNG,resistant,variant,partial_common_essential_mean,1144,29,-0.1397,2.822e-06,2,15548,-0.1329,8.439e-06,10
+G6PD,TXLNG,resistant,variant,copy_number_lines,1066,29,-0.1396,6.397e-06,2,15548,-0.1341,1.456e-05,7
+G6PD,TXLNG,resistant,variant,partial_copy_number,1066,29,-0.08418,0.006683,236,15548,-0.07058,0.02304,520
+G6PD,TXLNG,resistant,variant,target_copy_number_lines,1066,29,-0.1396,6.397e-06,2,15548,-0.1341,1.456e-05,7
+G6PD,TXLNG,resistant,variant,partial_target_copy_number,1066,29,-0.1242,6.107e-05,14,15548,-0.1174,0.0001504,21
+G6PD,TXLNG,resistant,variant,without_top20_influential,1124,29,-0.1001,0.0009032,53,15548,-0.08799,0.003552,132
+G6PD,TXLNG,resistant,by_lineage,Lung,123,1,-0.02253,0.8046,8037,15548,-0.02253,0.8046,8037
+G6PD,TXLNG,resistant,by_lineage,Lymphoid,96,1,-0.1742,0.08959,1701,15548,-0.1742,0.08959,1701
+G6PD,TXLNG,resistant,by_lineage,CNS/Brain,86,1,-0.2235,0.03854,555,15548,-0.2235,0.03854,555
+G6PD,TXLNG,resistant,by_lineage,Skin,74,1,-0.1866,0.1114,1229,15548,-0.1866,0.1114,1229
+G6PD,TXLNG,resistant,by_lineage,Head and Neck,63,1,-0.2499,0.04823,784,15548,-0.2499,0.04823,784
+G6PD,TXLNG,resistant,by_lineage,Esophagus/Stomach,62,1,-0.2734,0.03155,193,15548,-0.2734,0.03155,193
+G6PD,TXLNG,resistant,by_lineage,Bowel,59,1,-0.03144,0.8131,6088,15548,-0.03144,0.8131,6088
+G6PD,TXLNG,resistant,by_lineage,Ovary/Fallopian Tube,56,1,-0.2951,0.02726,279,15548,-0.2951,0.02726,279
+G6PD,TXLNG,resistant,by_lineage,Breast,51,1,0.05321,0.7107,10458,15548,0.05321,0.7107,10458
+G6PD,TXLNG,resistant,by_lineage,Soft Tissue,49,1,-0.01347,0.9268,7616,15547,-0.01347,0.9268,7616
+G6PD,TXLNG,resistant,by_lineage,Bone,49,1,-0.08694,0.5525,3744,15548,-0.08694,0.5525,3744
+G6PD,TXLNG,resistant,by_lineage,Pancreas,46,1,-0.207,0.1674,1058,15548,-0.207,0.1674,1058
+G6PD,TXLNG,resistant,by_lineage,Myeloid,43,1,-0.2437,0.1153,840,15548,-0.2437,0.1153,840
+G6PD,TXLNG,resistant,by_lineage,Peripheral Nervous System,40,1,-0.02345,0.8858,7963,15546,-0.02345,0.8858,7963
+G6PD,TXLNG,resistant,by_lineage,Bladder/Urinary Tract,34,1,-0.1129,0.5249,2106,15548,-0.1129,0.5249,2106
+G6PD,TXLNG,resistant,by_lineage,Biliary Tract,34,1,-0.1597,0.3671,2065,15546,-0.1597,0.3671,2065
+G6PD,TXLNG,resistant,by_lineage,Uterus,34,1,-0.2718,0.1199,1006,15548,-0.2718,0.1199,1006
+G6PD,TXLNG,resistant,by_lineage,Kidney,32,1,-0.1026,0.5762,4478,15548,-0.1026,0.5762,4478
+G6PD,TXLNG,resistant,leave_one_lineage_out,Lung,1021,28,-0.1563,7.304e-07,2,15548,-0.1491,2.337e-06,2
+G6PD,TXLNG,resistant,leave_one_lineage_out,Lymphoid,1048,28,-0.1353,1.438e-05,7,15548,-0.1307,2.785e-05,10
+G6PD,TXLNG,resistant,leave_one_lineage_out,CNS/Brain,1058,28,-0.1309,2.497e-05,12,15548,-0.1259,5.013e-05,17
+G6PD,TXLNG,resistant,leave_one_lineage_out,Skin,1070,28,-0.1376,8.244e-06,4,15548,-0.1307,2.286e-05,6
+G6PD,TXLNG,resistant,leave_one_lineage_out,Head and Neck,1081,28,-0.1318,1.763e-05,11,15548,-0.1251,4.637e-05,16
+G6PD,TXLNG,resistant,leave_one_lineage_out,Esophagus/Stomach,1082,28,-0.1311,1.952e-05,8,15548,-0.124,5.35e-05,12
+G6PD,TXLNG,resistant,leave_one_lineage_out,Bowel,1085,28,-0.1436,2.737e-06,4,15548,-0.1377,6.994e-06,8
+G6PD,TXLNG,resistant,leave_one_lineage_out,Ovary/Fallopian Tube,1088,28,-0.1314,1.757e-05,8,15548,-0.1246,4.708e-05,12
+G6PD,TXLNG,resistant,leave_one_lineage_out,Breast,1093,28,-0.1473,1.376e-06,2,15548,-0.1419,3.297e-06,7
+G6PD,TXLNG,resistant,leave_one_lineage_out,Soft Tissue,1095,28,-0.1437,2.401e-06,2,15548,-0.1369,7.119e-06,3
+G6PD,TXLNG,resistant,leave_one_lineage_out,Bone,1095,28,-0.144,2.3e-06,3,15548,-0.1362,7.899e-06,10
+G6PD,TXLNG,resistant,leave_one_lineage_out,Pancreas,1098,28,-0.1379,5.932e-06,6,15548,-0.1294,2.163e-05,10
+G6PD,TXLNG,resistant,leave_one_lineage_out,Myeloid,1101,28,-0.1361,7.667e-06,8,15548,-0.1294,2.101e-05,10
+G6PD,TXLNG,resistant,leave_one_lineage_out,Peripheral Nervous System,1104,28,-0.1439,2.103e-06,2,15548,-0.1377,5.727e-06,5
+G6PD,TXLNG,resistant,leave_one_lineage_out,Bladder/Urinary Tract,1110,28,-0.1411,3.151e-06,3,15548,-0.1346,8.81e-06,8
+G6PD,TXLNG,resistant,leave_one_lineage_out,Biliary Tract,1110,28,-0.1399,3.823e-06,2,15548,-0.1333,1.077e-05,6
+G6PD,TXLNG,resistant,leave_one_lineage_out,Uterus,1110,28,-0.1363,6.744e-06,14,15548,-0.1296,1.877e-05,16
+G6PD,TXLNG,resistant,leave_one_lineage_out,Kidney,1112,28,-0.1395,3.962e-06,4,15548,-0.133,1.099e-05,7
+G6PD,TMEM97,resistant,variant,lineage,1144,29,-0.1383,3.534e-06,3,15548,-0.1368,4.477e-06,5
+G6PD,TMEM97,resistant,variant,lineage_x_growth_pattern,1144,60,-0.1205,6.902e-05,17,15548,-0.1237,4.382e-05,14
+G6PD,TMEM97,resistant,variant,primary_disease,1144,82,-0.1237,5.226e-05,21,15548,-0.1286,2.609e-05,13
+G6PD,TMEM97,resistant,variant,lineage_x_library,1144,84,-0.1393,5.217e-06,7,15548,-0.14,4.679e-06,4
+G6PD,TMEM97,resistant,variant,lineage_x_strandedness,1144,53,-0.1346,8.078e-06,9,15548,-0.1401,3.35e-06,5
+G6PD,TMEM97,resistant,variant,lineage_x_medium,1144,88,-0.1307,2.009e-05,12,15548,-0.1392,5.606e-06,4
+G6PD,TMEM97,resistant,variant,lineage_x_medium_fine,1144,147,-0.1476,2.85e-06,2,15548,-0.1504,1.818e-06,2
+G6PD,TMEM97,resistant,variant,lineage_x_fbs,1144,86,-0.1542,4.575e-07,3,15548,-0.1502,9.09e-07,4
+G6PD,TMEM97,resistant,variant,adherent_only,910,29,-0.1098,0.001094,52,15548,-0.1121,0.0008488,54
+G6PD,TMEM97,resistant,variant,avana_screened,1041,29,-0.1299,3.388e-05,21,15548,-0.1285,4.109e-05,19
+G6PD,TMEM97,resistant,variant,avana_only,820,28,-0.1277,0.0003117,33,15548,-0.129,0.0002698,30
+G6PD,TMEM97,resistant,variant,ky_screened,254,19,-0.1661,0.01061,261,15548,-0.1626,0.0124,200
+G6PD,TMEM97,resistant,variant,stranded_only,465,28,-0.09683,0.04281,364,15548,-0.1083,0.0234,232
+G6PD,TMEM97,resistant,variant,unstranded_only,679,25,-0.1609,3.517e-05,9,15548,-0.158,4.864e-05,10
+G6PD,TMEM97,resistant,variant,no_serum_free,1137,29,-0.1403,2.741e-06,2,15548,-0.1386,3.624e-06,5
+G6PD,TMEM97,resistant,variant,partial_emt,1144,29,-0.1276,1.936e-05,3,15548,-0.1249,2.904e-05,3
+G6PD,TMEM97,resistant,variant,partial_nrf2,1144,29,-0.1343,6.828e-06,9,15548,-0.1321,9.563e-06,9
+G6PD,TMEM97,resistant,variant,partial_emt_nrf2,1144,29,-0.1255,2.651e-05,9,15548,-0.1224,4.225e-05,11
+G6PD,TMEM97,resistant,variant,partial_common_essential_mean,1144,29,-0.1371,4.333e-06,4,15548,-0.1359,5.269e-06,6
+G6PD,TMEM97,resistant,variant,copy_number_lines,1066,29,-0.1376,8.639e-06,3,15548,-0.1386,7.414e-06,3
+G6PD,TMEM97,resistant,variant,partial_copy_number,1066,29,-0.1148,0.000212,28,15548,-0.1111,0.0003372,34
+G6PD,TMEM97,resistant,variant,target_copy_number_lines,1066,29,-0.1376,8.639e-06,3,15548,-0.1386,7.414e-06,3
+G6PD,TMEM97,resistant,variant,partial_target_copy_number,1066,29,-0.1382,7.928e-06,3,15548,-0.1384,7.763e-06,3
+G6PD,TMEM97,resistant,variant,without_top20_influential,1124,29,-0.09725,0.001267,78,15548,-0.09281,0.0021,86
+G6PD,TMEM97,resistant,by_lineage,Lung,123,1,-0.1673,0.06443,1325,15548,-0.1673,0.06443,1325
+G6PD,TMEM97,resistant,by_lineage,Lymphoid,96,1,-0.107,0.2995,4686,15548,-0.107,0.2995,4686
+G6PD,TMEM97,resistant,by_lineage,CNS/Brain,86,1,-0.2289,0.03398,500,15548,-0.2289,0.03398,500
+G6PD,TMEM97,resistant,by_lineage,Skin,74,1,-0.009019,0.9392,6282,15548,-0.009019,0.9392,6282
+G6PD,TMEM97,resistant,by_lineage,Head and Neck,63,1,-0.0914,0.4762,7338,15548,-0.0914,0.4762,7338
+G6PD,TMEM97,resistant,by_lineage,Esophagus/Stomach,62,1,-0.1726,0.1797,1366,15548,-0.1726,0.1797,1366
+G6PD,TMEM97,resistant,by_lineage,Bowel,59,1,-0.1661,0.2086,1464,15548,-0.1661,0.2086,1464
+G6PD,TMEM97,resistant,by_lineage,Ovary/Fallopian Tube,56,1,-0.2574,0.05546,552,15548,-0.2574,0.05546,552
+G6PD,TMEM97,resistant,by_lineage,Breast,51,1,0.02706,0.8505,9366,15548,0.02706,0.8505,9366
+G6PD,TMEM97,resistant,by_lineage,Soft Tissue,49,1,-0.2237,0.1224,682,15547,-0.2237,0.1224,682
+G6PD,TMEM97,resistant,by_lineage,Bone,49,1,0.0007143,0.9961,6994,15548,0.0007143,0.9961,6994
+G6PD,TMEM97,resistant,by_lineage,Pancreas,46,1,-0.2488,0.09539,556,15548,-0.2488,0.09539,556
+G6PD,TMEM97,resistant,by_lineage,Myeloid,43,1,-0.4997,0.0006458,7,15548,-0.4997,0.0006458,7
+G6PD,TMEM97,resistant,by_lineage,Peripheral Nervous System,40,1,-0.09568,0.557,4919,15546,-0.09568,0.557,4919
+G6PD,TMEM97,resistant,by_lineage,Bladder/Urinary Tract,34,1,-0.145,0.4133,1604,15548,-0.145,0.4133,1604
+G6PD,TMEM97,resistant,by_lineage,Biliary Tract,34,1,-0.3296,0.05699,250,15546,-0.3296,0.05699,250
+G6PD,TMEM97,resistant,by_lineage,Uterus,34,1,-0.09305,0.6007,4964,15548,-0.09305,0.6007,4964
+G6PD,TMEM97,resistant,by_lineage,Kidney,32,1,-0.1052,0.5666,4399,15548,-0.1052,0.5666,4399
+G6PD,TMEM97,resistant,leave_one_lineage_out,Lung,1021,28,-0.1353,1.868e-05,8,15548,-0.1326,2.735e-05,10
+G6PD,TMEM97,resistant,leave_one_lineage_out,Lymphoid,1048,28,-0.1407,6.407e-06,3,15548,-0.1385,8.913e-06,3
+G6PD,TMEM97,resistant,leave_one_lineage_out,CNS/Brain,1058,28,-0.1299,2.874e-05,13,15548,-0.1309,2.477e-05,10
+G6PD,TMEM97,resistant,leave_one_lineage_out,Skin,1070,28,-0.1452,2.486e-06,2,15548,-0.1448,2.669e-06,3
+G6PD,TMEM97,resistant,leave_one_lineage_out,Head and Neck,1081,28,-0.1417,3.858e-06,5,15548,-0.143,3.158e-06,4
+G6PD,TMEM97,resistant,leave_one_lineage_out,Esophagus/Stomach,1082,28,-0.1349,1.095e-05,2,15548,-0.1343,1.212e-05,2
+G6PD,TMEM97,resistant,leave_one_lineage_out,Bowel,1085,28,-0.1383,6.355e-06,9,15548,-0.1348,1.08e-05,11
+G6PD,TMEM97,resistant,leave_one_lineage_out,Ovary/Fallopian Tube,1088,28,-0.1343,1.145e-05,6,15548,-0.132,1.604e-05,7
+G6PD,TMEM97,resistant,leave_one_lineage_out,Breast,1093,28,-0.1451,1.961e-06,3,15548,-0.1442,2.277e-06,5
+G6PD,TMEM97,resistant,leave_one_lineage_out,Soft Tissue,1095,28,-0.1344,1.041e-05,5,15548,-0.1324,1.41e-05,9
+G6PD,TMEM97,resistant,leave_one_lineage_out,Bone,1095,28,-0.144,2.29e-06,2,15548,-0.142,3.199e-06,4
+G6PD,TMEM97,resistant,leave_one_lineage_out,Pancreas,1098,28,-0.1351,9.168e-06,9,15548,-0.1323,1.406e-05,8
+G6PD,TMEM97,resistant,leave_one_lineage_out,Myeloid,1101,28,-0.1251,3.953e-05,19,15548,-0.1232,5.177e-05,22
+G6PD,TMEM97,resistant,leave_one_lineage_out,Peripheral Nervous System,1104,28,-0.1402,3.887e-06,4,15548,-0.1382,5.287e-06,4
+G6PD,TMEM97,resistant,leave_one_lineage_out,Bladder/Urinary Tract,1110,28,-0.1392,4.296e-06,4,15548,-0.1375,5.564e-06,3
+G6PD,TMEM97,resistant,leave_one_lineage_out,Biliary Tract,1110,28,-0.1323,1.245e-05,11,15548,-0.13,1.777e-05,9
+G6PD,TMEM97,resistant,leave_one_lineage_out,Uterus,1110,28,-0.1402,3.638e-06,6,15548,-0.1387,4.591e-06,6
+G6PD,TMEM97,resistant,leave_one_lineage_out,Kidney,1112,28,-0.1391,4.218e-06,5,15548,-0.1375,5.514e-06,4
+G6PD,MYO1D,resistant,variant,lineage,1144,29,-0.1372,4.222e-06,4,15548,-0.1384,3.473e-06,4
+G6PD,MYO1D,resistant,variant,lineage_x_growth_pattern,1144,60,-0.1349,8.231e-06,4,15548,-0.1329,1.128e-05,5
+G6PD,MYO1D,resistant,variant,primary_disease,1144,82,-0.1201,8.641e-05,27,15548,-0.1133,0.0002135,46
+G6PD,MYO1D,resistant,variant,lineage_x_library,1144,84,-0.1418,3.557e-06,5,15548,-0.1424,3.209e-06,3
+G6PD,MYO1D,resistant,variant,lineage_x_strandedness,1144,53,-0.1282,2.134e-05,16,15548,-0.129,1.909e-05,12
+G6PD,MYO1D,resistant,variant,lineage_x_medium,1144,88,-0.1415,3.883e-06,2,15548,-0.1446,2.372e-06,1
+G6PD,MYO1D,resistant,variant,lineage_x_medium_fine,1144,147,-0.1387,1.095e-05,6,15548,-0.137,1.4e-05,8
+G6PD,MYO1D,resistant,variant,lineage_x_fbs,1144,86,-0.1296,2.336e-05,26,15548,-0.1248,4.645e-05,36
+G6PD,MYO1D,resistant,variant,adherent_only,910,29,-0.1302,0.0001058,10,15548,-0.1298,0.0001104,12
+G6PD,MYO1D,resistant,variant,avana_screened,1041,29,-0.1417,6.015e-06,7,15548,-0.1447,3.753e-06,4
+G6PD,MYO1D,resistant,variant,avana_only,820,28,-0.158,7.842e-06,2,15548,-0.1655,2.783e-06,1
+G6PD,MYO1D,resistant,variant,ky_screened,254,19,-0.06521,0.3185,4420,15548,-0.02737,0.6757,7172
+G6PD,MYO1D,resistant,variant,stranded_only,465,28,-0.1963,3.506e-05,2,15548,-0.2131,6.814e-06,1
+G6PD,MYO1D,resistant,variant,unstranded_only,679,25,-0.07981,0.04116,1200,15548,-0.06898,0.0777,1609
+G6PD,MYO1D,resistant,variant,no_serum_free,1137,29,-0.137,4.667e-06,5,15548,-0.1387,3.545e-06,4
+G6PD,MYO1D,resistant,variant,partial_emt,1144,29,-0.1008,0.0007467,56,15548,-0.1011,0.0007245,51
+G6PD,MYO1D,resistant,variant,partial_nrf2,1144,29,-0.1345,6.593e-06,8,15548,-0.1347,6.358e-06,5
+G6PD,MYO1D,resistant,variant,partial_emt_nrf2,1144,29,-0.103,0.0005752,72,15548,-0.1018,0.0006682,58
+G6PD,MYO1D,resistant,variant,partial_common_essential_mean,1144,29,-0.1381,3.689e-06,3,15548,-0.1391,3.126e-06,4
+G6PD,MYO1D,resistant,variant,copy_number_lines,1066,29,-0.127,4.089e-05,9,15548,-0.1304,2.523e-05,8
+G6PD,MYO1D,resistant,variant,partial_copy_number,1066,29,-0.1158,0.000185,24,15548,-0.118,0.0001389,16
+G6PD,MYO1D,resistant,variant,target_copy_number_lines,1066,29,-0.127,4.089e-05,9,15548,-0.1304,2.523e-05,8
+G6PD,MYO1D,resistant,variant,partial_target_copy_number,1066,29,-0.1308,2.391e-05,6,15548,-0.1342,1.441e-05,6
+G6PD,MYO1D,resistant,variant,without_top20_influential,1124,29,-0.09521,0.001602,96,15548,-0.08662,0.004109,158
+G6PD,MYO1D,resistant,by_lineage,Lung,123,1,-0.09519,0.295,4063,15548,-0.09519,0.295,4063
+G6PD,MYO1D,resistant,by_lineage,Lymphoid,96,1,-0.1673,0.1034,1941,15548,-0.1673,0.1034,1941
+G6PD,MYO1D,resistant,by_lineage,CNS/Brain,86,1,-0.04679,0.6688,4810,15548,-0.04679,0.6688,4810
+G6PD,MYO1D,resistant,by_lineage,Skin,74,1,-0.4486,6.105e-05,13,15548,-0.4486,6.105e-05,13
+G6PD,MYO1D,resistant,by_lineage,Head and Neck,63,1,0.007248,0.955,12193,15548,0.007248,0.955,12193
+G6PD,MYO1D,resistant,by_lineage,Esophagus/Stomach,62,1,-0.2372,0.06342,428,15548,-0.2372,0.06342,428
+G6PD,MYO1D,resistant,by_lineage,Bowel,59,1,-0.0602,0.6506,4800,15548,-0.0602,0.6506,4800
+G6PD,MYO1D,resistant,by_lineage,Ovary/Fallopian Tube,56,1,-0.2032,0.1331,1307,15548,-0.2032,0.1331,1307
+G6PD,MYO1D,resistant,by_lineage,Breast,51,1,-0.06136,0.6689,5915,15548,-0.06136,0.6689,5915
+G6PD,MYO1D,resistant,by_lineage,Soft Tissue,49,1,-0.2916,0.04204,177,15547,-0.2916,0.04204,177
+G6PD,MYO1D,resistant,by_lineage,Bone,49,1,0.02673,0.8553,8119,15548,0.02673,0.8553,8119
+G6PD,MYO1D,resistant,by_lineage,Pancreas,46,1,0.09109,0.5471,10201,15548,0.09109,0.5471,10201
+G6PD,MYO1D,resistant,by_lineage,Myeloid,43,1,-0.029,0.8536,5954,15548,-0.029,0.8536,5954
+G6PD,MYO1D,resistant,by_lineage,Peripheral Nervous System,40,1,-0.2353,0.1439,990,15546,-0.2353,0.1439,990
+G6PD,MYO1D,resistant,by_lineage,Bladder/Urinary Tract,34,1,-0.2211,0.2089,678,15548,-0.2211,0.2089,678
+G6PD,MYO1D,resistant,by_lineage,Biliary Tract,34,1,-0.1132,0.5238,3154,15546,-0.1132,0.5238,3154
+G6PD,MYO1D,resistant,by_lineage,Uterus,34,1,0.2831,0.1047,14785,15548,0.2831,0.1047,14785
+G6PD,MYO1D,resistant,by_lineage,Kidney,32,1,0.09971,0.5872,11508,15548,0.09971,0.5872,11508
+G6PD,MYO1D,resistant,leave_one_lineage_out,Lung,1021,28,-0.1444,4.882e-06,4,15548,-0.1475,3.02e-06,3
+G6PD,MYO1D,resistant,leave_one_lineage_out,Lymphoid,1048,28,-0.1363,1.248e-05,6,15548,-0.1383,9.19e-06,4
+G6PD,MYO1D,resistant,leave_one_lineage_out,CNS/Brain,1058,28,-0.1429,4.081e-06,4,15548,-0.1432,3.9e-06,5
+G6PD,MYO1D,resistant,leave_one_lineage_out,Skin,1070,28,-0.114,0.0002246,21,15548,-0.1134,0.0002424,18
+G6PD,MYO1D,resistant,leave_one_lineage_out,Head and Neck,1081,28,-0.1435,2.919e-06,3,15548,-0.145,2.294e-06,3
+G6PD,MYO1D,resistant,leave_one_lineage_out,Esophagus/Stomach,1082,28,-0.1332,1.411e-05,4,15548,-0.1335,1.358e-05,3
+G6PD,MYO1D,resistant,leave_one_lineage_out,Bowel,1085,28,-0.1412,4.027e-06,5,15548,-0.1451,2.158e-06,4
+G6PD,MYO1D,resistant,leave_one_lineage_out,Ovary/Fallopian Tube,1088,28,-0.1345,1.112e-05,5,15548,-0.137,7.571e-06,3
+G6PD,MYO1D,resistant,leave_one_lineage_out,Breast,1093,28,-0.1389,5.359e-06,11,15548,-0.1414,3.549e-06,8
+G6PD,MYO1D,resistant,leave_one_lineage_out,Soft Tissue,1095,28,-0.1287,2.458e-05,15,15548,-0.1267,3.284e-05,17
+G6PD,MYO1D,resistant,leave_one_lineage_out,Bone,1095,28,-0.1418,3.279e-06,4,15548,-0.1435,2.498e-06,2
+G6PD,MYO1D,resistant,leave_one_lineage_out,Pancreas,1098,28,-0.1455,1.742e-06,2,15548,-0.1472,1.307e-06,2
+G6PD,MYO1D,resistant,leave_one_lineage_out,Myeloid,1101,28,-0.1401,4.062e-06,2,15548,-0.1385,5.224e-06,5
+G6PD,MYO1D,resistant,leave_one_lineage_out,Peripheral Nervous System,1104,28,-0.1344,9.563e-06,7,15548,-0.1352,8.499e-06,8
+G6PD,MYO1D,resistant,leave_one_lineage_out,Bladder/Urinary Tract,1110,28,-0.1353,7.918e-06,7,15548,-0.1372,5.833e-06,4
+G6PD,MYO1D,resistant,leave_one_lineage_out,Biliary Tract,1110,28,-0.1387,4.645e-06,4,15548,-0.1398,3.884e-06,3
+G6PD,MYO1D,resistant,leave_one_lineage_out,Uterus,1110,28,-0.1479,1.011e-06,2,15548,-0.1479,1.021e-06,2
+G6PD,MYO1D,resistant,leave_one_lineage_out,Kidney,1112,28,-0.1427,2.367e-06,2,15548,-0.1427,2.357e-06,3
+G6PD,CKMT1B,resistant,variant,lineage,1144,29,-0.1365,4.754e-06,5,15548,-0.133,8.272e-06,8
+G6PD,CKMT1B,resistant,variant,lineage_x_growth_pattern,1144,60,-0.131,1.492e-05,5,15548,-0.1203,7.122e-05,21
+G6PD,CKMT1B,resistant,variant,primary_disease,1144,82,-0.1149,0.0001729,42,15548,-0.1118,0.0002601,52
+G6PD,CKMT1B,resistant,variant,lineage_x_library,1144,84,-0.1409,4.059e-06,6,15548,-0.1334,1.296e-05,10
+G6PD,CKMT1B,resistant,variant,lineage_x_strandedness,1144,53,-0.132,1.215e-05,11,15548,-0.1316,1.291e-05,11
+G6PD,CKMT1B,resistant,variant,lineage_x_medium,1144,88,-0.1255,4.262e-05,22,15548,-0.1285,2.784e-05,14
+G6PD,CKMT1B,resistant,variant,lineage_x_medium_fine,1144,147,-0.1259,6.671e-05,21,15548,-0.1288,4.485e-05,16
+G6PD,CKMT1B,resistant,variant,lineage_x_fbs,1144,86,-0.14,4.808e-06,11,15548,-0.1368,7.949e-06,13
+G6PD,CKMT1B,resistant,variant,adherent_only,910,29,-0.1262,0.0001721,16,15548,-0.1225,0.000266,27
+G6PD,CKMT1B,resistant,variant,avana_screened,1041,29,-0.1393,8.606e-06,8,15548,-0.1357,1.456e-05,12
+G6PD,CKMT1B,resistant,variant,avana_only,820,28,-0.1458,3.78e-05,7,15548,-0.1351,0.0001364,20
+G6PD,CKMT1B,resistant,variant,ky_screened,254,19,-0.09024,0.167,2697,15548,-0.0991,0.129,1837
+G6PD,CKMT1B,resistant,variant,stranded_only,465,28,-0.08646,0.07067,593,15548,-0.08637,0.07095,652
+G6PD,CKMT1B,resistant,variant,unstranded_only,679,25,-0.1596,4.081e-05,10,15548,-0.1597,4.042e-05,7
+G6PD,CKMT1B,resistant,variant,no_serum_free,1137,29,-0.1348,6.645e-06,6,15548,-0.1317,1.08e-05,10
+G6PD,CKMT1B,resistant,variant,partial_emt,1144,29,-0.0989,0.000943,69,15548,-0.09234,0.002025,90
+G6PD,CKMT1B,resistant,variant,partial_nrf2,1144,29,-0.1281,1.774e-05,14,15548,-0.124,3.288e-05,22
+G6PD,CKMT1B,resistant,variant,partial_emt_nrf2,1144,29,-0.09585,0.001361,109,15548,-0.08828,0.003189,153
+G6PD,CKMT1B,resistant,variant,partial_common_essential_mean,1144,29,-0.1366,4.739e-06,5,15548,-0.1334,7.889e-06,9
+G6PD,CKMT1B,resistant,variant,target_copy_number_lines,1066,29,-0.1259,4.754e-05,11,15548,-0.1248,5.519e-05,13
+G6PD,CKMT1B,resistant,variant,partial_target_copy_number,1066,29,-0.1281,3.531e-05,10,15548,-0.1282,3.469e-05,10
+G6PD,CKMT1B,resistant,variant,without_top20_influential,1124,29,-0.09368,0.001904,83,15548,-0.07669,0.01109,256
+G6PD,CKMT1B,resistant,by_lineage,Lung,123,1,-0.155,0.08685,1680,15548,-0.155,0.08685,1680
+G6PD,CKMT1B,resistant,by_lineage,Lymphoid,96,1,-0.06067,0.5571,7627,15548,-0.06067,0.5571,7627
+G6PD,CKMT1B,resistant,by_lineage,CNS/Brain,86,1,-0.2698,0.012,212,15548,-0.2698,0.012,212
+G6PD,CKMT1B,resistant,by_lineage,Skin,74,1,-0.4869,1.088e-05,3,15548,-0.4869,1.088e-05,3
+G6PD,CKMT1B,resistant,by_lineage,Head and Neck,63,1,-0.04052,0.7526,10094,15548,-0.04052,0.7526,10094
+G6PD,CKMT1B,resistant,by_lineage,Esophagus/Stomach,62,1,-0.2241,0.07995,550,15548,-0.2241,0.07995,550
+G6PD,CKMT1B,resistant,by_lineage,Bowel,59,1,0.02449,0.8539,8683,15548,0.02449,0.8539,8683
+G6PD,CKMT1B,resistant,by_lineage,Ovary/Fallopian Tube,56,1,-0.1482,0.2757,2546,15548,-0.1482,0.2757,2546
+G6PD,CKMT1B,resistant,by_lineage,Breast,51,1,0.1,0.4851,12125,15548,0.1,0.4851,12125
+G6PD,CKMT1B,resistant,by_lineage,Soft Tissue,49,1,-0.05027,0.7316,5850,15547,-0.05027,0.7316,5850
+G6PD,CKMT1B,resistant,by_lineage,Bone,49,1,-0.04511,0.7583,5210,15548,-0.04511,0.7583,5210
+G6PD,CKMT1B,resistant,by_lineage,Pancreas,46,1,0.08652,0.5675,10051,15548,0.08652,0.5675,10051
+G6PD,CKMT1B,resistant,by_lineage,Myeloid,43,1,-0.03738,0.8119,5655,15548,-0.03738,0.8119,5655
+G6PD,CKMT1B,resistant,by_lineage,Peripheral Nervous System,40,1,0.05178,0.751,11001,15546,0.05178,0.751,11001
+G6PD,CKMT1B,resistant,by_lineage,Bladder/Urinary Tract,34,1,-0.1065,0.5489,2243,15548,-0.1065,0.5489,2243
+G6PD,CKMT1B,resistant,by_lineage,Biliary Tract,34,1,-0.1105,0.534,3228,15546,-0.1105,0.534,3228
+G6PD,CKMT1B,resistant,by_lineage,Uterus,34,1,0.004736,0.9788,8364,15548,0.004736,0.9788,8364
+G6PD,CKMT1B,resistant,by_lineage,Kidney,32,1,-0.1411,0.441,3294,15548,-0.1411,0.441,3294
+G6PD,CKMT1B,resistant,leave_one_lineage_out,Lung,1021,28,-0.1363,1.625e-05,7,15548,-0.1341,2.203e-05,7
+G6PD,CKMT1B,resistant,leave_one_lineage_out,Lymphoid,1048,28,-0.1425,4.836e-06,2,15548,-0.1366,1.19e-05,5
+G6PD,CKMT1B,resistant,leave_one_lineage_out,CNS/Brain,1058,28,-0.1212,9.621e-05,29,15548,-0.119,0.0001275,31
+G6PD,CKMT1B,resistant,leave_one_lineage_out,Skin,1070,28,-0.1088,0.0004336,43,15548,-0.1091,0.000415,39
+G6PD,CKMT1B,resistant,leave_one_lineage_out,Head and Neck,1081,28,-0.1444,2.515e-06,2,15548,-0.1384,6.489e-06,7
+G6PD,CKMT1B,resistant,leave_one_lineage_out,Esophagus/Stomach,1082,28,-0.132,1.688e-05,5,15548,-0.1291,2.586e-05,7
+G6PD,CKMT1B,resistant,leave_one_lineage_out,Bowel,1085,28,-0.1459,1.89e-06,2,15548,-0.1414,3.892e-06,5
+G6PD,CKMT1B,resistant,leave_one_lineage_out,Ovary/Fallopian Tube,1088,28,-0.1332,1.344e-05,7,15548,-0.1313,1.771e-05,8
+G6PD,CKMT1B,resistant,leave_one_lineage_out,Breast,1093,28,-0.1429,2.809e-06,5,15548,-0.1395,4.852e-06,9
+G6PD,CKMT1B,resistant,leave_one_lineage_out,Soft Tissue,1095,28,-0.1364,7.706e-06,3,15548,-0.1333,1.244e-05,6
+G6PD,CKMT1B,resistant,leave_one_lineage_out,Bone,1095,28,-0.1392,4.979e-06,6,15548,-0.1369,7.144e-06,8
+G6PD,CKMT1B,resistant,leave_one_lineage_out,Pancreas,1098,28,-0.1432,2.535e-06,3,15548,-0.1379,5.921e-06,6
+G6PD,CKMT1B,resistant,leave_one_lineage_out,Myeloid,1101,28,-0.1383,5.393e-06,3,15548,-0.1356,8.283e-06,6
+G6PD,CKMT1B,resistant,leave_one_lineage_out,Peripheral Nervous System,1104,28,-0.1405,3.656e-06,3,15548,-0.1376,5.798e-06,6
+G6PD,CKMT1B,resistant,leave_one_lineage_out,Bladder/Urinary Tract,1110,28,-0.1376,5.476e-06,6,15548,-0.1354,7.732e-06,5
+G6PD,CKMT1B,resistant,leave_one_lineage_out,Biliary Tract,1110,28,-0.1365,6.51e-06,5,15548,-0.1312,1.491e-05,8
+G6PD,CKMT1B,resistant,leave_one_lineage_out,Uterus,1110,28,-0.1402,3.617e-06,5,15548,-0.1369,6.127e-06,9
+G6PD,CKMT1B,resistant,leave_one_lineage_out,Kidney,1112,28,-0.1333,1.053e-05,7,15548,-0.1302,1.689e-05,8
+G6PD,CKMT1A,resistant,variant,lineage,1144,29,-0.135,6.032e-06,6,15548,-0.14,2.665e-06,2
+G6PD,CKMT1A,resistant,variant,lineage_x_growth_pattern,1144,60,-0.1297,1.813e-05,6,15548,-0.1319,1.316e-05,6
+G6PD,CKMT1A,resistant,variant,primary_disease,1144,82,-0.1082,0.0004101,64,15548,-0.1177,0.0001191,26
+G6PD,CKMT1A,resistant,variant,lineage_x_library,1144,84,-0.1319,1.631e-05,11,15548,-0.1371,7.452e-06,7
+G6PD,CKMT1A,resistant,variant,lineage_x_strandedness,1144,53,-0.1355,7.062e-06,8,15548,-0.1435,1.92e-06,3
+G6PD,CKMT1A,resistant,variant,lineage_x_medium,1144,88,-0.1273,3.292e-05,19,15548,-0.1355,9.874e-06,7
+G6PD,CKMT1A,resistant,variant,lineage_x_medium_fine,1144,147,-0.1347,1.956e-05,10,15548,-0.1423,6.424e-06,6
+G6PD,CKMT1A,resistant,variant,lineage_x_fbs,1144,86,-0.1443,2.398e-06,9,15548,-0.1467,1.641e-06,6
+G6PD,CKMT1A,resistant,variant,adherent_only,910,29,-0.128,0.000138,12,15548,-0.1362,4.932e-05,5
+G6PD,CKMT1A,resistant,variant,avana_screened,1041,29,-0.1358,1.436e-05,12,15548,-0.1407,6.937e-06,7
+G6PD,CKMT1A,resistant,variant,avana_only,820,28,-0.1357,0.0001262,15,15548,-0.1424,5.751e-05,9
+G6PD,CKMT1A,resistant,variant,ky_screened,254,19,-0.1098,0.09252,1678,15548,-0.1262,0.05293,835
+G6PD,CKMT1A,resistant,variant,stranded_only,465,28,-0.08371,0.08012,666,15548,-0.09081,0.05756,519
+G6PD,CKMT1A,resistant,variant,unstranded_only,679,25,-0.1675,1.648e-05,5,15548,-0.1809,3.163e-06,1
+G6PD,CKMT1A,resistant,variant,no_serum_free,1137,29,-0.1331,8.727e-06,9,15548,-0.139,3.39e-06,3
+G6PD,CKMT1A,resistant,variant,partial_emt,1144,29,-0.09601,0.001328,86,15548,-0.1001,0.000818,56
+G6PD,CKMT1A,resistant,variant,partial_nrf2,1144,29,-0.1272,2.039e-05,16,15548,-0.1315,1.05e-05,10
+G6PD,CKMT1A,resistant,variant,partial_emt_nrf2,1144,29,-0.09365,0.001753,129,15548,-0.09648,0.001264,93
+G6PD,CKMT1A,resistant,variant,partial_common_essential_mean,1144,29,-0.1353,5.773e-06,7,15548,-0.1409,2.323e-06,3
+G6PD,CKMT1A,resistant,variant,target_copy_number_lines,1066,29,-0.1242,6.044e-05,14,15548,-0.1347,1.33e-05,5
+G6PD,CKMT1A,resistant,variant,partial_target_copy_number,1066,29,-0.1269,4.193e-05,11,15548,-0.1369,9.642e-06,4
+G6PD,CKMT1A,resistant,variant,without_top20_influential,1124,29,-0.09155,0.002416,97,15548,-0.08415,0.00531,165
+G6PD,DHCR24,resistant,variant,lineage,1144,29,-0.1342,6.813e-06,7,15548,-0.1388,3.229e-06,3
+G6PD,DHCR24,resistant,variant,lineage_x_growth_pattern,1144,60,-0.1381,5e-06,3,15548,-0.1457,1.428e-06,3
+G6PD,DHCR24,resistant,variant,primary_disease,1144,82,-0.1412,3.803e-06,3,15548,-0.1432,2.751e-06,2
+G6PD,DHCR24,resistant,variant,lineage_x_library,1144,84,-0.1434,2.757e-06,3,15548,-0.1446,2.257e-06,2
+G6PD,DHCR24,resistant,variant,lineage_x_strandedness,1144,53,-0.14,3.392e-06,4,15548,-0.1441,1.73e-06,2
+G6PD,DHCR24,resistant,variant,lineage_x_medium,1144,88,-0.1365,8.463e-06,4,15548,-0.1437,2.725e-06,2
+G6PD,DHCR24,resistant,variant,lineage_x_medium_fine,1144,147,-0.1404,8.489e-06,4,15548,-0.1503,1.844e-06,3
+G6PD,DHCR24,resistant,variant,lineage_x_fbs,1144,86,-0.1483,1.262e-06,4,15548,-0.1533,5.342e-07,2
+G6PD,DHCR24,resistant,variant,adherent_only,910,29,-0.1398,3.098e-05,4,15548,-0.1427,2.093e-05,4
+G6PD,DHCR24,resistant,variant,avana_screened,1041,29,-0.1391,8.838e-06,9,15548,-0.1406,7.064e-06,8
+G6PD,DHCR24,resistant,variant,avana_only,820,28,-0.1288,0.0002759,28,15548,-0.1271,0.000333,36
+G6PD,DHCR24,resistant,variant,ky_screened,254,19,-0.1836,0.004651,121,15548,-0.2165,0.0008133,9
+G6PD,DHCR24,resistant,variant,stranded_only,465,28,-0.1135,0.01753,164,15548,-0.1282,0.007229,86
+G6PD,DHCR24,resistant,variant,unstranded_only,679,25,-0.1561,6.051e-05,13,15548,-0.1576,5.125e-05,12
+G6PD,DHCR24,resistant,variant,no_serum_free,1137,29,-0.1381,3.916e-06,4,15548,-0.1427,1.83e-06,2
+G6PD,DHCR24,resistant,variant,partial_emt,1144,29,-0.119,6.807e-05,8,15548,-0.1229,3.883e-05,4
+G6PD,DHCR24,resistant,variant,partial_nrf2,1144,29,-0.1408,2.349e-06,2,15548,-0.1456,1.048e-06,2
+G6PD,DHCR24,resistant,variant,partial_emt_nrf2,1144,29,-0.1259,2.526e-05,8,15548,-0.1296,1.422e-05,4
+G6PD,DHCR24,resistant,variant,partial_common_essential_mean,1144,29,-0.1358,5.352e-06,6,15548,-0.141,2.273e-06,2
+G6PD,DHCR24,resistant,variant,copy_number_lines,1066,29,-0.1354,1.195e-05,5,15548,-0.1426,3.963e-06,2
+G6PD,DHCR24,resistant,variant,partial_copy_number,1066,29,-0.1422,4.289e-06,2,15548,-0.149,1.449e-06,2
+G6PD,DHCR24,resistant,variant,target_copy_number_lines,1066,29,-0.1354,1.195e-05,5,15548,-0.1426,3.963e-06,2
+G6PD,DHCR24,resistant,variant,partial_target_copy_number,1066,29,-0.1383,7.885e-06,2,15548,-0.1448,2.859e-06,1
+G6PD,DHCR24,resistant,variant,without_top20_influential,1124,29,-0.09355,0.001932,107,15548,-0.09038,0.002747,123
+G6PD,DDX28,resistant,variant,lineage,1144,29,-0.133,8.219e-06,8,15548,-0.1245,3.052e-05,13
+G6PD,DDX28,resistant,variant,lineage_x_growth_pattern,1144,60,-0.1156,0.0001348,28,15548,-0.1133,0.0001854,39
+G6PD,DDX28,resistant,variant,primary_disease,1144,82,-0.1221,6.555e-05,25,15548,-0.1137,0.0002035,43
+G6PD,DDX28,resistant,variant,lineage_x_library,1144,84,-0.1261,3.811e-05,21,15548,-0.1221,6.706e-05,29
+G6PD,DDX28,resistant,variant,lineage_x_strandedness,1144,53,-0.1384,4.44e-06,5,15548,-0.1284,2.081e-05,14
+G6PD,DDX28,resistant,variant,lineage_x_medium,1144,88,-0.1319,1.703e-05,11,15548,-0.1281,2.959e-05,16
+G6PD,DDX28,resistant,variant,lineage_x_medium_fine,1144,147,-0.1317,3.012e-05,16,15548,-0.1264,6.206e-05,25
+G6PD,DDX28,resistant,variant,lineage_x_fbs,1144,86,-0.1377,6.926e-06,13,15548,-0.1316,1.749e-05,20
+G6PD,DDX28,resistant,variant,adherent_only,910,29,-0.1079,0.001331,61,15548,-0.1093,0.001149,67
+G6PD,DDX28,resistant,variant,avana_screened,1041,29,-0.123,8.665e-05,29,15548,-0.1151,0.0002409,46
+G6PD,DDX28,resistant,variant,avana_only,820,28,-0.1352,0.0001334,16,15548,-0.1279,0.0003049,33
+G6PD,DDX28,resistant,variant,ky_screened,254,19,-0.1011,0.1214,2084,15548,-0.08302,0.2038,2678
+G6PD,DDX28,resistant,variant,stranded_only,465,28,-0.1614,0.000699,10,15548,-0.1553,0.00111,15
+G6PD,DDX28,resistant,variant,unstranded_only,679,25,-0.1229,0.00162,150,15548,-0.1093,0.005095,298
+G6PD,DDX28,resistant,variant,no_serum_free,1137,29,-0.1336,8.004e-06,8,15548,-0.1254,2.813e-05,15
+G6PD,DDX28,resistant,variant,partial_emt,1144,29,-0.1177,8.176e-05,11,15548,-0.1077,0.0003156,25
+G6PD,DDX28,resistant,variant,partial_nrf2,1144,29,-0.1367,4.604e-06,7,15548,-0.1269,2.134e-05,18
+G6PD,DDX28,resistant,variant,partial_emt_nrf2,1144,29,-0.1222,4.341e-05,16,15548,-0.111,0.0002055,28
+G6PD,DDX28,resistant,variant,partial_common_essential_mean,1144,29,-0.1339,7.227e-06,9,15548,-0.1254,2.671e-05,14
+G6PD,DDX28,resistant,variant,copy_number_lines,1066,29,-0.1251,5.302e-05,13,15548,-0.1156,0.0001905,30
+G6PD,DDX28,resistant,variant,partial_copy_number,1066,29,-0.1204,0.0001017,21,15548,-0.1089,0.0004416,54
+G6PD,DDX28,resistant,variant,target_copy_number_lines,1066,29,-0.1251,5.302e-05,13,15548,-0.1156,0.0001905,30
+G6PD,DDX28,resistant,variant,partial_target_copy_number,1066,29,-0.1239,6.344e-05,15,15548,-0.1145,0.0002209,25
+G6PD,DDX28,resistant,variant,without_top20_influential,1124,29,-0.09059,0.002685,118,15548,-0.07536,0.01258,308
+G6PD,BICDL1,resistant,variant,lineage,1144,29,-0.1326,8.784e-06,9,15548,-0.1239,3.303e-05,14
+G6PD,BICDL1,resistant,variant,lineage_x_growth_pattern,1144,60,-0.1225,5.249e-05,15,15548,-0.1172,0.0001088,28
+G6PD,BICDL1,resistant,variant,primary_disease,1144,82,-0.1139,0.0001978,45,15548,-0.1158,0.0001546,33
+G6PD,BICDL1,resistant,variant,lineage_x_library,1144,84,-0.1498,9.561e-07,2,15548,-0.1379,6.589e-06,5
+G6PD,BICDL1,resistant,variant,lineage_x_strandedness,1144,53,-0.1295,1.763e-05,13,15548,-0.125,3.435e-05,19
+G6PD,BICDL1,resistant,variant,lineage_x_medium,1144,88,-0.1339,1.246e-05,7,15548,-0.1206,8.502e-05,30
+G6PD,BICDL1,resistant,variant,lineage_x_medium_fine,1144,147,-0.1391,1.03e-05,5,15548,-0.126,6.544e-05,26
+G6PD,BICDL1,resistant,variant,lineage_x_fbs,1144,86,-0.1375,7.083e-06,14,15548,-0.1273,3.27e-05,29
+G6PD,BICDL1,resistant,variant,adherent_only,910,29,-0.1264,0.0001672,15,15548,-0.1222,0.0002762,29
+G6PD,BICDL1,resistant,variant,avana_screened,1041,29,-0.1505,1.503e-06,2,15548,-0.14,7.714e-06,9
+G6PD,BICDL1,resistant,variant,avana_only,820,28,-0.1394,8.231e-05,11,15548,-0.1266,0.0003515,37
+G6PD,BICDL1,resistant,variant,ky_screened,254,19,-0.09192,0.1593,2589,15548,-0.08256,0.2063,2709
+G6PD,BICDL1,resistant,variant,stranded_only,465,28,-0.09109,0.0568,488,15548,-0.0844,0.07766,706
+G6PD,BICDL1,resistant,variant,unstranded_only,679,25,-0.1516,9.869e-05,17,15548,-0.1469,0.0001606,28
+G6PD,BICDL1,resistant,variant,no_serum_free,1137,29,-0.1343,7.195e-06,7,15548,-0.1257,2.707e-05,14
+G6PD,BICDL1,resistant,variant,partial_emt,1144,29,-0.09257,0.001973,100,15548,-0.07831,0.008899,228
+G6PD,BICDL1,resistant,variant,partial_nrf2,1144,29,-0.1248,2.943e-05,19,15548,-0.1161,0.0001019,36
+G6PD,BICDL1,resistant,variant,partial_emt_nrf2,1144,29,-0.09024,0.002571,154,15548,-0.07577,0.01142,336
+G6PD,BICDL1,resistant,variant,partial_common_essential_mean,1144,29,-0.1348,6.238e-06,8,15548,-0.1264,2.319e-05,12
+G6PD,BICDL1,resistant,variant,copy_number_lines,1066,29,-0.1316,2.099e-05,6,15548,-0.12,0.0001064,18
+G6PD,BICDL1,resistant,variant,partial_copy_number,1066,29,-0.1214,8.914e-05,15,15548,-0.1114,0.0003263,37
+G6PD,BICDL1,resistant,variant,target_copy_number_lines,1066,29,-0.1316,2.099e-05,6,15548,-0.12,0.0001064,18
+G6PD,BICDL1,resistant,variant,partial_target_copy_number,1066,29,-0.1336,1.588e-05,4,15548,-0.1221,8.132e-05,17
+G6PD,BICDL1,resistant,variant,without_top20_influential,1124,29,-0.08971,0.002953,94,15548,-0.07396,0.01432,286
+G6PD,EPB41L4B,resistant,variant,lineage,1144,29,-0.1313,1.087e-05,10,15548,-0.1348,6.197e-06,6
+G6PD,EPB41L4B,resistant,variant,lineage_x_growth_pattern,1144,60,-0.1527,4.296e-07,1,15548,-0.1574,1.862e-07,1
+G6PD,EPB41L4B,resistant,variant,primary_disease,1144,82,-0.1306,1.947e-05,9,15548,-0.1378,6.487e-06,5
+G6PD,EPB41L4B,resistant,variant,lineage_x_library,1144,84,-0.1249,4.513e-05,23,15548,-0.1333,1.326e-05,12
+G6PD,EPB41L4B,resistant,variant,lineage_x_strandedness,1144,53,-0.1429,2.141e-06,2,15548,-0.1394,3.797e-06,6
+G6PD,EPB41L4B,resistant,variant,lineage_x_medium,1144,88,-0.1341,1.22e-05,6,15548,-0.1381,6.59e-06,6
+G6PD,EPB41L4B,resistant,variant,lineage_x_medium_fine,1144,147,-0.146,3.63e-06,3,15548,-0.1427,6.061e-06,5
+G6PD,EPB41L4B,resistant,variant,lineage_x_fbs,1144,86,-0.1449,2.183e-06,7,15548,-0.1472,1.512e-06,5
+G6PD,EPB41L4B,resistant,variant,adherent_only,910,29,-0.1548,3.867e-06,2,15548,-0.1615,1.418e-06,2
+G6PD,EPB41L4B,resistant,variant,avana_screened,1041,29,-0.1312,2.792e-05,19,15548,-0.1447,3.748e-06,3
+G6PD,EPB41L4B,resistant,variant,avana_only,820,28,-0.122,0.0005752,53,15548,-0.1344,0.0001472,21
+G6PD,EPB41L4B,resistant,variant,ky_screened,254,19,-0.1554,0.01686,392,15548,-0.1234,0.05833,915
+G6PD,EPB41L4B,resistant,variant,stranded_only,465,28,-0.1193,0.01244,124,15548,-0.1058,0.02683,259
+G6PD,EPB41L4B,resistant,variant,unstranded_only,679,25,-0.1552,6.636e-05,15,15548,-0.153,8.453e-05,17
+G6PD,EPB41L4B,resistant,variant,no_serum_free,1137,29,-0.1319,1.044e-05,10,15548,-0.1351,6.293e-06,6
+G6PD,EPB41L4B,resistant,variant,partial_emt,1144,29,-0.1049,0.0004501,41,15548,-0.1056,0.0004121,34
+G6PD,EPB41L4B,resistant,variant,partial_nrf2,1144,29,-0.1373,4.231e-06,6,15548,-0.1401,2.65e-06,3
+G6PD,EPB41L4B,resistant,variant,partial_emt_nrf2,1144,29,-0.113,0.0001562,27,15548,-0.1131,0.0001552,20
+G6PD,EPB41L4B,resistant,variant,partial_common_essential_mean,1144,29,-0.1319,9.938e-06,10,15548,-0.136,5.203e-06,5
+G6PD,EPB41L4B,resistant,variant,copy_number_lines,1066,29,-0.1311,2.252e-05,7,15548,-0.1346,1.35e-05,6
+G6PD,EPB41L4B,resistant,variant,partial_copy_number,1066,29,-0.1278,3.657e-05,9,15548,-0.1314,2.193e-05,7
+G6PD,EPB41L4B,resistant,variant,target_copy_number_lines,1066,29,-0.1311,2.252e-05,7,15548,-0.1346,1.35e-05,6
+G6PD,EPB41L4B,resistant,variant,partial_target_copy_number,1066,29,-0.1301,2.651e-05,7,15548,-0.1323,1.931e-05,7
+G6PD,EPB41L4B,resistant,variant,without_top20_influential,1124,29,-0.0881,0.003513,175,15548,-0.07448,0.01366,400
+G6PD,SLC7A11,sensitive,variant,lineage,1144,29,0.2515,1.457e-17,1,15548,0.2522,1.185e-17,1
+G6PD,SLC7A11,sensitive,variant,lineage_x_growth_pattern,1144,60,0.2392,1.393e-15,1,15548,0.2394,1.304e-15,1
+G6PD,SLC7A11,sensitive,variant,primary_disease,1144,82,0.2354,7.511e-15,1,15548,0.2363,5.837e-15,1
+G6PD,SLC7A11,sensitive,variant,lineage_x_library,1144,84,0.2489,1.934e-16,1,15548,0.2475,2.856e-16,1
+G6PD,SLC7A11,sensitive,variant,lineage_x_strandedness,1144,53,0.2527,2.295e-17,1,15548,0.2544,1.379e-17,1
+G6PD,SLC7A11,sensitive,variant,lineage_x_medium,1144,88,0.2555,3.211e-17,1,15548,0.2654,1.691e-18,1
+G6PD,SLC7A11,sensitive,variant,lineage_x_medium_fine,1144,147,0.251,8.296e-16,1,15548,0.2594,8.184e-17,1
+G6PD,SLC7A11,sensitive,variant,lineage_x_fbs,1144,86,0.2474,3.097e-16,1,15548,0.2551,3.407e-17,1
+G6PD,SLC7A11,sensitive,variant,adherent_only,910,29,0.2406,4.465e-13,1,15548,0.2406,4.468e-13,1
+G6PD,SLC7A11,sensitive,variant,avana_screened,1041,29,0.2709,1.679e-18,1,15548,0.2718,1.283e-18,1
+G6PD,SLC7A11,sensitive,variant,avana_only,820,28,0.2493,1.066e-12,1,15548,0.2485,1.265e-12,1
+G6PD,SLC7A11,sensitive,variant,ky_screened,254,19,0.2383,0.0002203,2,15548,0.2346,0.000278,2
+G6PD,SLC7A11,sensitive,variant,stranded_only,465,28,0.1985,2.859e-05,1,15548,0.1955,3.808e-05,1
+G6PD,SLC7A11,sensitive,variant,unstranded_only,679,25,0.2923,2.288e-14,1,15548,0.2965,9.259e-15,1
+G6PD,SLC7A11,sensitive,variant,no_serum_free,1137,29,0.2546,7.191e-18,1,15548,0.2557,5.139e-18,1
+G6PD,SLC7A11,sensitive,variant,partial_emt,1144,29,0.2489,3.29e-17,1,15548,0.2474,5.215e-17,1
+G6PD,SLC7A11,sensitive,variant,partial_nrf2,1144,29,0.251,1.743e-17,1,15548,0.2549,5.442e-18,1
+G6PD,SLC7A11,sensitive,variant,partial_emt_nrf2,1144,29,0.2593,1.434e-18,1,15548,0.2596,1.279e-18,1
+G6PD,SLC7A11,sensitive,variant,partial_common_essential_mean,1144,29,0.2503,2.171e-17,1,15548,0.2509,1.822e-17,1
+G6PD,SLC7A11,sensitive,variant,copy_number_lines,1066,29,0.26,1.697e-17,1,15548,0.26,1.695e-17,1
+G6PD,SLC7A11,sensitive,variant,partial_copy_number,1066,29,0.2375,9.295e-15,1,15548,0.2377,8.823e-15,1
+G6PD,SLC7A11,sensitive,variant,target_copy_number_lines,1066,29,0.26,1.697e-17,1,15548,0.26,1.695e-17,1
+G6PD,SLC7A11,sensitive,variant,partial_target_copy_number,1066,29,0.2587,2.566e-17,1,15548,0.2578,3.274e-17,1
+G6PD,SLC7A11,sensitive,variant,without_top20_influential,1124,29,0.214,8.087e-13,1,15548,0.2088,2.905e-12,1
+G6PD,SLC7A11,sensitive,by_lineage,Lung,123,1,0.238,0.008038,97,15548,0.238,0.008038,97
+G6PD,SLC7A11,sensitive,by_lineage,Lymphoid,96,1,0.1962,0.05542,120,15548,0.1962,0.05542,120
+G6PD,SLC7A11,sensitive,by_lineage,CNS/Brain,86,1,0.4972,1.115e-06,2,15548,0.4972,1.115e-06,2
+G6PD,SLC7A11,sensitive,by_lineage,Skin,74,1,0.2489,0.0325,1298,15548,0.2489,0.0325,1298
+G6PD,SLC7A11,sensitive,by_lineage,Head and Neck,63,1,0.16,0.2104,340,15548,0.16,0.2104,340
+G6PD,SLC7A11,sensitive,by_lineage,Esophagus/Stomach,62,1,0.3155,0.01251,79,15548,0.3155,0.01251,79
+G6PD,SLC7A11,sensitive,by_lineage,Bowel,59,1,0.2875,0.02725,235,15548,0.2875,0.02725,235
+G6PD,SLC7A11,sensitive,by_lineage,Ovary/Fallopian Tube,56,1,0.09371,0.4921,3156,15548,0.09371,0.4921,3156
+G6PD,SLC7A11,sensitive,by_lineage,Breast,51,1,0.2387,0.09158,581,15548,0.2387,0.09158,581
+G6PD,SLC7A11,sensitive,by_lineage,Soft Tissue,49,1,0.1863,0.1999,949,15547,0.1863,0.1999,949
+G6PD,SLC7A11,sensitive,by_lineage,Bone,49,1,0.1257,0.3894,3382,15548,0.1257,0.3894,3382
+G6PD,SLC7A11,sensitive,by_lineage,Pancreas,46,1,0.4025,0.005548,123,15548,0.4025,0.005548,123
+G6PD,SLC7A11,sensitive,by_lineage,Myeloid,43,1,0.1922,0.2168,2241,15548,0.1922,0.2168,2241
+G6PD,SLC7A11,sensitive,by_lineage,Peripheral Nervous System,40,1,0.355,0.0246,82,15546,0.355,0.0246,82
+G6PD,SLC7A11,sensitive,by_lineage,Bladder/Urinary Tract,34,1,0.2581,0.1406,2593,15548,0.2581,0.1406,2593
+G6PD,SLC7A11,sensitive,by_lineage,Biliary Tract,34,1,0.2098,0.2337,2157,15546,0.2098,0.2337,2157
+G6PD,SLC7A11,sensitive,by_lineage,Uterus,34,1,0.2626,0.1334,952,15548,0.2626,0.1334,952
+G6PD,SLC7A11,sensitive,by_lineage,Kidney,32,1,0.2889,0.1088,581,15548,0.2889,0.1088,581
+G6PD,SLC7A11,sensitive,leave_one_lineage_out,Lung,1021,28,0.2551,3.09e-16,1,15548,0.2569,1.921e-16,1
+G6PD,SLC7A11,sensitive,leave_one_lineage_out,Lymphoid,1048,28,0.2541,1.66e-16,1,15548,0.2537,1.828e-16,1
+G6PD,SLC7A11,sensitive,leave_one_lineage_out,CNS/Brain,1058,28,0.2275,1.417e-13,1,15548,0.23,7.637e-14,1
+G6PD,SLC7A11,sensitive,leave_one_lineage_out,Skin,1070,28,0.2502,2.384e-16,1,15548,0.2498,2.645e-16,1
+G6PD,SLC7A11,sensitive,leave_one_lineage_out,Head and Neck,1081,28,0.2559,3.185e-17,1,15548,0.2571,2.245e-17,1
+G6PD,SLC7A11,sensitive,leave_one_lineage_out,Esophagus/Stomach,1082,28,0.2468,4.223e-16,1,15548,0.2469,4.043e-16,1
+G6PD,SLC7A11,sensitive,leave_one_lineage_out,Bowel,1085,28,0.2509,1.178e-16,1,15548,0.2512,1.08e-16,1
+G6PD,SLC7A11,sensitive,leave_one_lineage_out,Ovary/Fallopian Tube,1088,28,0.2591,9.647e-18,1,15548,0.2603,6.912e-18,1
+G6PD,SLC7A11,sensitive,leave_one_lineage_out,Breast,1093,28,0.2523,6.161e-17,1,15548,0.2521,6.432e-17,1
+G6PD,SLC7A11,sensitive,leave_one_lineage_out,Soft Tissue,1095,28,0.2536,3.873e-17,1,15548,0.255,2.568e-17,1
+G6PD,SLC7A11,sensitive,leave_one_lineage_out,Bone,1095,28,0.2587,8.487e-18,1,15548,0.2588,8.377e-18,1
+G6PD,SLC7A11,sensitive,leave_one_lineage_out,Pancreas,1098,28,0.2455,3.693e-16,1,15548,0.2459,3.281e-16,1
+G6PD,SLC7A11,sensitive,leave_one_lineage_out,Myeloid,1101,28,0.2529,3.896e-17,1,15548,0.255,2.094e-17,1
+G6PD,SLC7A11,sensitive,leave_one_lineage_out,Peripheral Nervous System,1104,28,0.2486,1.224e-16,1,15548,0.2496,9.291e-17,1
+G6PD,SLC7A11,sensitive,leave_one_lineage_out,Bladder/Urinary Tract,1110,28,0.2516,4.209e-17,1,15548,0.2527,3.056e-17,1
+G6PD,SLC7A11,sensitive,leave_one_lineage_out,Biliary Tract,1110,28,0.2531,2.698e-17,1,15548,0.2542,1.995e-17,1
+G6PD,SLC7A11,sensitive,leave_one_lineage_out,Uterus,1110,28,0.2497,7.462e-17,1,15548,0.2505,5.939e-17,1
+G6PD,SLC7A11,sensitive,leave_one_lineage_out,Kidney,1112,28,0.2494,7.502e-17,1,15548,0.2502,5.971e-17,1
+G6PD,HRH1,sensitive,variant,lineage,1144,29,0.1518,3.465e-07,2,15548,0.1516,3.599e-07,5
+G6PD,HRH1,sensitive,variant,lineage_x_growth_pattern,1144,60,0.1234,4.562e-05,13,15548,0.1231,4.815e-05,12
+G6PD,HRH1,sensitive,variant,primary_disease,1144,82,0.1204,8.358e-05,13,15548,0.117,0.0001314,14
+G6PD,HRH1,sensitive,variant,lineage_x_library,1144,84,0.149,1.092e-06,3,15548,0.1469,1.55e-06,5
+G6PD,HRH1,sensitive,variant,lineage_x_strandedness,1144,53,0.1486,8.131e-07,4,15548,0.1508,5.559e-07,5
+G6PD,HRH1,sensitive,variant,lineage_x_medium,1144,88,0.1375,7.242e-06,7,15548,0.1449,2.226e-06,5
+G6PD,HRH1,sensitive,variant,lineage_x_medium_fine,1144,147,0.1325,2.67e-05,6,15548,0.133,2.514e-05,7
+G6PD,HRH1,sensitive,variant,lineage_x_fbs,1144,86,0.1539,4.812e-07,3,15548,0.1478,1.351e-06,3
+G6PD,HRH1,sensitive,variant,adherent_only,910,29,0.1238,0.0002282,33,15548,0.1232,0.0002459,37
+G6PD,HRH1,sensitive,variant,avana_screened,1041,29,0.1454,3.393e-06,5,15548,0.1443,4.003e-06,6
+G6PD,HRH1,sensitive,variant,avana_only,820,28,0.1531,1.498e-05,4,15548,0.1489,2.566e-05,5
+G6PD,HRH1,sensitive,variant,ky_screened,254,19,0.04593,0.4825,2148,15548,0.05795,0.3755,1845
+G6PD,HRH1,sensitive,variant,stranded_only,465,28,0.09283,0.05221,459,15548,0.1006,0.03529,297
+G6PD,HRH1,sensitive,variant,unstranded_only,679,25,0.1908,8.752e-07,2,15548,0.1911,8.398e-07,4
+G6PD,HRH1,sensitive,variant,no_serum_free,1137,29,0.1509,4.444e-07,3,15548,0.1515,4.017e-07,5
+G6PD,HRH1,sensitive,variant,partial_emt,1144,29,0.1245,3.058e-05,4,15548,0.1206,5.43e-05,6
+G6PD,HRH1,sensitive,variant,partial_nrf2,1144,29,0.1373,4.229e-06,5,15548,0.1387,3.362e-06,5
+G6PD,HRH1,sensitive,variant,partial_emt_nrf2,1144,29,0.1154,0.0001135,5,15548,0.1127,0.0001643,7
+G6PD,HRH1,sensitive,variant,partial_common_essential_mean,1144,29,0.1525,3.109e-07,2,15548,0.1526,3.048e-07,5
+G6PD,HRH1,sensitive,variant,copy_number_lines,1066,29,0.1536,6.608e-07,3,15548,0.1514,9.607e-07,5
+G6PD,HRH1,sensitive,variant,partial_copy_number,1066,29,0.15,1.227e-06,4,15548,0.1459,2.389e-06,5
+G6PD,HRH1,sensitive,variant,target_copy_number_lines,1066,29,0.1536,6.608e-07,3,15548,0.1514,9.607e-07,5
+G6PD,HRH1,sensitive,variant,partial_target_copy_number,1066,29,0.1512,9.951e-07,3,15548,0.1495,1.322e-06,5
+G6PD,HRH1,sensitive,variant,without_top20_influential,1124,29,0.1071,0.0003836,22,15548,0.09554,0.001542,68
+G6PD,HRH1,sensitive,by_lineage,Lung,123,1,0.2072,0.02151,237,15548,0.2072,0.02151,237
+G6PD,HRH1,sensitive,by_lineage,Lymphoid,96,1,-0.128,0.214,11943,15548,-0.128,0.214,11943
+G6PD,HRH1,sensitive,by_lineage,CNS/Brain,86,1,0.2626,0.01456,622,15548,0.2626,0.01456,622
+G6PD,HRH1,sensitive,by_lineage,Skin,74,1,0.3976,0.000452,161,15548,0.3976,0.000452,161
+G6PD,HRH1,sensitive,by_lineage,Head and Neck,63,1,-0.02813,0.8268,4841,15548,-0.02813,0.8268,4841
+G6PD,HRH1,sensitive,by_lineage,Esophagus/Stomach,62,1,0.2628,0.03904,239,15548,0.2628,0.03904,239
+G6PD,HRH1,sensitive,by_lineage,Bowel,59,1,0.1255,0.3437,2784,15548,0.1255,0.3437,2784
+G6PD,HRH1,sensitive,by_lineage,Ovary/Fallopian Tube,56,1,0.05714,0.6757,4440,15548,0.05714,0.6757,4440
+G6PD,HRH1,sensitive,by_lineage,Breast,51,1,-0.1451,0.3098,12470,15548,-0.1451,0.3098,12470
+G6PD,HRH1,sensitive,by_lineage,Soft Tissue,49,1,-0.08781,0.5485,11332,15547,-0.08781,0.5485,11332
+G6PD,HRH1,sensitive,by_lineage,Bone,49,1,-0.04158,0.7767,10215,15548,-0.04158,0.7767,10215
+G6PD,HRH1,sensitive,by_lineage,Pancreas,46,1,0.3337,0.02343,419,15548,0.3337,0.02343,419
+G6PD,HRH1,sensitive,by_lineage,Myeloid,43,1,0.3481,0.02216,284,15548,0.3481,0.02216,284
+G6PD,HRH1,sensitive,by_lineage,Peripheral Nervous System,40,1,0.2035,0.2079,925,15546,0.2035,0.2079,925
+G6PD,HRH1,sensitive,by_lineage,Bladder/Urinary Tract,34,1,0.31,0.07438,1557,15548,0.31,0.07438,1557
+G6PD,HRH1,sensitive,by_lineage,Biliary Tract,34,1,-0.1169,0.5103,12494,15546,-0.1169,0.5103,12494
+G6PD,HRH1,sensitive,by_lineage,Uterus,34,1,0.2358,0.1795,1239,15548,0.2358,0.1795,1239
+G6PD,HRH1,sensitive,by_lineage,Kidney,32,1,-0.03372,0.8546,8620,15548,-0.03372,0.8546,8620
+G6PD,HRH1,sensitive,leave_one_lineage_out,Lung,1021,28,0.1456,4.05e-06,5,15548,0.1435,5.599e-06,6
+G6PD,HRH1,sensitive,leave_one_lineage_out,Lymphoid,1048,28,0.1587,3.448e-07,4,15548,0.1582,3.774e-07,5
+G6PD,HRH1,sensitive,leave_one_lineage_out,CNS/Brain,1058,28,0.1357,1.236e-05,8,15548,0.1335,1.692e-05,6
+G6PD,HRH1,sensitive,leave_one_lineage_out,Skin,1070,28,0.1337,1.483e-05,4,15548,0.1322,1.844e-05,6
+G6PD,HRH1,sensitive,leave_one_lineage_out,Head and Neck,1081,28,0.159,2.114e-07,5,15548,0.1581,2.477e-07,5
+G6PD,HRH1,sensitive,leave_one_lineage_out,Esophagus/Stomach,1082,28,0.1431,3.048e-06,4,15548,0.1437,2.772e-06,5
+G6PD,HRH1,sensitive,leave_one_lineage_out,Bowel,1085,28,0.1533,5.427e-07,4,15548,0.1529,5.787e-07,5
+G6PD,HRH1,sensitive,leave_one_lineage_out,Ovary/Fallopian Tube,1088,28,0.1567,2.876e-07,2,15548,0.1558,3.419e-07,3
+G6PD,HRH1,sensitive,leave_one_lineage_out,Breast,1093,28,0.1636,7.815e-08,3,15548,0.1645,6.625e-08,4
+G6PD,HRH1,sensitive,leave_one_lineage_out,Soft Tissue,1095,28,0.1653,5.588e-08,2,15548,0.1669,4.131e-08,2
+G6PD,HRH1,sensitive,leave_one_lineage_out,Bone,1095,28,0.1619,1.04e-07,2,15548,0.1621,1.008e-07,3
+G6PD,HRH1,sensitive,leave_one_lineage_out,Pancreas,1098,28,0.1472,1.305e-06,4,15548,0.1468,1.394e-06,5
+G6PD,HRH1,sensitive,leave_one_lineage_out,Myeloid,1101,28,0.1464,1.452e-06,5,15548,0.1481,1.096e-06,5
+G6PD,HRH1,sensitive,leave_one_lineage_out,Peripheral Nervous System,1104,28,0.1516,5.83e-07,3,15548,0.151,6.381e-07,5
+G6PD,HRH1,sensitive,leave_one_lineage_out,Bladder/Urinary Tract,1110,28,0.1503,6.773e-07,3,15548,0.1511,5.918e-07,4
+G6PD,HRH1,sensitive,leave_one_lineage_out,Biliary Tract,1110,28,0.1586,1.551e-07,2,15548,0.1577,1.84e-07,2
+G6PD,HRH1,sensitive,leave_one_lineage_out,Uterus,1110,28,0.149,8.387e-07,5,15548,0.1489,8.522e-07,6
+G6PD,HRH1,sensitive,leave_one_lineage_out,Kidney,1112,28,0.1549,2.924e-07,2,15548,0.1543,3.279e-07,4
+G6PD,HTR7,sensitive,variant,lineage,1144,29,0.1509,4.082e-07,3,15548,0.1236,3.493e-05,25
+G6PD,HTR7,sensitive,variant,lineage_x_growth_pattern,1144,60,0.1323,1.231e-05,5,15548,0.1073,0.0003984,65
+G6PD,HTR7,sensitive,variant,primary_disease,1144,82,0.1302,2.058e-05,3,15548,0.1093,0.0003584,25
+G6PD,HTR7,sensitive,variant,lineage_x_library,1144,84,0.1449,2.161e-06,5,15548,0.1189,0.0001034,31
+G6PD,HTR7,sensitive,variant,lineage_x_strandedness,1144,53,0.1487,7.925e-07,2,15548,0.1265,2.765e-05,15
+G6PD,HTR7,sensitive,variant,lineage_x_medium,1144,88,0.1713,2.106e-08,2,15548,0.1354,1.003e-05,7
+G6PD,HTR7,sensitive,variant,lineage_x_medium_fine,1144,147,0.1621,2.642e-07,2,15548,0.1176,0.0001956,20
+G6PD,HTR7,sensitive,variant,lineage_x_fbs,1144,86,0.1636,8.639e-08,2,15548,0.1212,7.722e-05,27
+G6PD,HTR7,sensitive,variant,adherent_only,910,29,0.1531,4.959e-06,5,15548,0.1324,8.066e-05,18
+G6PD,HTR7,sensitive,variant,avana_screened,1041,29,0.1515,1.27e-06,3,15548,0.1294,3.615e-05,17
+G6PD,HTR7,sensitive,variant,avana_only,820,28,0.1509,1.992e-05,5,15548,0.1313,0.0002081,20
+G6PD,HTR7,sensitive,variant,ky_screened,254,19,0.04501,0.4913,2201,15548,0.05081,0.4372,2233
+G6PD,HTR7,sensitive,variant,stranded_only,465,28,0.1741,0.0002512,3,15548,0.1157,0.01538,115
+G6PD,HTR7,sensitive,variant,unstranded_only,679,25,0.1357,0.0004983,66,15548,0.1387,0.0003703,72
+G6PD,HTR7,sensitive,variant,no_serum_free,1137,29,0.1521,3.583e-07,2,15548,0.1244,3.275e-05,22
+G6PD,HTR7,sensitive,variant,partial_emt,1144,29,0.1254,2.689e-05,3,15548,0.09084,0.002397,67
+G6PD,HTR7,sensitive,variant,partial_nrf2,1144,29,0.1417,2.025e-06,2,15548,0.1137,0.000142,26
+G6PD,HTR7,sensitive,variant,partial_emt_nrf2,1144,29,0.1205,5.541e-05,3,15548,0.08559,0.004255,75
+G6PD,HTR7,sensitive,variant,partial_common_essential_mean,1144,29,0.151,4.053e-07,3,15548,0.1248,2.927e-05,23
+G6PD,HTR7,sensitive,variant,copy_number_lines,1066,29,0.1519,8.864e-07,4,15548,0.1249,5.424e-05,20
+G6PD,HTR7,sensitive,variant,partial_copy_number,1066,29,0.1534,6.971e-07,4,15548,0.1263,4.508e-05,20
+G6PD,HTR7,sensitive,variant,target_copy_number_lines,1066,29,0.1519,8.864e-07,4,15548,0.1249,5.424e-05,20
+G6PD,HTR7,sensitive,variant,partial_target_copy_number,1066,29,0.1502,1.19e-06,4,15548,0.1237,6.477e-05,24
+G6PD,HTR7,sensitive,variant,without_top20_influential,1124,29,0.1083,0.0003285,19,15548,0.07061,0.0194,503
+G6PD,HTR7,sensitive,by_lineage,Lung,123,1,0.165,0.06817,670,15548,0.165,0.06817,670
+G6PD,HTR7,sensitive,by_lineage,Lymphoid,96,1,0.01373,0.8944,3605,15548,0.01373,0.8944,3605
+G6PD,HTR7,sensitive,by_lineage,CNS/Brain,86,1,0.2826,0.008384,423,15548,0.2826,0.008384,423
+G6PD,HTR7,sensitive,by_lineage,Skin,74,1,0.4176,0.0002142,103,15548,0.4176,0.0002142,103
+G6PD,HTR7,sensitive,by_lineage,Head and Neck,63,1,0.02578,0.8411,2668,15548,0.02578,0.8411,2668
+G6PD,HTR7,sensitive,by_lineage,Esophagus/Stomach,62,1,0.1599,0.2143,1364,15548,0.1599,0.2143,1364
+G6PD,HTR7,sensitive,by_lineage,Bowel,59,1,-0.1559,0.2382,13883,15548,-0.1559,0.2382,13883
+G6PD,HTR7,sensitive,by_lineage,Ovary/Fallopian Tube,56,1,0.2668,0.04681,260,15548,0.2668,0.04681,260
+G6PD,HTR7,sensitive,by_lineage,Breast,51,1,-0.177,0.2139,13352,15548,-0.177,0.2139,13352
+G6PD,HTR7,sensitive,by_lineage,Soft Tissue,49,1,0.2271,0.1166,491,15547,0.2271,0.1166,491
+G6PD,HTR7,sensitive,by_lineage,Bone,49,1,-0.001737,0.9905,8632,15548,-0.001737,0.9905,8632
+G6PD,HTR7,sensitive,by_lineage,Pancreas,46,1,0.2241,0.1344,1708,15548,0.2241,0.1344,1708
+G6PD,HTR7,sensitive,by_lineage,Myeloid,43,1,0.04979,0.7512,6691,15548,0.04979,0.7512,6691
+G6PD,HTR7,sensitive,by_lineage,Peripheral Nervous System,40,1,0.2389,0.1377,594,15546,0.2389,0.1377,594
+G6PD,HTR7,sensitive,by_lineage,Bladder/Urinary Tract,34,1,0.1355,0.4447,6268,15548,0.1355,0.4447,6268
+G6PD,HTR7,sensitive,by_lineage,Biliary Tract,34,1,0.1728,0.3285,3006,15546,0.1728,0.3285,3006
+G6PD,HTR7,sensitive,by_lineage,Uterus,34,1,-0.3781,0.02746,15321,15548,-0.3781,0.02746,15321
+G6PD,HTR7,sensitive,by_lineage,Kidney,32,1,0.09168,0.6178,4292,15548,0.09168,0.6178,4292
+G6PD,HTR7,sensitive,leave_one_lineage_out,Lung,1021,28,0.1459,3.882e-06,4,15548,0.1188,0.000175,42
+G6PD,HTR7,sensitive,leave_one_lineage_out,Lymphoid,1048,28,0.1599,2.825e-07,3,15548,0.1339,1.772e-05,20
+G6PD,HTR7,sensitive,leave_one_lineage_out,CNS/Brain,1058,28,0.1333,1.759e-05,9,15548,0.1089,0.0004593,75
+G6PD,HTR7,sensitive,leave_one_lineage_out,Skin,1070,28,0.1275,3.648e-05,6,15548,0.1053,0.0006622,47
+G6PD,HTR7,sensitive,leave_one_lineage_out,Head and Neck,1081,28,0.1591,2.064e-07,4,15548,0.1242,5.286e-05,45
+G6PD,HTR7,sensitive,leave_one_lineage_out,Esophagus/Stomach,1082,28,0.152,7.016e-07,2,15548,0.1212,7.913e-05,32
+G6PD,HTR7,sensitive,leave_one_lineage_out,Bowel,1085,28,0.1566,3.09e-07,3,15548,0.1392,5.486e-06,12
+G6PD,HTR7,sensitive,leave_one_lineage_out,Ovary/Fallopian Tube,1088,28,0.1489,1.11e-06,3,15548,0.1171,0.0001314,49
+G6PD,HTR7,sensitive,leave_one_lineage_out,Breast,1093,28,0.1575,2.357e-07,4,15548,0.1342,1.1e-05,20
+G6PD,HTR7,sensitive,leave_one_lineage_out,Soft Tissue,1095,28,0.1457,1.727e-06,6,15548,0.12,8.487e-05,55
+G6PD,HTR7,sensitive,leave_one_lineage_out,Bone,1095,28,0.1614,1.128e-07,3,15548,0.1323,1.433e-05,19
+G6PD,HTR7,sensitive,leave_one_lineage_out,Pancreas,1098,28,0.1493,9.171e-07,3,15548,0.1224,5.904e-05,25
+G6PD,HTR7,sensitive,leave_one_lineage_out,Myeloid,1101,28,0.1504,7.421e-07,4,15548,0.1242,4.48e-05,23
+G6PD,HTR7,sensitive,leave_one_lineage_out,Peripheral Nervous System,1104,28,0.1499,7.7e-07,4,15548,0.1186,9.596e-05,38
+G6PD,HTR7,sensitive,leave_one_lineage_out,Bladder/Urinary Tract,1110,28,0.1514,5.551e-07,2,15548,0.1203,7.232e-05,29
+G6PD,HTR7,sensitive,leave_one_lineage_out,Biliary Tract,1110,28,0.1509,6.038e-07,4,15548,0.1231,4.884e-05,27
+G6PD,HTR7,sensitive,leave_one_lineage_out,Uterus,1110,28,0.1611,9.86e-08,2,15548,0.1367,6.359e-06,14
+G6PD,HTR7,sensitive,leave_one_lineage_out,Kidney,1112,28,0.1514,5.434e-07,4,15548,0.1242,4.12e-05,22
+G6PD,FEZ2,sensitive,variant,lineage,1144,29,0.1489,5.812e-07,4,15548,0.1597,8.129e-08,3
+G6PD,FEZ2,sensitive,variant,lineage_x_growth_pattern,1144,60,0.1299,1.76e-05,7,15548,0.1421,2.61e-06,5
+G6PD,FEZ2,sensitive,variant,primary_disease,1144,82,0.1054,0.0005773,48,15548,0.1169,0.0001342,15
+G6PD,FEZ2,sensitive,variant,lineage_x_library,1144,84,0.1455,1.953e-06,4,15548,0.1518,6.82e-07,4
+G6PD,FEZ2,sensitive,variant,lineage_x_strandedness,1144,53,0.1391,3.949e-06,6,15548,0.1524,4.215e-07,4
+G6PD,FEZ2,sensitive,variant,lineage_x_medium,1144,88,0.141,4.169e-06,5,15548,0.1601,1.673e-07,2
+G6PD,FEZ2,sensitive,variant,lineage_x_medium_fine,1144,147,0.1226,0.0001038,11,15548,0.1428,5.889e-06,4
+G6PD,FEZ2,sensitive,variant,lineage_x_fbs,1144,86,0.1386,6.006e-06,6,15548,0.1444,2.391e-06,4
+G6PD,FEZ2,sensitive,variant,adherent_only,910,29,0.1548,3.86e-06,4,15548,0.1586,2.207e-06,4
+G6PD,FEZ2,sensitive,variant,avana_screened,1041,29,0.1558,6.249e-07,2,15548,0.1695,5.688e-08,3
+G6PD,FEZ2,sensitive,variant,avana_only,820,28,0.1712,1.24e-06,2,15548,0.1858,1.357e-07,2
+G6PD,FEZ2,sensitive,variant,ky_screened,254,19,0.05932,0.3642,1498,15548,0.05214,0.4253,2170
+G6PD,FEZ2,sensitive,variant,stranded_only,465,28,0.1188,0.01284,113,15548,0.1305,0.00624,49
+G6PD,FEZ2,sensitive,variant,unstranded_only,679,25,0.1571,5.4e-05,15,15548,0.1648,2.24e-05,18
+G6PD,FEZ2,sensitive,variant,no_serum_free,1137,29,0.1491,6.086e-07,4,15548,0.1596,9.105e-08,3
+G6PD,FEZ2,sensitive,variant,partial_emt,1144,29,0.1215,4.743e-05,6,15548,0.13,1.333e-05,3
+G6PD,FEZ2,sensitive,variant,partial_nrf2,1144,29,0.1363,4.939e-06,6,15548,0.1482,6.729e-07,4
+G6PD,FEZ2,sensitive,variant,partial_emt_nrf2,1144,29,0.1139,0.0001387,6,15548,0.1232,3.762e-05,4
+G6PD,FEZ2,sensitive,variant,partial_common_essential_mean,1144,29,0.1479,6.999e-07,5,15548,0.159,9.438e-08,3
+G6PD,FEZ2,sensitive,variant,copy_number_lines,1066,29,0.1581,3.037e-07,2,15548,0.1661,7.285e-08,2
+G6PD,FEZ2,sensitive,variant,partial_copy_number,1066,29,0.1592,2.562e-07,2,15548,0.1657,7.954e-08,2
+G6PD,FEZ2,sensitive,variant,target_copy_number_lines,1066,29,0.1581,3.037e-07,2,15548,0.1661,7.285e-08,2
+G6PD,FEZ2,sensitive,variant,partial_target_copy_number,1066,29,0.1582,3.043e-07,2,15548,0.1667,6.698e-08,2
+G6PD,FEZ2,sensitive,variant,without_top20_influential,1124,29,0.1058,0.0004507,35,15548,0.1088,0.0003089,25
+G6PD,FEZ2,sensitive,by_lineage,Lung,123,1,0.2012,0.02561,294,15548,0.2012,0.02561,294
+G6PD,FEZ2,sensitive,by_lineage,Lymphoid,96,1,-0.1025,0.3203,10591,15548,-0.1025,0.3203,10591
+G6PD,FEZ2,sensitive,by_lineage,CNS/Brain,86,1,0.2817,0.008589,436,15548,0.2817,0.008589,436
+G6PD,FEZ2,sensitive,by_lineage,Skin,74,1,0.429,0.0001368,77,15548,0.429,0.0001368,77
+G6PD,FEZ2,sensitive,by_lineage,Head and Neck,63,1,-0.1296,0.3113,10277,15548,-0.1296,0.3113,10277
+G6PD,FEZ2,sensitive,by_lineage,Esophagus/Stomach,62,1,0.2875,0.02349,152,15548,0.2875,0.02349,152
+G6PD,FEZ2,sensitive,by_lineage,Bowel,59,1,-0.08603,0.5171,11786,15548,-0.08603,0.5171,11786
+G6PD,FEZ2,sensitive,by_lineage,Ovary/Fallopian Tube,56,1,0.4263,0.001052,6,15548,0.4263,0.001052,6
+G6PD,FEZ2,sensitive,by_lineage,Breast,51,1,0.02679,0.852,6193,15548,0.02679,0.852,6193
+G6PD,FEZ2,sensitive,by_lineage,Soft Tissue,49,1,0.05133,0.7262,4842,15547,0.05133,0.7262,4842
+G6PD,FEZ2,sensitive,by_lineage,Bone,49,1,-0.02847,0.846,9706,15548,-0.02847,0.846,9706
+G6PD,FEZ2,sensitive,by_lineage,Pancreas,46,1,0.06247,0.68,6324,15548,0.06247,0.68,6324
+G6PD,FEZ2,sensitive,by_lineage,Myeloid,43,1,0.2158,0.1646,1745,15548,0.2158,0.1646,1745
+G6PD,FEZ2,sensitive,by_lineage,Peripheral Nervous System,40,1,-0.01407,0.9313,7179,15546,-0.01407,0.9313,7179
+G6PD,FEZ2,sensitive,by_lineage,Bladder/Urinary Tract,34,1,0.1902,0.2812,4455,15548,0.1902,0.2812,4455
+G6PD,FEZ2,sensitive,by_lineage,Biliary Tract,34,1,0.3436,0.04662,369,15546,0.3436,0.04662,369
+G6PD,FEZ2,sensitive,by_lineage,Uterus,34,1,0.09641,0.5875,4093,15548,0.09641,0.5875,4093
+G6PD,FEZ2,sensitive,by_lineage,Kidney,32,1,0.1635,0.3713,2389,15548,0.1635,0.3713,2389
+G6PD,FEZ2,sensitive,leave_one_lineage_out,Lung,1021,28,0.1445,4.766e-06,6,15548,0.1546,9.724e-07,3
+G6PD,FEZ2,sensitive,leave_one_lineage_out,Lymphoid,1048,28,0.1719,3.237e-08,2,15548,0.1754,1.687e-08,2
+G6PD,FEZ2,sensitive,leave_one_lineage_out,CNS/Brain,1058,28,0.1392,7.305e-06,4,15548,0.1487,1.624e-06,3
+G6PD,FEZ2,sensitive,leave_one_lineage_out,Skin,1070,28,0.1314,2.079e-05,5,15548,0.1416,4.438e-06,4
+G6PD,FEZ2,sensitive,leave_one_lineage_out,Head and Neck,1081,28,0.1656,6.376e-08,2,15548,0.1765,8.043e-09,2
+G6PD,FEZ2,sensitive,leave_one_lineage_out,Esophagus/Stomach,1082,28,0.1386,6.215e-06,7,15548,0.1504,9.169e-07,4
+G6PD,FEZ2,sensitive,leave_one_lineage_out,Bowel,1085,28,0.1604,1.561e-07,2,15548,0.1738,1.268e-08,2
+G6PD,FEZ2,sensitive,leave_one_lineage_out,Ovary/Fallopian Tube,1088,28,0.1334,1.297e-05,7,15548,0.1452,2.039e-06,5
+G6PD,FEZ2,sensitive,leave_one_lineage_out,Breast,1093,28,0.1553,3.482e-07,5,15548,0.1663,4.764e-08,3
+G6PD,FEZ2,sensitive,leave_one_lineage_out,Soft Tissue,1095,28,0.1538,4.4e-07,3,15548,0.1656,5.189e-08,3
+G6PD,FEZ2,sensitive,leave_one_lineage_out,Bone,1095,28,0.1581,2.049e-07,4,15548,0.1698,2.362e-08,2
+G6PD,FEZ2,sensitive,leave_one_lineage_out,Pancreas,1098,28,0.1533,4.6e-07,2,15548,0.1629,8.344e-08,2
+G6PD,FEZ2,sensitive,leave_one_lineage_out,Myeloid,1101,28,0.1446,1.966e-06,6,15548,0.1551,3.249e-07,4
+G6PD,FEZ2,sensitive,leave_one_lineage_out,Peripheral Nervous System,1104,28,0.1529,4.617e-07,2,15548,0.165,5.17e-08,2
+G6PD,FEZ2,sensitive,leave_one_lineage_out,Bladder/Urinary Tract,1110,28,0.1484,9.396e-07,4,15548,0.1595,1.318e-07,2
+G6PD,FEZ2,sensitive,leave_one_lineage_out,Biliary Tract,1110,28,0.1445,1.804e-06,5,15548,0.1547,3.105e-07,4
+G6PD,FEZ2,sensitive,leave_one_lineage_out,Uterus,1110,28,0.1505,6.47e-07,3,15548,0.1621,8.119e-08,3
+G6PD,FEZ2,sensitive,leave_one_lineage_out,Kidney,1112,28,0.1473,1.091e-06,5,15548,0.1587,1.483e-07,3
+G6PD,IFI44,sensitive,variant,lineage,1144,29,0.1478,7.063e-07,5,15548,0.1404,2.509e-06,7
+G6PD,IFI44,sensitive,variant,lineage_x_growth_pattern,1144,60,0.1311,1.48e-05,6,15548,0.1209,6.557e-05,18
+G6PD,IFI44,sensitive,variant,primary_disease,1144,82,0.1274,3.118e-05,6,15548,0.1227,6.012e-05,5
+G6PD,IFI44,sensitive,variant,lineage_x_library,1144,84,0.1537,4.872e-07,2,15548,0.1445,2.28e-06,6
+G6PD,IFI44,sensitive,variant,lineage_x_strandedness,1144,53,0.1487,7.956e-07,3,15548,0.1387,4.194e-06,8
+G6PD,IFI44,sensitive,variant,lineage_x_medium,1144,88,0.1409,4.279e-06,6,15548,0.1345,1.148e-05,8
+G6PD,IFI44,sensitive,variant,lineage_x_medium_fine,1144,147,0.1528,1.236e-06,3,15548,0.1481,2.628e-06,2
+G6PD,IFI44,sensitive,variant,lineage_x_fbs,1144,86,0.1476,1.402e-06,5,15548,0.1416,3.753e-06,5
+G6PD,IFI44,sensitive,variant,adherent_only,910,29,0.1426,2.131e-05,11,15548,0.1331,7.349e-05,15
+G6PD,IFI44,sensitive,variant,avana_screened,1041,29,0.1401,7.593e-06,9,15548,0.1319,2.522e-05,13
+G6PD,IFI44,sensitive,variant,avana_only,820,28,0.1411,6.701e-05,10,15548,0.1326,0.0001816,19
+G6PD,IFI44,sensitive,variant,ky_screened,254,19,0.07307,0.2635,1053,15548,0.05858,0.3703,1817
+G6PD,IFI44,sensitive,variant,stranded_only,465,28,0.1505,0.00159,16,15548,0.1423,0.002844,24
+G6PD,IFI44,sensitive,variant,unstranded_only,679,25,0.1485,0.0001362,30,15548,0.142,0.000266,59
+G6PD,IFI44,sensitive,variant,no_serum_free,1137,29,0.1462,1.003e-06,6,15548,0.1398,2.985e-06,7
+G6PD,IFI44,sensitive,variant,partial_emt,1144,29,0.1351,5.97e-06,2,15548,0.1243,3.166e-05,5
+G6PD,IFI44,sensitive,variant,partial_nrf2,1144,29,0.1398,2.78e-06,3,15548,0.1325,9.075e-06,6
+G6PD,IFI44,sensitive,variant,partial_emt_nrf2,1144,29,0.1303,1.28e-05,2,15548,0.1198,6.146e-05,5
+G6PD,IFI44,sensitive,variant,partial_common_essential_mean,1144,29,0.1491,5.666e-07,4,15548,0.1421,1.896e-06,6
+G6PD,IFI44,sensitive,variant,copy_number_lines,1066,29,0.1479,1.718e-06,5,15548,0.1395,6.473e-06,7
+G6PD,IFI44,sensitive,variant,partial_copy_number,1066,29,0.1451,2.727e-06,5,15548,0.1378,8.451e-06,7
+G6PD,IFI44,sensitive,variant,target_copy_number_lines,1066,29,0.1479,1.718e-06,5,15548,0.1395,6.473e-06,7
+G6PD,IFI44,sensitive,variant,partial_target_copy_number,1066,29,0.1439,3.298e-06,6,15548,0.1359,1.121e-05,7
+G6PD,IFI44,sensitive,variant,without_top20_influential,1124,29,0.1049,0.000505,61,15548,0.09103,0.002558,172
+G6PD,IFI44,sensitive,by_lineage,Lung,123,1,0.297,0.0008505,24,15548,0.297,0.0008505,24
+G6PD,IFI44,sensitive,by_lineage,Lymphoid,96,1,-0.01399,0.8924,5073,15548,-0.01399,0.8924,5073
+G6PD,IFI44,sensitive,by_lineage,CNS/Brain,86,1,0.2391,0.02663,917,15548,0.2391,0.02663,917
+G6PD,IFI44,sensitive,by_lineage,Skin,74,1,0.2369,0.04215,1483,15548,0.2369,0.04215,1483
+G6PD,IFI44,sensitive,by_lineage,Head and Neck,63,1,-0.1103,0.3894,9268,15548,-0.1103,0.3894,9268
+G6PD,IFI44,sensitive,by_lineage,Esophagus/Stomach,62,1,0.1082,0.4027,2704,15548,0.1082,0.4027,2704
+G6PD,IFI44,sensitive,by_lineage,Bowel,59,1,0.06002,0.6516,5250,15548,0.06002,0.6516,5250
+G6PD,IFI44,sensitive,by_lineage,Ovary/Fallopian Tube,56,1,0.2392,0.07586,433,15548,0.2392,0.07586,433
+G6PD,IFI44,sensitive,by_lineage,Breast,51,1,-0.3136,0.02505,15289,15548,-0.3136,0.02505,15289
+G6PD,IFI44,sensitive,by_lineage,Soft Tissue,49,1,0.1365,0.3497,1953,15547,0.1365,0.3497,1953
+G6PD,IFI44,sensitive,by_lineage,Bone,49,1,0.2846,0.04749,347,15548,0.2846,0.04749,347
+G6PD,IFI44,sensitive,by_lineage,Pancreas,46,1,0.2731,0.06626,963,15548,0.2731,0.06626,963
+G6PD,IFI44,sensitive,by_lineage,Myeloid,43,1,0.04757,0.762,6773,15548,0.04757,0.762,6773
+G6PD,IFI44,sensitive,by_lineage,Peripheral Nervous System,40,1,0.1473,0.3644,1839,15546,0.1473,0.3644,1839
+G6PD,IFI44,sensitive,by_lineage,Bladder/Urinary Tract,34,1,0.1175,0.5081,6914,15548,0.1175,0.5081,6914
+G6PD,IFI44,sensitive,by_lineage,Biliary Tract,34,1,-0.1621,0.3597,13522,15546,-0.1621,0.3597,13522
+G6PD,IFI44,sensitive,by_lineage,Uterus,34,1,0.09688,0.5857,4086,15548,0.09688,0.5857,4086
+G6PD,IFI44,sensitive,by_lineage,Kidney,32,1,-0.06855,0.7093,9902,15548,-0.06855,0.7093,9902
+G6PD,IFI44,sensitive,leave_one_lineage_out,Lung,1021,28,0.1256,7.147e-05,20,15548,0.1202,0.0001458,36
+G6PD,IFI44,sensitive,leave_one_lineage_out,Lymphoid,1048,28,0.1583,3.696e-07,5,15548,0.1496,1.584e-06,6
+G6PD,IFI44,sensitive,leave_one_lineage_out,CNS/Brain,1058,28,0.1327,1.907e-05,10,15548,0.1254,5.412e-05,17
+G6PD,IFI44,sensitive,leave_one_lineage_out,Skin,1070,28,0.1417,4.381e-06,2,15548,0.1354,1.148e-05,5
+G6PD,IFI44,sensitive,leave_one_lineage_out,Head and Neck,1081,28,0.163,1.034e-07,3,15548,0.1545,4.625e-07,6
+G6PD,IFI44,sensitive,leave_one_lineage_out,Esophagus/Stomach,1082,28,0.1452,2.168e-06,3,15548,0.1402,4.867e-06,6
+G6PD,IFI44,sensitive,leave_one_lineage_out,Bowel,1085,28,0.1524,6.307e-07,5,15548,0.1438,2.64e-06,6
+G6PD,IFI44,sensitive,leave_one_lineage_out,Ovary/Fallopian Tube,1088,28,0.1436,2.643e-06,5,15548,0.1354,9.646e-06,12
+G6PD,IFI44,sensitive,leave_one_lineage_out,Breast,1093,28,0.1674,3.816e-08,2,15548,0.1617,1.109e-07,5
+G6PD,IFI44,sensitive,leave_one_lineage_out,Soft Tissue,1095,28,0.1485,1.095e-06,5,15548,0.1419,3.241e-06,8
+G6PD,IFI44,sensitive,leave_one_lineage_out,Bone,1095,28,0.1413,3.538e-06,10,15548,0.134,1.119e-05,16
+G6PD,IFI44,sensitive,leave_one_lineage_out,Pancreas,1098,28,0.1423,2.933e-06,6,15548,0.1348,9.563e-06,8
+G6PD,IFI44,sensitive,leave_one_lineage_out,Myeloid,1101,28,0.1529,4.802e-07,2,15548,0.1445,1.994e-06,6
+G6PD,IFI44,sensitive,leave_one_lineage_out,Peripheral Nervous System,1104,28,0.1457,1.564e-06,6,15548,0.1384,5.175e-06,8
+G6PD,IFI44,sensitive,leave_one_lineage_out,Bladder/Urinary Tract,1110,28,0.1481,9.833e-07,5,15548,0.1402,3.611e-06,7
+G6PD,IFI44,sensitive,leave_one_lineage_out,Biliary Tract,1110,28,0.1541,3.449e-07,3,15548,0.1461,1.38e-06,6
+G6PD,IFI44,sensitive,leave_one_lineage_out,Uterus,1110,28,0.1489,8.599e-07,6,15548,0.1422,2.61e-06,8
+G6PD,IFI44,sensitive,leave_one_lineage_out,Kidney,1112,28,0.1528,4.29e-07,3,15548,0.1452,1.562e-06,6
+G6PD,E2F7,sensitive,variant,lineage,1144,29,0.1455,1.05e-06,6,15548,0.1555,1.79e-07,4
+G6PD,E2F7,sensitive,variant,lineage_x_growth_pattern,1144,60,0.1489,8.333e-07,2,15548,0.1578,1.748e-07,2
+G6PD,E2F7,sensitive,variant,primary_disease,1144,82,0.1429,2.906e-06,2,15548,0.1456,1.878e-06,2
+G6PD,E2F7,sensitive,variant,lineage_x_library,1144,84,0.1409,4.096e-06,7,15548,0.156,3.264e-07,3
+G6PD,E2F7,sensitive,variant,lineage_x_strandedness,1144,53,0.1467,1.123e-06,5,15548,0.1536,3.409e-07,3
+G6PD,E2F7,sensitive,variant,lineage_x_medium,1144,88,0.1424,3.377e-06,4,15548,0.1537,5.185e-07,3
+G6PD,E2F7,sensitive,variant,lineage_x_medium_fine,1144,147,0.1284,4.709e-05,7,15548,0.1387,1.093e-05,5
+G6PD,E2F7,sensitive,variant,lineage_x_fbs,1144,86,0.1195,9.698e-05,33,15548,0.1299,2.226e-05,14
+G6PD,E2F7,sensitive,variant,adherent_only,910,29,0.1649,8.421e-07,2,15548,0.1668,6.269e-07,3
+G6PD,E2F7,sensitive,variant,avana_screened,1041,29,0.1465,2.842e-06,4,15548,0.1598,3.15e-07,4
+G6PD,E2F7,sensitive,variant,avana_only,820,28,0.155,1.17e-05,3,15548,0.1609,5.274e-06,4
+G6PD,E2F7,sensitive,variant,ky_screened,254,19,0.06241,0.3398,1389,15548,0.09573,0.1426,611
+G6PD,E2F7,sensitive,variant,stranded_only,465,28,0.146,0.002189,22,15548,0.1499,0.001653,15
+G6PD,E2F7,sensitive,variant,unstranded_only,679,25,0.1452,0.0001933,36,15548,0.1555,6.398e-05,25
+G6PD,E2F7,sensitive,variant,no_serum_free,1137,29,0.1464,9.798e-07,5,15548,0.1566,1.607e-07,4
+G6PD,E2F7,sensitive,variant,partial_emt,1144,29,0.1233,3.638e-05,5,15548,0.1296,1.416e-05,4
+G6PD,E2F7,sensitive,variant,partial_nrf2,1144,29,0.1373,4.199e-06,4,15548,0.1482,6.698e-07,3
+G6PD,E2F7,sensitive,variant,partial_emt_nrf2,1144,29,0.119,6.855e-05,4,15548,0.126,2.453e-05,3
+G6PD,E2F7,sensitive,variant,partial_common_essential_mean,1144,29,0.1444,1.298e-06,6,15548,0.1543,2.257e-07,4
+G6PD,E2F7,sensitive,variant,copy_number_lines,1066,29,0.1447,2.87e-06,6,15548,0.1523,8.227e-07,4
+G6PD,E2F7,sensitive,variant,partial_copy_number,1066,29,0.1474,1.882e-06,5,15548,0.1537,6.558e-07,4
+G6PD,E2F7,sensitive,variant,target_copy_number_lines,1066,29,0.1447,2.87e-06,6,15548,0.1523,8.227e-07,4
+G6PD,E2F7,sensitive,variant,partial_target_copy_number,1066,29,0.1467,2.082e-06,5,15548,0.1552,5.095e-07,4
+G6PD,E2F7,sensitive,variant,without_top20_influential,1124,29,0.1043,0.0005463,65,15548,0.1085,0.0003186,33
+G6PD,NAV3,sensitive,variant,lineage,1144,29,0.1408,2.346e-06,7,15548,0.1261,2.386e-05,18
+G6PD,NAV3,sensitive,variant,lineage_x_growth_pattern,1144,60,0.124,4.208e-05,12,15548,0.1121,0.0002156,38
+G6PD,NAV3,sensitive,variant,primary_disease,1144,82,0.1091,0.0003665,37,15548,0.1032,0.0007519,43
+G6PD,NAV3,sensitive,variant,lineage_x_library,1144,84,0.133,1.384e-05,11,15548,0.1197,9.239e-05,27
+G6PD,NAV3,sensitive,variant,lineage_x_strandedness,1144,53,0.1318,1.241e-05,8,15548,0.1215,5.665e-05,28
+G6PD,NAV3,sensitive,variant,lineage_x_medium,1144,88,0.1513,7.755e-07,3,15548,0.1368,8.037e-06,6
+G6PD,NAV3,sensitive,variant,lineage_x_medium_fine,1144,147,0.1396,9.519e-06,4,15548,0.1248,7.71e-05,11
+G6PD,NAV3,sensitive,variant,lineage_x_fbs,1144,86,0.1482,1.279e-06,4,15548,0.1282,2.847e-05,18
+G6PD,NAV3,sensitive,variant,adherent_only,910,29,0.1381,3.892e-05,13,15548,0.1278,0.0001411,25
+G6PD,NAV3,sensitive,variant,avana_screened,1041,29,0.1434,4.595e-06,6,15548,0.1261,5.679e-05,20
+G6PD,NAV3,sensitive,variant,avana_only,820,28,0.1338,0.0001583,16,15548,0.1106,0.001817,94
+G6PD,NAV3,sensitive,variant,ky_screened,254,19,0.07865,0.2287,889,15548,0.1314,0.0438,160
+G6PD,NAV3,sensitive,variant,stranded_only,465,28,0.0778,0.1039,902,15548,0.04124,0.3893,3335
+G6PD,NAV3,sensitive,variant,unstranded_only,679,25,0.1669,1.764e-05,5,15548,0.1766,5.433e-06,7
+G6PD,NAV3,sensitive,variant,no_serum_free,1137,29,0.1409,2.468e-06,7,15548,0.1262,2.508e-05,19
+G6PD,NAV3,sensitive,variant,partial_emt,1144,29,0.1006,0.0007668,31,15548,0.08154,0.006447,148
+G6PD,NAV3,sensitive,variant,partial_nrf2,1144,29,0.1275,1.961e-05,7,15548,0.114,0.0001368,25
+G6PD,NAV3,sensitive,variant,partial_emt_nrf2,1144,29,0.09284,0.001922,45,15548,0.07451,0.01287,186
+G6PD,NAV3,sensitive,variant,partial_common_essential_mean,1144,29,0.1407,2.392e-06,7,15548,0.1263,2.324e-05,18
+G6PD,NAV3,sensitive,variant,copy_number_lines,1066,29,0.1401,5.849e-06,7,15548,0.1221,8.044e-05,24
+G6PD,NAV3,sensitive,variant,partial_copy_number,1066,29,0.1402,5.819e-06,7,15548,0.1213,8.961e-05,24
+G6PD,NAV3,sensitive,variant,target_copy_number_lines,1066,29,0.1401,5.849e-06,7,15548,0.1221,8.044e-05,24
+G6PD,NAV3,sensitive,variant,partial_target_copy_number,1066,29,0.1381,8.03e-06,7,15548,0.12,0.0001072,27
+G6PD,NAV3,sensitive,variant,without_top20_influential,1124,29,0.09624,0.001423,92,15548,0.07388,0.01443,444
+G6PD,FBN1,sensitive,variant,lineage,1144,29,0.1358,5.282e-06,8,15548,0.1404,2.49e-06,6
+G6PD,FBN1,sensitive,variant,lineage_x_growth_pattern,1144,60,0.1273,2.624e-05,10,15548,0.1294,1.897e-05,11
+G6PD,FBN1,sensitive,variant,primary_disease,1144,82,0.1225,6.205e-05,10,15548,0.1184,0.0001093,12
+G6PD,FBN1,sensitive,variant,lineage_x_library,1144,84,0.1354,9.616e-06,8,15548,0.1392,5.341e-06,8
+G6PD,FBN1,sensitive,variant,lineage_x_strandedness,1144,53,0.1366,5.919e-06,7,15548,0.1416,2.612e-06,6
+G6PD,FBN1,sensitive,variant,lineage_x_medium,1144,88,0.1187,0.0001094,19,15548,0.121,8.074e-05,21
+G6PD,FBN1,sensitive,variant,lineage_x_medium_fine,1144,147,0.1242,8.365e-05,9,15548,0.1222,0.0001095,13
+G6PD,FBN1,sensitive,variant,lineage_x_fbs,1144,86,0.1378,6.825e-06,7,15548,0.1332,1.369e-05,10
+G6PD,FBN1,sensitive,variant,adherent_only,910,29,0.1137,0.0007151,80,15548,0.1133,0.0007525,77
+G6PD,FBN1,sensitive,variant,avana_screened,1041,29,0.1421,5.599e-06,7,15548,0.1452,3.491e-06,5
+G6PD,FBN1,sensitive,variant,avana_only,820,28,0.1457,3.83e-05,6,15548,0.1448,4.27e-05,8
+G6PD,FBN1,sensitive,variant,ky_screened,254,19,0.02395,0.7144,3485,15548,0.04588,0.4831,2500
+G6PD,FBN1,sensitive,variant,stranded_only,465,28,0.07791,0.1034,899,15548,0.07441,0.1199,1049
+G6PD,FBN1,sensitive,variant,unstranded_only,679,25,0.1812,3.058e-06,3,15548,0.1956,4.515e-07,3
+G6PD,FBN1,sensitive,variant,no_serum_free,1137,29,0.1379,4.049e-06,8,15548,0.1421,2.023e-06,6
+G6PD,FBN1,sensitive,variant,partial_emt,1144,29,0.09606,0.001321,43,15548,0.09916,0.000914,31
+G6PD,FBN1,sensitive,variant,partial_nrf2,1144,29,0.1245,3.061e-05,8,15548,0.1309,1.167e-05,7
+G6PD,FBN1,sensitive,variant,partial_emt_nrf2,1144,29,0.0903,0.002557,54,15548,0.09457,0.001578,36
+G6PD,FBN1,sensitive,variant,partial_common_essential_mean,1144,29,0.1352,5.899e-06,8,15548,0.1393,3.032e-06,9
+G6PD,FBN1,sensitive,variant,copy_number_lines,1066,29,0.1284,3.346e-05,10,15548,0.1334,1.614e-05,9
+G6PD,FBN1,sensitive,variant,partial_copy_number,1066,29,0.1261,4.654e-05,11,15548,0.1318,2.058e-05,12
+G6PD,FBN1,sensitive,variant,target_copy_number_lines,1066,29,0.1284,3.346e-05,10,15548,0.1334,1.614e-05,9
+G6PD,FBN1,sensitive,variant,partial_target_copy_number,1066,29,0.1233,6.837e-05,19,15548,0.1295,2.863e-05,17
+G6PD,FBN1,sensitive,variant,without_top20_influential,1124,29,0.08959,0.002992,109,15548,0.0801,0.007978,170
+G6PD,ADAMTS1,sensitive,variant,lineage,1144,29,0.1335,7.636e-06,9,15548,0.1206,5.384e-05,31
+G6PD,ADAMTS1,sensitive,variant,lineage_x_growth_pattern,1144,60,0.1221,5.507e-05,16,15548,0.1087,0.0003353,56
+G6PD,ADAMTS1,sensitive,variant,primary_disease,1144,82,0.1013,0.0009458,63,15548,0.09174,0.002756,110
+G6PD,ADAMTS1,sensitive,variant,lineage_x_library,1144,84,0.1312,1.814e-05,12,15548,0.1178,0.0001204,36
+G6PD,ADAMTS1,sensitive,variant,lineage_x_strandedness,1144,53,0.1308,1.453e-05,9,15548,0.1217,5.495e-05,25
+G6PD,ADAMTS1,sensitive,variant,lineage_x_medium,1144,88,0.1258,4.122e-05,10,15548,0.119,0.0001055,26
+G6PD,ADAMTS1,sensitive,variant,lineage_x_medium_fine,1144,147,0.1222,0.0001086,12,15548,0.1092,0.0005478,45
+G6PD,ADAMTS1,sensitive,variant,lineage_x_fbs,1144,86,0.1226,6.369e-05,21,15548,0.1055,0.000585,79
+G6PD,ADAMTS1,sensitive,variant,adherent_only,910,29,0.1433,1.928e-05,10,15548,0.1332,7.287e-05,14
+G6PD,ADAMTS1,sensitive,variant,avana_screened,1041,29,0.1325,2.346e-05,11,15548,0.1195,0.0001375,31
+G6PD,ADAMTS1,sensitive,variant,avana_only,820,28,0.1225,0.0005473,40,15548,0.1061,0.002782,121
+G6PD,ADAMTS1,sensitive,variant,ky_screened,254,19,0.1546,0.01746,48,15548,0.1346,0.0388,134
+G6PD,ADAMTS1,sensitive,variant,stranded_only,465,28,0.0977,0.04098,376,15548,0.0775,0.1053,911
+G6PD,ADAMTS1,sensitive,variant,unstranded_only,679,25,0.1519,9.474e-05,25,15548,0.1508,0.0001067,34
+G6PD,ADAMTS1,sensitive,variant,no_serum_free,1137,29,0.1318,1.059e-05,10,15548,0.1196,6.497e-05,33
+G6PD,ADAMTS1,sensitive,variant,partial_emt,1144,29,0.1055,0.0004179,21,15548,0.08843,0.003124,85
+G6PD,ADAMTS1,sensitive,variant,partial_nrf2,1144,29,0.1233,3.659e-05,9,15548,0.1112,0.0001998,34
+G6PD,ADAMTS1,sensitive,variant,partial_emt_nrf2,1144,29,0.09995,0.0008357,24,15548,0.08353,0.005277,92
+G6PD,ADAMTS1,sensitive,variant,partial_common_essential_mean,1144,29,0.1325,9.073e-06,9,15548,0.1198,6.075e-05,37
+G6PD,ADAMTS1,sensitive,variant,copy_number_lines,1066,29,0.1226,7.494e-05,19,15548,0.1076,0.0005152,90
+G6PD,ADAMTS1,sensitive,variant,partial_copy_number,1066,29,0.1251,5.383e-05,12,15548,0.1094,0.0004142,80
+G6PD,ADAMTS1,sensitive,variant,target_copy_number_lines,1066,29,0.1226,7.494e-05,19,15548,0.1076,0.0005152,90
+G6PD,ADAMTS1,sensitive,variant,partial_target_copy_number,1066,29,0.1198,0.00011,23,15548,0.1044,0.0007556,110
+G6PD,ADAMTS1,sensitive,variant,without_top20_influential,1124,29,0.08993,0.002883,184,15548,0.06286,0.03746,858
+G6PD,EVI2B,sensitive,variant,lineage,1144,29,0.1292,1.486e-05,10,15548,0.1147,0.0001225,51
+G6PD,EVI2B,sensitive,variant,lineage_x_growth_pattern,1144,60,0.1231,4.766e-05,14,15548,0.1043,0.0005772,89
+G6PD,EVI2B,sensitive,variant,primary_disease,1144,82,0.1203,8.41e-05,14,15548,0.09662,0.001611,74
+G6PD,EVI2B,sensitive,variant,lineage_x_library,1144,84,0.1426,3.091e-06,6,15548,0.1046,0.0006469,92
+G6PD,EVI2B,sensitive,variant,lineage_x_strandedness,1144,53,0.1267,2.667e-05,11,15548,0.113,0.0001828,55
+G6PD,EVI2B,sensitive,variant,lineage_x_medium,1144,88,0.1307,2.023e-05,8,15548,0.1092,0.0003768,58
+G6PD,EVI2B,sensitive,variant,lineage_x_medium_fine,1144,147,0.135,1.87e-05,5,15548,0.1067,0.0007368,56
+G6PD,EVI2B,sensitive,variant,lineage_x_fbs,1144,86,0.1352,1.015e-05,10,15548,0.1142,0.0001966,42
+G6PD,EVI2B,sensitive,variant,adherent_only,910,29,0.1227,0.0002595,39,15548,0.09867,0.003352,190
+G6PD,EVI2B,sensitive,variant,avana_screened,1041,29,0.1252,6.44e-05,17,15548,0.1021,0.001136,130
+G6PD,EVI2B,sensitive,variant,avana_only,820,28,0.1294,0.0002593,23,15548,0.09683,0.006358,220
+G6PD,EVI2B,sensitive,variant,ky_screened,254,19,0.04808,0.4623,2026,15548,0.0724,0.2679,1264
+G6PD,EVI2B,sensitive,variant,stranded_only,465,28,0.1214,0.01101,95,15548,0.07757,0.105,908
+G6PD,EVI2B,sensitive,variant,unstranded_only,679,25,0.1338,0.0005957,73,15548,0.1489,0.0001309,40
+G6PD,EVI2B,sensitive,variant,no_serum_free,1137,29,0.132,1.04e-05,9,15548,0.1187,7.39e-05,35
+G6PD,EVI2B,sensitive,variant,partial_emt,1144,29,0.1037,0.0005261,25,15548,0.08387,0.005073,125
+G6PD,EVI2B,sensitive,variant,partial_nrf2,1144,29,0.1216,4.674e-05,10,15548,0.1033,0.0005475,66
+G6PD,EVI2B,sensitive,variant,partial_emt_nrf2,1144,29,0.1001,0.0008221,23,15548,0.07732,0.009831,147
+G6PD,EVI2B,sensitive,variant,partial_common_essential_mean,1144,29,0.1307,1.191e-05,10,15548,0.1161,0.0001026,46
+G6PD,EVI2B,sensitive,variant,copy_number_lines,1066,29,0.124,6.162e-05,15,15548,0.109,0.000434,80
+G6PD,EVI2B,sensitive,variant,partial_copy_number,1066,29,0.1216,8.653e-05,12,15548,0.1086,0.0004587,64
+G6PD,EVI2B,sensitive,variant,target_copy_number_lines,1066,29,0.124,6.162e-05,15,15548,0.109,0.000434,80
+G6PD,EVI2B,sensitive,variant,partial_target_copy_number,1066,29,0.1239,6.313e-05,14,15548,0.1088,0.0004473,79
+G6PD,EVI2B,sensitive,variant,without_top20_influential,1124,29,0.08607,0.004351,203,15548,0.05717,0.05848,936

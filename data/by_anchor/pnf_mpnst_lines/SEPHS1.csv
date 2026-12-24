@@ -1,0 +1,1451 @@
+gene,dataset,line,group,id,value,unit,linear,expressed,within_sample_percentile,cohort_percentile,origin,culture,sox10
+SOWAHD,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,0.03512,log2(TPM+1),0.02464,False,24.26,11.28,PT-KE06kr,,0
+SOWAHD,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,0.3653,log2(TPM+1),0.2882,False,29.57,55.29,PT-coZfvw,,7.918
+SOWAHD,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,0.1536,log2(TPM+1),0.1124,False,20.43,31.21,PT-PbChZp,,0
+SOWAHD,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,0.1132,log2(TPM+1),0.0816,False,25.09,24.43,PT-DyxJsT,,0
+SOWAHD,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,0.4318,log2(TPM+1),0.3489,False,32.05,60.31,PT-QHZXgr,,0
+SOWAHD,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,0.2677,log2(TPM+1),0.2039,False,32.28,46.46,PT-nQk25T,,0
+SOWAHD,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,0.06489,log2(TPM+1),0.04601,False,18.42,16.39,PT-qqzgSc,,0.853
+SOWAHD,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,0.2725,log2(TPM+1),0.2079,False,22.1,46.98,PT-WTpRkW,,0.01227
+SOWAHD,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,0,log2(TPM+1),0,False,7.867,3.628,PT-hmiIEB,,6.764
+SOWAHD,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,0.1624,log2(TPM+1),0.1192,False,27.69,32.6,PT-hmiIEB,,8.235
+SOWAHD,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,0.2047,log2(TPM+1),0.1525,False,31.06,39.16,PT-ubIDP3,,0
+SOWAHD,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,0,log2(TPM+1),0,False,13.38,3.628,PT-RekgLs,,0
+SOWAHD,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,0,log2(CPM+1),0,False,8.494,,04.4,primary,8.071
+SOWAHD,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,0.08849,log2(CPM+1),0.06326,False,23.82,,05.5,primary,8.294
+SOWAHD,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,0,log2(CPM+1),0,False,9.687,,95.11bC,primary,8.188
+SOWAHD,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,0.1691,log2(CPM+1),0.1243,False,27.74,,95.6,primary,0.1383
+SOWAHD,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,0.02862,log2(CPM+1),0.02004,False,15.79,,04.4,immortalised,0.1245
+SOWAHD,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),0,log2(CPM+1),0,False,9.704,,05.5,immortalised,8.513
+SOWAHD,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),0.7398,log2(CPM+1),0.67,False,35.9,,05.5,immortalised,6.236
+SOWAHD,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,0.01641,log2(CPM+1),0.01144,False,14.21,,95.11bC,immortalised,7.068
+SOWAHD,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,0.0307,log2(CPM+1),0.02151,False,22.56,,95.6,immortalised,0
+SOWAHD,pNF study,pn02.3,NF1+/+,pn02.3,0.671,log2(CPM+1),0.5922,False,33.3,,02.3,primary,5.969
+SOWAHD,pNF study,pn97.4,NF1+/+,pn97.4,0.1062,log2(CPM+1),0.07637,False,24.46,,97.4,primary,7.89
+SOWAHD,pNF study,ipn02.3,NF1+/+,ipn02.3,0.03395,log2(CPM+1),0.02381,False,23.54,,02.3,immortalised,1.026
+SOWAHD,pNF study,ipn97.4,NF1+/+,ipn97.4,0,log2(CPM+1),0,False,7.837,,97.4,immortalised,0
+SOWAHD,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,0.04338,log2(CPM+1),0.03053,False,20.89,,95.11c,primary,8.004
+SOWAHD,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,0.0484,log2(CPM+1),0.03412,False,21.84,,95.12B,primary,3.457
+SOWAHD,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,0.05977,log2(CPM+1),0.0423,False,27.41,,95.12B,immortalised,0
+SOWAHD,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,0.1234,log2(CPM+1),0.08929,False,28.32,,95.11c,immortalised,0
+CBY1,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,3.788,log2(TPM+1),12.81,True,63.33,11.01,PT-KE06kr,,0
+CBY1,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,5.687,log2(TPM+1),50.51,True,83.17,87.28,PT-coZfvw,,7.918
+CBY1,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,4.662,log2(TPM+1),24.31,True,74.47,39.6,PT-PbChZp,,0
+CBY1,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,5.019,log2(TPM+1),31.42,True,84.12,58.96,PT-DyxJsT,,0
+CBY1,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,5.606,log2(TPM+1),47.71,True,86.47,84.88,PT-QHZXgr,,0
+CBY1,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,5.508,log2(TPM+1),44.5,True,84,81.77,PT-nQk25T,,0
+CBY1,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,4.908,log2(TPM+1),29.02,True,77.59,53.72,PT-qqzgSc,,0.853
+CBY1,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,5.387,log2(TPM+1),40.85,True,82.99,77.23,PT-WTpRkW,,0.01227
+CBY1,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,5.387,log2(TPM+1),40.85,True,80.84,77.14,PT-hmiIEB,,6.764
+CBY1,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,5.6,log2(TPM+1),47.49,True,83.03,84.88,PT-hmiIEB,,8.235
+CBY1,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,5.066,log2(TPM+1),32.51,True,80.28,62.15,PT-ubIDP3,,0
+CBY1,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,5.348,log2(TPM+1),39.72,True,90.29,75.96,PT-RekgLs,,0
+CBY1,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,3.961,log2(CPM+1),14.57,True,56.82,,04.4,primary,8.071
+CBY1,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,3.868,log2(CPM+1),13.6,True,56.32,,05.5,primary,8.294
+CBY1,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,3.962,log2(CPM+1),14.59,True,57.69,,95.11bC,primary,8.188
+CBY1,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,4.031,log2(CPM+1),15.35,True,58.9,,95.6,primary,0.1383
+CBY1,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,4.965,log2(CPM+1),30.24,True,64.89,,04.4,immortalised,0.1245
+CBY1,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),3.836,log2(CPM+1),13.28,True,55.98,,05.5,immortalised,8.513
+CBY1,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),4.087,log2(CPM+1),16,True,59.29,,05.5,immortalised,6.236
+CBY1,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,3.467,log2(CPM+1),10.06,True,48.63,,95.11bC,immortalised,7.068
+CBY1,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,4.042,log2(CPM+1),15.48,True,58.55,,95.6,immortalised,0
+CBY1,pNF study,pn02.3,NF1+/+,pn02.3,3.834,log2(CPM+1),13.26,True,57.14,,02.3,primary,5.969
+CBY1,pNF study,pn97.4,NF1+/+,pn97.4,3.577,log2(CPM+1),10.93,True,53.17,,97.4,primary,7.89
+CBY1,pNF study,ipn02.3,NF1+/+,ipn02.3,4.187,log2(CPM+1),17.22,True,58.79,,02.3,immortalised,1.026
+CBY1,pNF study,ipn97.4,NF1+/+,ipn97.4,5.042,log2(CPM+1),31.94,True,66.38,,97.4,immortalised,0
+CBY1,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,3.833,log2(CPM+1),13.25,True,55.46,,95.11c,primary,8.004
+CBY1,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,3.952,log2(CPM+1),14.48,True,57.84,,95.12B,primary,3.457
+CBY1,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,3.804,log2(CPM+1),12.97,True,61.35,,95.12B,immortalised,0
+CBY1,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,4.067,log2(CPM+1),15.77,True,59.12,,95.11c,immortalised,0
+C1orf56,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,2.758,log2(TPM+1),5.765,True,52.89,57.52,PT-KE06kr,,0
+C1orf56,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,3.238,log2(TPM+1),8.432,True,53.17,82.74,PT-coZfvw,,7.918
+C1orf56,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,2.944,log2(TPM+1),6.695,True,50.56,70.02,PT-PbChZp,,0
+C1orf56,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,2.914,log2(TPM+1),6.537,True,55.11,67.61,PT-DyxJsT,,0
+C1orf56,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,3.071,log2(TPM+1),7.403,True,54.33,75.61,PT-QHZXgr,,0
+C1orf56,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,1.564,log2(TPM+1),1.957,True,42.32,4.24,PT-nQk25T,,0
+C1orf56,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,4.384,log2(TPM+1),19.87,True,71.02,99.34,PT-qqzgSc,,0.853
+C1orf56,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,2.941,log2(TPM+1),6.678,True,50.4,69.71,PT-WTpRkW,,0.01227
+C1orf56,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,2.868,log2(TPM+1),6.303,True,50.27,65.25,PT-hmiIEB,,6.764
+C1orf56,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,2.878,log2(TPM+1),6.349,True,50.54,66,PT-hmiIEB,,8.235
+C1orf56,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,2.497,log2(TPM+1),4.646,True,50,41.17,PT-ubIDP3,,0
+C1orf56,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,2.542,log2(TPM+1),4.823,True,63.22,43.71,PT-RekgLs,,0
+C1orf56,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,1.677,log2(CPM+1),2.197,True,40.94,,04.4,primary,8.071
+C1orf56,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,2.187,log2(CPM+1),3.555,True,42.7,,05.5,primary,8.294
+C1orf56,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,1.71,log2(CPM+1),2.271,True,40.8,,95.11bC,primary,8.188
+C1orf56,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,2.82,log2(CPM+1),6.062,True,47.36,,95.6,primary,0.1383
+C1orf56,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,2.667,log2(CPM+1),5.35,True,44.58,,04.4,immortalised,0.1245
+C1orf56,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),1.986,log2(CPM+1),2.962,True,42.6,,05.5,immortalised,8.513
+C1orf56,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),1.584,log2(CPM+1),1.998,True,40.2,,05.5,immortalised,6.236
+C1orf56,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,2.242,log2(CPM+1),3.73,True,41.11,,95.11bC,immortalised,7.068
+C1orf56,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,2.542,log2(CPM+1),4.825,True,45.7,,95.6,immortalised,0
+C1orf56,pNF study,pn02.3,NF1+/+,pn02.3,1.55,log2(CPM+1),1.927,True,38.83,,02.3,primary,5.969
+C1orf56,pNF study,pn97.4,NF1+/+,pn97.4,2.081,log2(CPM+1),3.23,True,42.28,,97.4,primary,7.89
+C1orf56,pNF study,ipn02.3,NF1+/+,ipn02.3,2.447,log2(CPM+1),4.453,True,46.73,,02.3,immortalised,1.026
+C1orf56,pNF study,ipn97.4,NF1+/+,ipn97.4,2.336,log2(CPM+1),4.049,True,43.13,,97.4,immortalised,0
+C1orf56,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,1.946,log2(CPM+1),2.854,True,41.04,,95.11c,primary,8.004
+C1orf56,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,1.468,log2(CPM+1),1.767,True,39.1,,95.12B,primary,3.457
+C1orf56,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,1.103,log2(CPM+1),1.148,True,40.62,,95.12B,immortalised,0
+C1orf56,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,2.579,log2(CPM+1),4.975,True,46.04,,95.11c,immortalised,0
+RIPPLY3,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,0.1814,log2(TPM+1),0.134,False,30.78,55.77,PT-KE06kr,,0
+RIPPLY3,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,0.2084,log2(TPM+1),0.1554,False,26.49,58.26,PT-coZfvw,,7.918
+RIPPLY3,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,0.9221,log2(TPM+1),0.8948,False,31.19,82.43,PT-PbChZp,,0
+RIPPLY3,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,0.6657,log2(TPM+1),0.5864,False,33.97,76.27,PT-DyxJsT,,0
+RIPPLY3,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,0.07514,log2(TPM+1),0.05346,False,23.7,44.67,PT-QHZXgr,,0
+RIPPLY3,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,0.1664,log2(TPM+1),0.1223,False,30.15,54.24,PT-nQk25T,,0
+RIPPLY3,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,0.2062,log2(TPM+1),0.1537,False,23.97,58.09,PT-qqzgSc,,0.853
+RIPPLY3,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,0.4479,log2(TPM+1),0.364,False,25.38,69.36,PT-WTpRkW,,0.01227
+RIPPLY3,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,0,log2(TPM+1),0,False,7.867,14.51,PT-hmiIEB,,6.764
+RIPPLY3,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,0,log2(TPM+1),0,False,9.496,14.51,PT-hmiIEB,,8.235
+RIPPLY3,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,0,log2(TPM+1),0,False,11.08,14.51,PT-ubIDP3,,0
+RIPPLY3,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,0,log2(TPM+1),0,False,13.38,14.51,PT-RekgLs,,0
+RIPPLY3,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,0.06227,log2(CPM+1),0.04411,False,25.22,,04.4,primary,8.071
+RIPPLY3,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,0.1622,log2(CPM+1),0.119,False,26.43,,05.5,primary,8.294
+RIPPLY3,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,0.2061,log2(CPM+1),0.1535,False,29.28,,95.11bC,primary,8.188
+RIPPLY3,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,0.09152,log2(CPM+1),0.06549,False,25.06,,95.6,primary,0.1383
+RIPPLY3,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,0.146,log2(CPM+1),0.1065,False,23.25,,04.4,immortalised,0.1245
+RIPPLY3,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),0,log2(CPM+1),0,False,9.704,,05.5,immortalised,8.513
+RIPPLY3,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),0.05225,log2(CPM+1),0.03688,False,23.59,,05.5,immortalised,6.236
+RIPPLY3,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,0.1124,log2(CPM+1),0.08099,False,21.87,,95.11bC,immortalised,7.068
+RIPPLY3,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,0.04148,log2(CPM+1),0.02917,False,24.02,,95.6,immortalised,0
+RIPPLY3,pNF study,pn02.3,NF1+/+,pn02.3,0.01758,log2(CPM+1),0.01226,False,18.66,,02.3,primary,5.969
+RIPPLY3,pNF study,pn97.4,NF1+/+,pn97.4,0.1131,log2(CPM+1),0.08158,False,24.88,,97.4,primary,7.89
+RIPPLY3,pNF study,ipn02.3,NF1+/+,ipn02.3,0.1248,log2(CPM+1),0.09036,False,29.23,,02.3,immortalised,1.026
+RIPPLY3,pNF study,ipn97.4,NF1+/+,ipn97.4,0.5604,log2(CPM+1),0.4747,False,31.79,,97.4,immortalised,0
+RIPPLY3,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,0.1699,log2(CPM+1),0.125,False,26.77,,95.11c,primary,8.004
+RIPPLY3,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,0.09483,log2(CPM+1),0.06794,False,24.37,,95.12B,primary,3.457
+RIPPLY3,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,0.04205,log2(CPM+1),0.02958,False,25.74,,95.12B,immortalised,0
+RIPPLY3,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,0.02086,log2(CPM+1),0.01457,False,22.57,,95.11c,immortalised,0
+IFT43,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,4.309,log2(TPM+1),18.82,True,69.42,28.58,PT-KE06kr,,0
+IFT43,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,5.745,log2(TPM+1),52.64,True,83.85,91.74,PT-coZfvw,,7.918
+IFT43,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,4.953,log2(TPM+1),29.96,True,78.18,62.59,PT-PbChZp,,0
+IFT43,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,4.915,log2(TPM+1),29.16,True,83.04,60.27,PT-DyxJsT,,0
+IFT43,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,5.788,log2(TPM+1),54.25,True,88.1,92.66,PT-QHZXgr,,0
+IFT43,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,6.042,log2(TPM+1),64.91,True,88.62,96.81,PT-nQk25T,,0
+IFT43,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,4.769,log2(TPM+1),26.26,True,75.92,51.97,PT-qqzgSc,,0.853
+IFT43,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,4.943,log2(TPM+1),29.76,True,77.84,61.67,PT-WTpRkW,,0.01227
+IFT43,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,4.133,log2(TPM+1),16.55,True,64.82,21.63,PT-hmiIEB,,6.764
+IFT43,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,4.048,log2(TPM+1),15.54,True,64.04,18.71,PT-hmiIEB,,8.235
+IFT43,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,5.539,log2(TPM+1),45.48,True,85.1,87.59,PT-ubIDP3,,0
+IFT43,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,5.392,log2(TPM+1),41,True,90.56,82.43,PT-RekgLs,,0
+IFT43,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,3.573,log2(CPM+1),10.9,True,52.94,,04.4,primary,8.071
+IFT43,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,3.581,log2(CPM+1),10.97,True,53.19,,05.5,primary,8.294
+IFT43,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,3.26,log2(CPM+1),8.581,True,50.68,,95.11bC,primary,8.188
+IFT43,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,3.867,log2(CPM+1),13.59,True,57.14,,95.6,primary,0.1383
+IFT43,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,4.599,log2(CPM+1),23.23,True,60.48,,04.4,immortalised,0.1245
+IFT43,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),3.506,log2(CPM+1),10.36,True,52.76,,05.5,immortalised,8.513
+IFT43,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),4.074,log2(CPM+1),15.84,True,59.13,,05.5,immortalised,6.236
+IFT43,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,3.526,log2(CPM+1),10.52,True,49.07,,95.11bC,immortalised,7.068
+IFT43,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,3.738,log2(CPM+1),12.34,True,55.21,,95.6,immortalised,0
+IFT43,pNF study,pn02.3,NF1+/+,pn02.3,3.671,log2(CPM+1),11.74,True,55.34,,02.3,primary,5.969
+IFT43,pNF study,pn97.4,NF1+/+,pn97.4,3.731,log2(CPM+1),12.28,True,54.69,,97.4,primary,7.89
+IFT43,pNF study,ipn02.3,NF1+/+,ipn02.3,3.742,log2(CPM+1),12.38,True,54.87,,02.3,immortalised,1.026
+IFT43,pNF study,ipn97.4,NF1+/+,ipn97.4,4.188,log2(CPM+1),17.23,True,56.02,,97.4,immortalised,0
+IFT43,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,3.467,log2(CPM+1),10.06,True,51.67,,95.11c,primary,8.004
+IFT43,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,3.942,log2(CPM+1),14.37,True,57.73,,95.12B,primary,3.457
+IFT43,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,3.452,log2(CPM+1),9.946,True,57.72,,95.12B,immortalised,0
+IFT43,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,4.033,log2(CPM+1),15.37,True,58.77,,95.11c,immortalised,0
+MPC1,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,4.351,log2(TPM+1),19.41,True,69.95,17.92,PT-KE06kr,,0
+MPC1,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,5.965,log2(TPM+1),61.48,True,85.98,76.35,PT-coZfvw,,7.918
+MPC1,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,6.403,log2(TPM+1),83.63,True,91.34,88.46,PT-PbChZp,,0
+MPC1,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,3.983,log2(TPM+1),14.81,True,70.51,10.45,PT-DyxJsT,,0
+MPC1,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,5.447,log2(TPM+1),42.61,True,84.95,57.69,PT-QHZXgr,,0
+MPC1,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,5.44,log2(TPM+1),42.42,True,83.32,57.21,PT-nQk25T,,0
+MPC1,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,5.794,log2(TPM+1),54.47,True,87.15,71.28,PT-qqzgSc,,0.853
+MPC1,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,5.819,log2(TPM+1),55.47,True,87.19,71.9,PT-WTpRkW,,0.01227
+MPC1,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,4.74,log2(TPM+1),25.73,True,72.75,29.24,PT-hmiIEB,,6.764
+MPC1,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,5.368,log2(TPM+1),40.29,True,80.62,54.37,PT-hmiIEB,,8.235
+MPC1,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,5.409,log2(TPM+1),41.49,True,83.92,56.03,PT-ubIDP3,,0
+MPC1,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,4.923,log2(TPM+1),29.33,True,87.72,35.4,PT-RekgLs,,0
+MPC1,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,4.364,log2(CPM+1),19.58,True,61.76,,04.4,primary,8.071
+MPC1,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,3.905,log2(CPM+1),13.98,True,56.77,,05.5,primary,8.294
+MPC1,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,3.915,log2(CPM+1),14.08,True,57,,95.11bC,primary,8.188
+MPC1,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,3.916,log2(CPM+1),14.09,True,57.59,,95.6,primary,0.1383
+MPC1,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,5.603,log2(CPM+1),47.59,True,73.4,,04.4,immortalised,0.1245
+MPC1,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),3.801,log2(CPM+1),12.93,True,55.64,,05.5,immortalised,8.513
+MPC1,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),3.623,log2(CPM+1),11.32,True,54.18,,05.5,immortalised,6.236
+MPC1,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,4.09,log2(CPM+1),16.03,True,53.94,,95.11bC,immortalised,7.068
+MPC1,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,3.837,log2(CPM+1),13.29,True,56.16,,95.6,immortalised,0
+MPC1,pNF study,pn02.3,NF1+/+,pn02.3,3.922,log2(CPM+1),14.15,True,58.23,,02.3,primary,5.969
+MPC1,pNF study,pn97.4,NF1+/+,pn97.4,4.24,log2(CPM+1),17.89,True,60.56,,97.4,primary,7.89
+MPC1,pNF study,ipn02.3,NF1+/+,ipn02.3,4.608,log2(CPM+1),23.39,True,63.65,,02.3,immortalised,1.026
+MPC1,pNF study,ipn97.4,NF1+/+,ipn97.4,5.135,log2(CPM+1),34.14,True,67.41,,97.4,immortalised,0
+MPC1,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,4.224,log2(CPM+1),17.69,True,60.01,,95.11c,primary,8.004
+MPC1,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,4.557,log2(CPM+1),22.54,True,65.51,,95.12B,primary,3.457
+MPC1,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,3.744,log2(CPM+1),12.4,True,60.72,,95.12B,immortalised,0
+MPC1,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,4.129,log2(CPM+1),16.49,True,60.05,,95.11c,immortalised,0
+TCEANC,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,0.7127,log2(TPM+1),0.6389,False,37.78,29.11,PT-KE06kr,,0
+TCEANC,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,1.016,log2(TPM+1),1.022,True,36.26,53.72,PT-coZfvw,,7.918
+TCEANC,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,0.8961,log2(TPM+1),0.861,False,30.95,43.79,PT-PbChZp,,0
+TCEANC,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,1.513,log2(TPM+1),1.853,True,40.67,80.99,PT-DyxJsT,,0
+TCEANC,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,1.574,log2(TPM+1),1.976,True,40.84,84,PT-QHZXgr,,0
+TCEANC,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,1.595,log2(TPM+1),2.02,True,42.5,84.92,PT-nQk25T,,0
+TCEANC,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,0.9523,log2(TPM+1),0.935,False,33.8,48.99,PT-qqzgSc,,0.853
+TCEANC,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,0.5941,log2(TPM+1),0.5095,False,27.29,19.19,PT-WTpRkW,,0.01227
+TCEANC,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,1.151,log2(TPM+1),1.22,True,37.15,61.67,PT-hmiIEB,,6.764
+TCEANC,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,1.219,log2(TPM+1),1.329,True,38.42,66.17,PT-hmiIEB,,8.235
+TCEANC,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,1.117,log2(TPM+1),1.169,True,39.57,58.74,PT-ubIDP3,,0
+TCEANC,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,1.232,log2(TPM+1),1.348,True,47.23,66.96,PT-RekgLs,,0
+TCEANC,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,2.276,log2(CPM+1),3.842,True,43.83,,04.4,primary,8.071
+TCEANC,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,2.525,log2(CPM+1),4.757,True,44.84,,05.5,primary,8.294
+TCEANC,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,2.617,log2(CPM+1),5.137,True,46.06,,95.11bC,primary,8.188
+TCEANC,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,2.028,log2(CPM+1),3.079,True,42.15,,95.6,primary,0.1383
+TCEANC,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,2.05,log2(CPM+1),3.142,True,41.27,,04.4,immortalised,0.1245
+TCEANC,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),1.944,log2(CPM+1),2.849,True,42.39,,05.5,immortalised,8.513
+TCEANC,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),1.828,log2(CPM+1),2.551,True,41.37,,05.5,immortalised,6.236
+TCEANC,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,1.564,log2(CPM+1),1.957,True,37.5,,95.11bC,immortalised,7.068
+TCEANC,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,1.993,log2(CPM+1),2.98,True,42.47,,95.6,immortalised,0
+TCEANC,pNF study,pn02.3,NF1+/+,pn02.3,2.216,log2(CPM+1),3.646,True,42.85,,02.3,primary,5.969
+TCEANC,pNF study,pn97.4,NF1+/+,pn97.4,2.283,log2(CPM+1),3.866,True,43.31,,97.4,primary,7.89
+TCEANC,pNF study,ipn02.3,NF1+/+,ipn02.3,2.249,log2(CPM+1),3.754,True,45.84,,02.3,immortalised,1.026
+TCEANC,pNF study,ipn97.4,NF1+/+,ipn97.4,1.39,log2(CPM+1),1.62,True,38.07,,97.4,immortalised,0
+TCEANC,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,1.991,log2(CPM+1),2.976,True,41.24,,95.11c,primary,8.004
+TCEANC,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,1.89,log2(CPM+1),2.705,True,41.21,,95.12B,primary,3.457
+TCEANC,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,0.9451,log2(CPM+1),0.9253,False,39.72,,95.12B,immortalised,0
+TCEANC,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,2.708,log2(CPM+1),5.536,True,46.8,,95.11c,immortalised,0
+VMA22,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,4.787,log2(TPM+1),26.6,True,,71.15,PT-KE06kr,,0
+VMA22,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,5.697,log2(TPM+1),50.87,True,,97.77,PT-coZfvw,,7.918
+VMA22,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,5.21,log2(TPM+1),36.02,True,,90.38,PT-PbChZp,,0
+VMA22,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,4.556,log2(TPM+1),22.52,True,,55.81,PT-DyxJsT,,0
+VMA22,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,4.198,log2(TPM+1),17.36,True,,32.08,PT-QHZXgr,,0
+VMA22,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,4.983,log2(TPM+1),30.63,True,,81.34,PT-nQk25T,,0
+VMA22,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,4.839,log2(TPM+1),27.62,True,,74.52,PT-qqzgSc,,0.853
+VMA22,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,4.346,log2(TPM+1),19.34,True,,41.83,PT-WTpRkW,,0.01227
+VMA22,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,4.732,log2(TPM+1),25.58,True,,67.61,PT-hmiIEB,,6.764
+VMA22,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,4.45,log2(TPM+1),20.85,True,,47.38,PT-hmiIEB,,8.235
+VMA22,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,4.687,log2(TPM+1),24.75,True,,65.03,PT-ubIDP3,,0
+VMA22,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,3.997,log2(TPM+1),14.96,True,,20.54,PT-RekgLs,,0
+VMA22,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,3.874,log2(CPM+1),13.67,True,,,04.4,primary,8.071
+VMA22,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,4.139,log2(CPM+1),16.62,True,,,05.5,primary,8.294
+VMA22,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,4.039,log2(CPM+1),15.44,True,,,95.11bC,primary,8.188
+VMA22,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,4.658,log2(CPM+1),24.25,True,,,95.6,primary,0.1383
+VMA22,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,3.82,log2(CPM+1),13.12,True,,,04.4,immortalised,0.1245
+VMA22,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),3.704,log2(CPM+1),12.03,True,,,05.5,immortalised,8.513
+VMA22,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),4.357,log2(CPM+1),19.5,True,,,05.5,immortalised,6.236
+VMA22,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,4.364,log2(CPM+1),19.59,True,,,95.11bC,immortalised,7.068
+VMA22,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,4.532,log2(CPM+1),22.14,True,,,95.6,immortalised,0
+VMA22,pNF study,pn02.3,NF1+/+,pn02.3,3.792,log2(CPM+1),12.85,True,,,02.3,primary,5.969
+VMA22,pNF study,pn97.4,NF1+/+,pn97.4,4.234,log2(CPM+1),17.82,True,,,97.4,primary,7.89
+VMA22,pNF study,ipn02.3,NF1+/+,ipn02.3,4.359,log2(CPM+1),19.52,True,,,02.3,immortalised,1.026
+VMA22,pNF study,ipn97.4,NF1+/+,ipn97.4,4.537,log2(CPM+1),22.22,True,,,97.4,immortalised,0
+VMA22,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,4.011,log2(CPM+1),15.13,True,,,95.11c,primary,8.004
+VMA22,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,3.59,log2(CPM+1),11.04,True,,,95.12B,primary,3.457
+VMA22,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,3.972,log2(CPM+1),14.69,True,,,95.12B,immortalised,0
+VMA22,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,5.124,log2(CPM+1),33.88,True,,,95.11c,immortalised,0
+DNAL4,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,3.404,log2(TPM+1),9.587,True,59.05,26.14,PT-KE06kr,,0
+DNAL4,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,5.527,log2(TPM+1),45.12,True,81.45,98.03,PT-coZfvw,,7.918
+DNAL4,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,4.21,log2(TPM+1),17.5,True,68.2,65.47,PT-PbChZp,,0
+DNAL4,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,4.133,log2(TPM+1),16.54,True,72.74,61.67,PT-DyxJsT,,0
+DNAL4,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,4.48,log2(TPM+1),21.32,True,73.55,78.41,PT-QHZXgr,,0
+DNAL4,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,4.212,log2(TPM+1),17.53,True,68.46,65.52,PT-nQk25T,,0
+DNAL4,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,4.029,log2(TPM+1),15.32,True,66.01,57.3,PT-qqzgSc,,0.853
+DNAL4,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,4.093,log2(TPM+1),16.07,True,66.17,59.75,PT-WTpRkW,,0.01227
+DNAL4,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,4.625,log2(TPM+1),23.67,True,71.23,83.7,PT-hmiIEB,,6.764
+DNAL4,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,4.194,log2(TPM+1),17.3,True,65.86,64.51,PT-hmiIEB,,8.235
+DNAL4,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,3.585,log2(TPM+1),11,True,61.92,35.05,PT-ubIDP3,,0
+DNAL4,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,3.287,log2(TPM+1),8.758,True,72.12,22.29,PT-RekgLs,,0
+DNAL4,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,3.918,log2(CPM+1),14.12,True,56.38,,04.4,primary,8.071
+DNAL4,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,3.794,log2(CPM+1),12.87,True,55.54,,05.5,primary,8.294
+DNAL4,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,3.672,log2(CPM+1),11.75,True,54.61,,95.11bC,primary,8.188
+DNAL4,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,3.39,log2(CPM+1),9.484,True,52,,95.6,primary,0.1383
+DNAL4,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,3.994,log2(CPM+1),14.94,True,54.17,,04.4,immortalised,0.1245
+DNAL4,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),3.863,log2(CPM+1),13.55,True,56.23,,05.5,immortalised,8.513
+DNAL4,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),4.307,log2(CPM+1),18.79,True,62.23,,05.5,immortalised,6.236
+DNAL4,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,3.146,log2(CPM+1),7.85,True,46.42,,95.11bC,immortalised,7.068
+DNAL4,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,3.245,log2(CPM+1),8.481,True,50.52,,95.6,immortalised,0
+DNAL4,pNF study,pn02.3,NF1+/+,pn02.3,3.618,log2(CPM+1),11.27,True,54.73,,02.3,primary,5.969
+DNAL4,pNF study,pn97.4,NF1+/+,pn97.4,3.98,log2(CPM+1),14.79,True,57.56,,97.4,primary,7.89
+DNAL4,pNF study,ipn02.3,NF1+/+,ipn02.3,3.002,log2(CPM+1),7.012,True,49.61,,02.3,immortalised,1.026
+DNAL4,pNF study,ipn97.4,NF1+/+,ipn97.4,3.937,log2(CPM+1),14.31,True,53.77,,97.4,immortalised,0
+DNAL4,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,3.745,log2(CPM+1),12.41,True,54.55,,95.11c,primary,8.004
+DNAL4,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,3.188,log2(CPM+1),8.116,True,50.09,,95.12B,primary,3.457
+DNAL4,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,2.731,log2(CPM+1),5.638,True,50.9,,95.12B,immortalised,0
+DNAL4,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,3.483,log2(CPM+1),10.18,True,52.91,,95.11c,immortalised,0
+ERG28,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,4.437,log2(TPM+1),20.67,True,71.09,39.95,PT-KE06kr,,0
+ERG28,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,5.413,log2(TPM+1),41.6,True,80.25,88.51,PT-coZfvw,,7.918
+ERG28,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,5.701,log2(TPM+1),51.01,True,86.14,95.02,PT-PbChZp,,0
+ERG28,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,5.039,log2(TPM+1),31.88,True,84.37,72.6,PT-DyxJsT,,0
+ERG28,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,3.696,log2(TPM+1),11.96,True,62.56,9.79,PT-QHZXgr,,0
+ERG28,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,4.473,log2(TPM+1),21.2,True,72.04,42,PT-nQk25T,,0
+ERG28,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,5.131,log2(TPM+1),34.05,True,80.4,78.19,PT-qqzgSc,,0.853
+ERG28,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,4.85,log2(TPM+1),27.85,True,76.66,63.24,PT-WTpRkW,,0.01227
+ERG28,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,3.954,log2(TPM+1),14.5,True,62.53,17.96,PT-hmiIEB,,6.764
+ERG28,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,4.483,log2(TPM+1),21.36,True,69.52,42.57,PT-hmiIEB,,8.235
+ERG28,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,4.526,log2(TPM+1),22.05,True,73.87,45.1,PT-ubIDP3,,0
+ERG28,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,3.895,log2(TPM+1),13.88,True,78.95,15.47,PT-RekgLs,,0
+ERG28,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,4.762,log2(CPM+1),26.13,True,66.79,,04.4,primary,8.071
+ERG28,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,4.766,log2(CPM+1),26.2,True,67.8,,05.5,primary,8.294
+ERG28,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,4.61,log2(CPM+1),23.43,True,65.5,,95.11bC,primary,8.188
+ERG28,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,4.197,log2(CPM+1),17.35,True,60.82,,95.6,primary,0.1383
+ERG28,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,4.25,log2(CPM+1),18.02,True,56.67,,04.4,immortalised,0.1245
+ERG28,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),5.102,log2(CPM+1),33.35,True,71.53,,05.5,immortalised,8.513
+ERG28,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),3.898,log2(CPM+1),13.91,True,57.2,,05.5,immortalised,6.236
+ERG28,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,4.143,log2(CPM+1),16.67,True,54.44,,95.11bC,immortalised,7.068
+ERG28,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,4.228,log2(CPM+1),17.74,True,60.66,,95.6,immortalised,0
+ERG28,pNF study,pn02.3,NF1+/+,pn02.3,4.451,log2(CPM+1),20.87,True,64.72,,02.3,primary,5.969
+ERG28,pNF study,pn97.4,NF1+/+,pn97.4,4.548,log2(CPM+1),22.4,True,64.55,,97.4,primary,7.89
+ERG28,pNF study,ipn02.3,NF1+/+,ipn02.3,4.791,log2(CPM+1),26.69,True,66.04,,02.3,immortalised,1.026
+ERG28,pNF study,ipn97.4,NF1+/+,ipn97.4,4.926,log2(CPM+1),29.39,True,64.77,,97.4,immortalised,0
+ERG28,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,4.836,log2(CPM+1),27.56,True,67.89,,95.11c,primary,8.004
+ERG28,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,4.194,log2(CPM+1),17.31,True,60.71,,95.12B,primary,3.457
+ERG28,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,3.704,log2(CPM+1),12.04,True,60.22,,95.12B,immortalised,0
+ERG28,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,5.375,log2(CPM+1),40.49,True,76.02,,95.11c,immortalised,0
+TMED8,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,4.11,log2(TPM+1),16.27,True,67.01,90.21,PT-KE06kr,,0
+TMED8,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,3.594,log2(TPM+1),11.07,True,57,75.31,PT-coZfvw,,7.918
+TMED8,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,3.95,log2(TPM+1),14.45,True,64.42,87.33,PT-PbChZp,,0
+TMED8,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,3.112,log2(TPM+1),7.646,True,57.73,49.87,PT-DyxJsT,,0
+TMED8,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,3.477,log2(TPM+1),10.13,True,59.48,69.76,PT-QHZXgr,,0
+TMED8,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,2.793,log2(TPM+1),5.932,True,51.87,32.39,PT-nQk25T,,0
+TMED8,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,3.598,log2(TPM+1),11.11,True,59.88,75.57,PT-qqzgSc,,0.853
+TMED8,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,3.444,log2(TPM+1),9.883,True,56.77,67.7,PT-WTpRkW,,0.01227
+TMED8,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,2.124,log2(TPM+1),3.358,True,43.95,8.086,PT-hmiIEB,,6.764
+TMED8,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,2.17,log2(TPM+1),3.5,True,44.42,9.003,PT-hmiIEB,,8.235
+TMED8,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,1.679,log2(TPM+1),2.202,True,43.32,1.573,PT-ubIDP3,,0
+TMED8,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,1.345,log2(TPM+1),1.541,True,48.54,0.7867,PT-RekgLs,,0
+TMED8,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,5.039,log2(CPM+1),31.88,True,70.66,,04.4,primary,8.071
+TMED8,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,5.038,log2(CPM+1),31.85,True,71.41,,05.5,primary,8.294
+TMED8,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,5.344,log2(CPM+1),39.61,True,74.93,,95.11bC,primary,8.188
+TMED8,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,5.216,log2(CPM+1),36.17,True,74.35,,95.6,primary,0.1383
+TMED8,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,6.317,log2(CPM+1),78.73,True,83.16,,04.4,immortalised,0.1245
+TMED8,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),5.369,log2(CPM+1),40.33,True,74.91,,05.5,immortalised,8.513
+TMED8,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),4.982,log2(CPM+1),30.6,True,71.34,,05.5,immortalised,6.236
+TMED8,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,6.45,log2(CPM+1),86.45,True,84.3,,95.11bC,immortalised,7.068
+TMED8,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,5.139,log2(CPM+1),34.25,True,72.22,,95.6,immortalised,0
+TMED8,pNF study,pn02.3,NF1+/+,pn02.3,5.138,log2(CPM+1),34.22,True,73.91,,02.3,primary,5.969
+TMED8,pNF study,pn97.4,NF1+/+,pn97.4,4.51,log2(CPM+1),21.78,True,64.03,,97.4,primary,7.89
+TMED8,pNF study,ipn02.3,NF1+/+,ipn02.3,5.266,log2(CPM+1),37.47,True,72.16,,02.3,immortalised,1.026
+TMED8,pNF study,ipn97.4,NF1+/+,ipn97.4,6.88,log2(CPM+1),116.8,True,89.94,,97.4,immortalised,0
+TMED8,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,5.329,log2(CPM+1),39.19,True,74.26,,95.11c,primary,8.004
+TMED8,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,5.3,log2(CPM+1),38.41,True,75.28,,95.12B,primary,3.457
+TMED8,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,5.049,log2(CPM+1),32.1,True,75.95,,95.12B,immortalised,0
+TMED8,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,5.196,log2(CPM+1),35.67,True,73.78,,95.11c,immortalised,0
+GPRIN2,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,0,log2(TPM+1),0,False,9.846,17.05,PT-KE06kr,,0
+GPRIN2,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,0.1756,log2(TPM+1),0.1294,False,25.65,57.12,PT-coZfvw,,7.918
+GPRIN2,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,0.6362,log2(TPM+1),0.5542,False,28.46,69.84,PT-PbChZp,,0
+GPRIN2,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,0.1483,log2(TPM+1),0.1083,False,26.21,56.08,PT-DyxJsT,,0
+GPRIN2,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,0,log2(TPM+1),0,False,8.631,17.05,PT-QHZXgr,,0
+GPRIN2,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,0,log2(TPM+1),0,False,11.05,17.05,PT-nQk25T,,0
+GPRIN2,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,0,log2(TPM+1),0,False,6.487,17.05,PT-qqzgSc,,0.853
+GPRIN2,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,0.1354,log2(TPM+1),0.09838,False,18.36,55.55,PT-WTpRkW,,0.01227
+GPRIN2,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,0,log2(TPM+1),0,False,7.867,17.05,PT-hmiIEB,,6.764
+GPRIN2,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,0,log2(TPM+1),0,False,9.496,17.05,PT-hmiIEB,,8.235
+GPRIN2,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,0,log2(TPM+1),0,False,11.08,17.05,PT-ubIDP3,,0
+GPRIN2,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,0,log2(TPM+1),0,False,13.38,17.05,PT-RekgLs,,0
+GPRIN2,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,0,log2(CPM+1),0,False,8.494,,04.4,primary,8.071
+GPRIN2,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,0.01814,log2(CPM+1),0.01265,False,18.58,,05.5,primary,8.294
+GPRIN2,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,0,log2(CPM+1),0,False,9.687,,95.11bC,primary,8.188
+GPRIN2,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,0.01698,log2(CPM+1),0.01184,False,18.59,,95.6,primary,0.1383
+GPRIN2,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,0,log2(CPM+1),0,False,6.383,,04.4,immortalised,0.1245
+GPRIN2,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),0,log2(CPM+1),0,False,9.704,,05.5,immortalised,8.513
+GPRIN2,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),0,log2(CPM+1),0,False,9.378,,05.5,immortalised,6.236
+GPRIN2,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,0,log2(CPM+1),0,False,6.509,,95.11bC,immortalised,7.068
+GPRIN2,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,0,log2(CPM+1),0,False,9.318,,95.6,immortalised,0
+GPRIN2,pNF study,pn02.3,NF1+/+,pn02.3,0.01666,log2(CPM+1),0.01161,False,17.45,,02.3,primary,5.969
+GPRIN2,pNF study,pn97.4,NF1+/+,pn97.4,0.0129,log2(CPM+1),0.008985,False,16.95,,97.4,primary,7.89
+GPRIN2,pNF study,ipn02.3,NF1+/+,ipn02.3,0,log2(CPM+1),0,False,9.953,,02.3,immortalised,1.026
+GPRIN2,pNF study,ipn97.4,NF1+/+,ipn97.4,0,log2(CPM+1),0,False,7.837,,97.4,immortalised,0
+GPRIN2,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,0,log2(CPM+1),0,False,8.754,,95.11c,primary,8.004
+GPRIN2,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,0.2084,log2(CPM+1),0.1554,False,28.21,,95.12B,primary,3.457
+GPRIN2,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,0.008691,log2(CPM+1),0.006042,False,20.38,,95.12B,immortalised,0
+GPRIN2,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,0,log2(CPM+1),0,False,10.25,,95.11c,immortalised,0
+ISM2,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,0.0603,log2(TPM+1),0.04269,False,26,42.57,PT-KE06kr,,0
+ISM2,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,0.1053,log2(TPM+1),0.07572,False,23.03,54.15,PT-coZfvw,,7.918
+ISM2,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,0.3276,log2(TPM+1),0.2549,False,24.38,76.92,PT-PbChZp,,0
+ISM2,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,0.2879,log2(TPM+1),0.2209,False,29.36,74.61,PT-DyxJsT,,0
+ISM2,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,0,log2(TPM+1),0,False,8.631,9.528,PT-QHZXgr,,0
+ISM2,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,0.06234,log2(TPM+1),0.04416,False,26.31,43.31,PT-nQk25T,,0
+ISM2,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,0,log2(TPM+1),0,False,6.487,9.528,PT-qqzgSc,,0.853
+ISM2,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,0.176,log2(TPM+1),0.1297,False,19.67,64.64,PT-WTpRkW,,0.01227
+ISM2,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,0,log2(TPM+1),0,False,7.867,9.528,PT-hmiIEB,,6.764
+ISM2,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,0,log2(TPM+1),0,False,9.496,9.528,PT-hmiIEB,,8.235
+ISM2,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,0.02219,log2(TPM+1),0.0155,False,23.93,26.31,PT-ubIDP3,,0
+ISM2,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,0,log2(TPM+1),0,False,13.38,9.528,PT-RekgLs,,0
+ISM2,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,0.005742,log2(CPM+1),0.003988,False,17.7,,04.4,primary,8.071
+ISM2,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,0,log2(CPM+1),0,False,8.839,,05.5,primary,8.294
+ISM2,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,0.09153,log2(CPM+1),0.0655,False,25.08,,95.11bC,primary,8.188
+ISM2,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,0.03377,log2(CPM+1),0.02368,False,20.91,,95.6,primary,0.1383
+ISM2,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,0.08421,log2(CPM+1),0.06011,False,20.5,,04.4,immortalised,0.1245
+ISM2,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),0,log2(CPM+1),0,False,9.704,,05.5,immortalised,8.513
+ISM2,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),0.353,log2(CPM+1),0.2772,False,31.97,,05.5,immortalised,6.236
+ISM2,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,0.0958,log2(CPM+1),0.06866,False,20.88,,95.11bC,immortalised,7.068
+ISM2,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,0.0307,log2(CPM+1),0.02151,False,22.56,,95.6,immortalised,0
+ISM2,pNF study,pn02.3,NF1+/+,pn02.3,0.4312,log2(CPM+1),0.3484,False,30.85,,02.3,primary,5.969
+ISM2,pNF study,pn97.4,NF1+/+,pn97.4,0.06959,log2(CPM+1),0.04942,False,22.69,,97.4,primary,7.89
+ISM2,pNF study,ipn02.3,NF1+/+,ipn02.3,0.03395,log2(CPM+1),0.02381,False,23.54,,02.3,immortalised,1.026
+ISM2,pNF study,ipn97.4,NF1+/+,ipn97.4,0.3748,log2(CPM+1),0.2967,False,29.16,,97.4,immortalised,0
+ISM2,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,0,log2(CPM+1),0,False,8.754,,95.11c,primary,8.004
+ISM2,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,0.2319,log2(CPM+1),0.1744,False,28.8,,95.12B,primary,3.457
+ISM2,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,3.484,log2(CPM+1),10.19,True,58.05,,95.12B,immortalised,0
+ISM2,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,0.1234,log2(CPM+1),0.08929,False,28.32,,95.11c,immortalised,0
+COX5B,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,6.817,log2(TPM+1),111.7,True,93.05,26.22,PT-KE06kr,,0
+COX5B,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,8.084,log2(TPM+1),270.3,True,97.1,91.65,PT-coZfvw,,7.918
+COX5B,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,7.222,log2(TPM+1),148.3,True,95.06,51.49,PT-PbChZp,,0
+COX5B,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,6.254,log2(TPM+1),75.34,True,93.38,5.726,PT-DyxJsT,,0
+COX5B,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,7.297,log2(TPM+1),156.3,True,96.1,57.08,PT-QHZXgr,,0
+COX5B,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,6.887,log2(TPM+1),117.4,True,93.76,30.55,PT-nQk25T,,0
+COX5B,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,7.824,log2(TPM+1),225.7,True,97.08,84.31,PT-qqzgSc,,0.853
+COX5B,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,7.07,log2(TPM+1),133.4,True,94.97,41.74,PT-WTpRkW,,0.01227
+COX5B,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,7.218,log2(TPM+1),147.8,True,94.6,51.35,PT-hmiIEB,,6.764
+COX5B,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,7.179,log2(TPM+1),143.9,True,94.34,49.3,PT-hmiIEB,,8.235
+COX5B,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,5.606,log2(TPM+1),47.7,True,85.7,1.136,PT-ubIDP3,,0
+COX5B,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,7.577,log2(TPM+1),189.9,True,97.58,72.81,PT-RekgLs,,0
+COX5B,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,6.054,log2(CPM+1),65.44,True,83,,04.4,primary,8.071
+COX5B,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,6.464,log2(CPM+1),87.29,True,87.73,,05.5,primary,8.294
+COX5B,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,6.087,log2(CPM+1),66.96,True,83.75,,95.11bC,primary,8.188
+COX5B,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,6.337,log2(CPM+1),79.82,True,87.25,,95.6,primary,0.1383
+COX5B,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,7.552,log2(CPM+1),186.6,True,94.64,,04.4,immortalised,0.1245
+COX5B,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),6.481,log2(CPM+1),88.35,True,87.35,,05.5,immortalised,8.513
+COX5B,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),6.296,log2(CPM+1),77.58,True,87.43,,05.5,immortalised,6.236
+COX5B,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,6.846,log2(CPM+1),114.1,True,88.88,,95.11bC,immortalised,7.068
+COX5B,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,6.043,log2(CPM+1),64.94,True,83.41,,95.6,immortalised,0
+COX5B,pNF study,pn02.3,NF1+/+,pn02.3,6.054,log2(CPM+1),65.43,True,84.91,,02.3,primary,5.969
+COX5B,pNF study,pn97.4,NF1+/+,pn97.4,5.925,log2(CPM+1),59.77,True,82.06,,97.4,primary,7.89
+COX5B,pNF study,ipn02.3,NF1+/+,ipn02.3,6.16,log2(CPM+1),70.51,True,83.32,,02.3,immortalised,1.026
+COX5B,pNF study,ipn97.4,NF1+/+,ipn97.4,7.683,log2(CPM+1),204.5,True,95.45,,97.4,immortalised,0
+COX5B,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,5.999,log2(CPM+1),62.96,True,82.5,,95.11c,primary,8.004
+COX5B,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,6.07,log2(CPM+1),66.16,True,84.72,,95.12B,primary,3.457
+COX5B,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,5.713,log2(CPM+1),51.47,True,83.23,,95.12B,immortalised,0
+COX5B,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,6.267,log2(CPM+1),76,True,86.52,,95.11c,immortalised,0
+ABHD1,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,0.01779,log2(TPM+1),0.01241,False,22.16,7.43,PT-KE06kr,,0
+ABHD1,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,0.8449,log2(TPM+1),0.7961,False,34.97,79.24,PT-coZfvw,,7.918
+ABHD1,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,0.4681,log2(TPM+1),0.3833,False,26.4,59.27,PT-PbChZp,,0
+ABHD1,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,0.5007,log2(TPM+1),0.4149,False,32.43,61.67,PT-DyxJsT,,0
+ABHD1,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,0.907,log2(TPM+1),0.8751,False,36.44,82.17,PT-QHZXgr,,0
+ABHD1,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,0,log2(TPM+1),0,False,11.05,2.928,PT-nQk25T,,0
+ABHD1,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,0.9657,log2(TPM+1),0.953,False,33.93,84.13,PT-qqzgSc,,0.853
+ABHD1,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,0.6711,log2(TPM+1),0.5923,False,28.24,70.94,PT-WTpRkW,,0.01227
+ABHD1,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,0.01153,log2(TPM+1),0.008027,False,16.74,6.774,PT-hmiIEB,,6.764
+ABHD1,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,0.1632,log2(TPM+1),0.1198,False,27.7,27.88,PT-hmiIEB,,8.235
+ABHD1,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,0.1088,log2(TPM+1),0.07836,False,28.51,20.02,PT-ubIDP3,,0
+ABHD1,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,0.4413,log2(TPM+1),0.3579,False,37.47,57.26,PT-RekgLs,,0
+ABHD1,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,0.1096,log2(CPM+1),0.07893,False,27.38,,04.4,primary,8.071
+ABHD1,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,0.242,log2(CPM+1),0.1826,False,28.33,,05.5,primary,8.294
+ABHD1,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,0.1821,log2(CPM+1),0.1345,False,28.67,,95.11bC,primary,8.188
+ABHD1,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,0.2227,log2(CPM+1),0.1669,False,29.11,,95.6,primary,0.1383
+ABHD1,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,1.21,log2(CPM+1),1.313,True,36.67,,04.4,immortalised,0.1245
+ABHD1,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),0.142,log2(CPM+1),0.1035,False,28.47,,05.5,immortalised,8.513
+ABHD1,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),0.3307,log2(CPM+1),0.2576,False,31.64,,05.5,immortalised,6.236
+ABHD1,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,0.1193,log2(CPM+1),0.08621,False,21.95,,95.11bC,immortalised,7.068
+ABHD1,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,0.2723,log2(CPM+1),0.2077,False,32.05,,95.6,immortalised,0
+ABHD1,pNF study,pn02.3,NF1+/+,pn02.3,0.1036,log2(CPM+1),0.07446,False,24.03,,02.3,primary,5.969
+ABHD1,pNF study,pn97.4,NF1+/+,pn97.4,0.2374,log2(CPM+1),0.1788,False,28.3,,97.4,primary,7.89
+ABHD1,pNF study,ipn02.3,NF1+/+,ipn02.3,0.118,log2(CPM+1),0.08527,False,29.1,,02.3,immortalised,1.026
+ABHD1,pNF study,ipn97.4,NF1+/+,ipn97.4,0.7894,log2(CPM+1),0.7283,False,33.87,,97.4,immortalised,0
+ABHD1,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,0.08551,log2(CPM+1),0.06107,False,23.95,,95.11c,primary,8.004
+ABHD1,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,0.2002,log2(CPM+1),0.1489,False,28.01,,95.12B,primary,3.457
+ABHD1,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,0.2125,log2(CPM+1),0.1587,False,33.17,,95.12B,immortalised,0
+ABHD1,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,0.2537,log2(CPM+1),0.1923,False,31.8,,95.11c,immortalised,0
+DAPK2,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,0.6492,log2(TPM+1),0.5683,False,37.1,39.69,PT-KE06kr,,0
+DAPK2,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,0.7042,log2(TPM+1),0.6292,False,33.72,42.26,PT-coZfvw,,7.918
+DAPK2,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,1.53,log2(TPM+1),1.887,True,35.96,70.63,PT-PbChZp,,0
+DAPK2,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,0.5544,log2(TPM+1),0.4685,False,32.97,35.53,PT-DyxJsT,,0
+DAPK2,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,1.014,log2(TPM+1),1.019,True,37.19,55.16,PT-QHZXgr,,0
+DAPK2,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,0.2187,log2(TPM+1),0.1637,False,31.33,14.03,PT-nQk25T,,0
+DAPK2,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,1.255,log2(TPM+1),1.387,True,36.29,62.37,PT-qqzgSc,,0.853
+DAPK2,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,2.702,log2(TPM+1),5.508,True,47.54,90.52,PT-WTpRkW,,0.01227
+DAPK2,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,1.822,log2(TPM+1),2.535,True,41.62,76.53,PT-hmiIEB,,6.764
+DAPK2,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,0.9334,log2(TPM+1),0.9098,False,36.5,51.92,PT-hmiIEB,,8.235
+DAPK2,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,1.556,log2(TPM+1),1.94,True,42.46,71.07,PT-ubIDP3,,0
+DAPK2,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,0.7673,log2(TPM+1),0.7021,False,41.6,45.45,PT-RekgLs,,0
+DAPK2,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,3.635,log2(CPM+1),11.42,True,53.52,,04.4,primary,8.071
+DAPK2,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,1.831,log2(CPM+1),2.557,True,40.6,,05.5,primary,8.294
+DAPK2,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,2.492,log2(CPM+1),4.625,True,45.25,,95.11bC,primary,8.188
+DAPK2,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,2.22,log2(CPM+1),3.659,True,43.25,,95.6,primary,0.1383
+DAPK2,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,0.9451,log2(CPM+1),0.9253,False,34.79,,04.4,immortalised,0.1245
+DAPK2,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),2.115,log2(CPM+1),3.332,True,43.3,,05.5,immortalised,8.513
+DAPK2,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),3.215,log2(CPM+1),8.285,True,50.18,,05.5,immortalised,6.236
+DAPK2,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,0.8521,log2(CPM+1),0.8051,False,33.24,,95.11bC,immortalised,7.068
+DAPK2,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,2.296,log2(CPM+1),3.909,True,44.05,,95.6,immortalised,0
+DAPK2,pNF study,pn02.3,NF1+/+,pn02.3,0.7225,log2(CPM+1),0.65,False,33.66,,02.3,primary,5.969
+DAPK2,pNF study,pn97.4,NF1+/+,pn97.4,2.12,log2(CPM+1),3.346,True,42.51,,97.4,primary,7.89
+DAPK2,pNF study,ipn02.3,NF1+/+,ipn02.3,0.7853,log2(CPM+1),0.7234,False,39.19,,02.3,immortalised,1.026
+DAPK2,pNF study,ipn97.4,NF1+/+,ipn97.4,1.584,log2(CPM+1),1.998,True,39.08,,97.4,immortalised,0
+DAPK2,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,2.189,log2(CPM+1),3.559,True,42.3,,95.11c,primary,8.004
+DAPK2,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,0.7167,log2(CPM+1),0.6434,False,34.31,,95.12B,primary,3.457
+DAPK2,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,0.2827,log2(CPM+1),0.2165,False,34.36,,95.12B,immortalised,0
+DAPK2,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,0.5745,log2(CPM+1),0.4892,False,35.63,,95.11c,immortalised,0
+PANX2,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,0.5982,log2(TPM+1),0.5138,False,36.62,26.4,PT-KE06kr,,0
+PANX2,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,2.436,log2(TPM+1),4.411,True,45.94,81.51,PT-coZfvw,,7.918
+PANX2,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,1.664,log2(TPM+1),2.168,True,37.15,62.59,PT-PbChZp,,0
+PANX2,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,0.9304,log2(TPM+1),0.9057,False,36.18,37.89,PT-DyxJsT,,0
+PANX2,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,0.1401,log2(TPM+1),0.102,False,26.35,11.89,PT-QHZXgr,,0
+PANX2,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,1.908,log2(TPM+1),2.754,True,44.64,69.36,PT-nQk25T,,0
+PANX2,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,1.51,log2(TPM+1),1.848,True,38.36,57.82,PT-qqzgSc,,0.853
+PANX2,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,1.065,log2(TPM+1),1.092,True,32.12,42.7,PT-WTpRkW,,0.01227
+PANX2,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,3.091,log2(TPM+1),7.521,True,52.53,91.13,PT-hmiIEB,,6.764
+PANX2,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,1.89,log2(TPM+1),2.706,True,42.48,68.79,PT-hmiIEB,,8.235
+PANX2,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,0.4828,log2(TPM+1),0.3974,False,34.75,23.34,PT-ubIDP3,,0
+PANX2,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,1.269,log2(TPM+1),1.409,True,47.67,51.05,PT-RekgLs,,0
+PANX2,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,1.009,log2(CPM+1),1.013,True,37.82,,04.4,primary,8.071
+PANX2,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,1.188,log2(CPM+1),1.278,True,37.19,,05.5,primary,8.294
+PANX2,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,1.423,log2(CPM+1),1.681,True,39.43,,95.11bC,primary,8.188
+PANX2,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,1.394,log2(CPM+1),1.628,True,38.52,,95.6,primary,0.1383
+PANX2,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,0.7059,log2(CPM+1),0.6311,False,32.61,,04.4,immortalised,0.1245
+PANX2,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),0.8142,log2(CPM+1),0.7583,False,36.99,,05.5,immortalised,8.513
+PANX2,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),1.456,log2(CPM+1),1.744,True,39.6,,05.5,immortalised,6.236
+PANX2,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,1.603,log2(CPM+1),2.037,True,37.75,,95.11bC,immortalised,7.068
+PANX2,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,0.5589,log2(CPM+1),0.4731,False,35.19,,95.6,immortalised,0
+PANX2,pNF study,pn02.3,NF1+/+,pn02.3,1.722,log2(CPM+1),2.299,True,39.87,,02.3,primary,5.969
+PANX2,pNF study,pn97.4,NF1+/+,pn97.4,1.505,log2(CPM+1),1.837,True,38.98,,97.4,primary,7.89
+PANX2,pNF study,ipn02.3,NF1+/+,ipn02.3,0.6952,log2(CPM+1),0.6191,False,38.57,,02.3,immortalised,1.026
+PANX2,pNF study,ipn97.4,NF1+/+,ipn97.4,0.07362,log2(CPM+1),0.05236,False,20.82,,97.4,immortalised,0
+PANX2,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,1.941,log2(CPM+1),2.839,True,41.01,,95.11c,primary,8.004
+PANX2,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,1.355,log2(CPM+1),1.558,True,38.44,,95.12B,primary,3.457
+PANX2,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,0.671,log2(CPM+1),0.5922,False,38.04,,95.12B,immortalised,0
+PANX2,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,2.16,log2(CPM+1),3.47,True,43.59,,95.11c,immortalised,0
+MAP4K1,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,0.07678,log2(TPM+1),0.05466,False,27.05,4.545,PT-KE06kr,,0
+MAP4K1,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,0.4627,log2(TPM+1),0.3781,False,30.99,41.65,PT-coZfvw,,7.918
+MAP4K1,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,1.686,log2(TPM+1),2.218,True,37.34,82.69,PT-PbChZp,,0
+MAP4K1,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,0.5752,log2(TPM+1),0.4899,False,33.17,51.53,PT-DyxJsT,,0
+MAP4K1,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,0.1637,log2(TPM+1),0.1202,False,27.07,11.71,PT-QHZXgr,,0
+MAP4K1,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,0.2573,log2(TPM+1),0.1952,False,32.1,22.16,PT-nQk25T,,0
+MAP4K1,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,0.1418,log2(TPM+1),0.1033,False,22.07,9.135,PT-qqzgSc,,0.853
+MAP4K1,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,0.379,log2(TPM+1),0.3004,False,24.11,34.48,PT-WTpRkW,,0.01227
+MAP4K1,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,0.07313,log2(TPM+1),0.052,False,21.84,4.152,PT-hmiIEB,,6.764
+MAP4K1,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,0.4789,log2(TPM+1),0.3937,False,32.94,42.92,PT-hmiIEB,,8.235
+MAP4K1,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,0,log2(TPM+1),0,False,11.08,0.6556,PT-ubIDP3,,0
+MAP4K1,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,0.1488,log2(TPM+1),0.1086,False,32.43,9.79,PT-RekgLs,,0
+MAP4K1,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,0.3262,log2(CPM+1),0.2537,False,32.74,,04.4,primary,8.071
+MAP4K1,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,0.3825,log2(CPM+1),0.3036,False,30.51,,05.5,primary,8.294
+MAP4K1,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,0.4493,log2(CPM+1),0.3654,False,32.91,,95.11bC,primary,8.188
+MAP4K1,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,0.3108,log2(CPM+1),0.2404,False,30.7,,95.6,primary,0.1383
+MAP4K1,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,0.8405,log2(CPM+1),0.7907,False,33.85,,04.4,immortalised,0.1245
+MAP4K1,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),0.5203,log2(CPM+1),0.4343,False,34.67,,05.5,immortalised,8.513
+MAP4K1,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),0.2514,log2(CPM+1),0.1904,False,30.35,,05.5,immortalised,6.236
+MAP4K1,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,0.5003,log2(CPM+1),0.4145,False,29.87,,95.11bC,immortalised,7.068
+MAP4K1,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,0.3128,log2(CPM+1),0.2422,False,32.73,,95.6,immortalised,0
+MAP4K1,pNF study,pn02.3,NF1+/+,pn02.3,0.2893,log2(CPM+1),0.222,False,28.76,,02.3,primary,5.969
+MAP4K1,pNF study,pn97.4,NF1+/+,pn97.4,0.531,log2(CPM+1),0.445,False,32.54,,97.4,primary,7.89
+MAP4K1,pNF study,ipn02.3,NF1+/+,ipn02.3,0.3741,log2(CPM+1),0.2961,False,34.98,,02.3,immortalised,1.026
+MAP4K1,pNF study,ipn97.4,NF1+/+,ipn97.4,0.4573,log2(CPM+1),0.373,False,30.51,,97.4,immortalised,0
+MAP4K1,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,0.3569,log2(CPM+1),0.2806,False,30.04,,95.11c,primary,8.004
+MAP4K1,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,0.3957,log2(CPM+1),0.3156,False,31.29,,95.12B,primary,3.457
+MAP4K1,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,0.05995,log2(CPM+1),0.04243,False,27.64,,95.12B,immortalised,0
+MAP4K1,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,0.4891,log2(CPM+1),0.4035,False,34.86,,95.11c,immortalised,0
+IDNK,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,2.674,log2(TPM+1),5.384,True,52.04,66,PT-KE06kr,,0
+IDNK,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,2.15,log2(TPM+1),3.44,True,43.85,43.31,PT-coZfvw,,7.918
+IDNK,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,2.495,log2(TPM+1),4.636,True,45.17,57.95,PT-PbChZp,,0
+IDNK,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,1.581,log2(TPM+1),1.991,True,41.27,20.76,PT-DyxJsT,,0
+IDNK,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,2.977,log2(TPM+1),6.872,True,53.23,76.4,PT-QHZXgr,,0
+IDNK,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,2.185,log2(TPM+1),3.547,True,46.67,44.62,PT-nQk25T,,0
+IDNK,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,3.357,log2(TPM+1),9.248,True,56.77,87.37,PT-qqzgSc,,0.853
+IDNK,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,1.738,log2(TPM+1),2.336,True,37.7,26.09,PT-WTpRkW,,0.01227
+IDNK,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,1.598,log2(TPM+1),2.028,True,40.13,21.2,PT-hmiIEB,,6.764
+IDNK,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,3.271,log2(TPM+1),8.655,True,54.84,85.05,PT-hmiIEB,,8.235
+IDNK,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,2.541,log2(TPM+1),4.818,True,50.46,59.97,PT-ubIDP3,,0
+IDNK,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,2.579,log2(TPM+1),4.976,True,63.66,62.15,PT-RekgLs,,0
+IDNK,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,1.272,log2(CPM+1),1.416,True,39.16,,04.4,primary,8.071
+IDNK,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,1.219,log2(CPM+1),1.328,True,37.34,,05.5,primary,8.294
+IDNK,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,1.415,log2(CPM+1),1.666,True,39.4,,95.11bC,primary,8.188
+IDNK,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,1.388,log2(CPM+1),1.616,True,38.48,,95.6,primary,0.1383
+IDNK,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,1.684,log2(CPM+1),2.214,True,39.4,,04.4,immortalised,0.1245
+IDNK,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),1.34,log2(CPM+1),1.531,True,39.68,,05.5,immortalised,8.513
+IDNK,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),0.9442,log2(CPM+1),0.9241,False,37.26,,05.5,immortalised,6.236
+IDNK,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,1.005,log2(CPM+1),1.007,True,34.33,,95.11bC,immortalised,7.068
+IDNK,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,1.849,log2(CPM+1),2.602,True,41.94,,95.6,immortalised,0
+IDNK,pNF study,pn02.3,NF1+/+,pn02.3,1.024,log2(CPM+1),1.033,True,35.81,,02.3,primary,5.969
+IDNK,pNF study,pn97.4,NF1+/+,pn97.4,1.514,log2(CPM+1),1.855,True,39.06,,97.4,primary,7.89
+IDNK,pNF study,ipn02.3,NF1+/+,ipn02.3,2.181,log2(CPM+1),3.536,True,45.6,,02.3,immortalised,1.026
+IDNK,pNF study,ipn97.4,NF1+/+,ipn97.4,0.9718,log2(CPM+1),0.9612,False,35.43,,97.4,immortalised,0
+IDNK,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,1.686,log2(CPM+1),2.217,True,39.53,,95.11c,primary,8.004
+IDNK,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,0.6634,log2(CPM+1),0.5838,False,33.99,,95.12B,primary,3.457
+IDNK,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,0.7867,log2(CPM+1),0.7251,False,38.83,,95.12B,immortalised,0
+IDNK,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,1.555,log2(CPM+1),1.939,True,40.91,,95.11c,immortalised,0
+CDKN2A,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,0,log2(TPM+1),0,False,9.846,4.458,PT-KE06kr,,0
+CDKN2A,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,5.579,log2(TPM+1),46.8,True,81.93,58,PT-coZfvw,,7.918
+CDKN2A,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,1.32,log2(TPM+1),1.497,True,34.29,33.22,PT-PbChZp,,0
+CDKN2A,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,4.284,log2(TPM+1),18.48,True,74.85,47.42,PT-DyxJsT,,0
+CDKN2A,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,7.257,log2(TPM+1),152,True,95.94,80.86,PT-QHZXgr,,0
+CDKN2A,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,3.144,log2(TPM+1),7.842,True,55.35,40.87,PT-nQk25T,,0
+CDKN2A,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,0,log2(TPM+1),0,False,6.487,4.458,PT-qqzgSc,,0.853
+CDKN2A,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,5.373,log2(TPM+1),40.45,True,82.83,55.55,PT-WTpRkW,,0.01227
+CDKN2A,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,0,log2(TPM+1),0,False,7.867,4.458,PT-hmiIEB,,6.764
+CDKN2A,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,0,log2(TPM+1),0,False,9.496,4.458,PT-hmiIEB,,8.235
+CDKN2A,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,5.242,log2(TPM+1),36.85,True,82.24,54.28,PT-ubIDP3,,0
+CDKN2A,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,5.08,log2(TPM+1),32.83,True,88.7,52.97,PT-RekgLs,,0
+CDKN2A,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,5.958,log2(CPM+1),61.17,True,82,,04.4,primary,8.071
+CDKN2A,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,6.191,log2(CPM+1),72.04,True,85.3,,05.5,primary,8.294
+CDKN2A,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,6.264,log2(CPM+1),75.85,True,85.56,,95.11bC,primary,8.188
+CDKN2A,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,4.709,log2(CPM+1),25.16,True,67.42,,95.6,primary,0.1383
+CDKN2A,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,7.328,log2(CPM+1),159.7,True,93.16,,04.4,immortalised,0.1245
+CDKN2A,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),7.771,log2(CPM+1),217.5,True,95.77,,05.5,immortalised,8.513
+CDKN2A,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),7.466,log2(CPM+1),175.8,True,95.55,,05.5,immortalised,6.236
+CDKN2A,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,1.991,log2(CPM+1),2.975,True,39.73,,95.11bC,immortalised,7.068
+CDKN2A,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,7.014,log2(CPM+1),128.3,True,92.08,,95.6,immortalised,0
+CDKN2A,pNF study,pn02.3,NF1+/+,pn02.3,5.283,log2(CPM+1),37.95,True,75.68,,02.3,primary,5.969
+CDKN2A,pNF study,pn97.4,NF1+/+,pn97.4,5.727,log2(CPM+1),51.98,True,79.8,,97.4,primary,7.89
+CDKN2A,pNF study,ipn02.3,NF1+/+,ipn02.3,7.08,log2(CPM+1),134.3,True,92.09,,02.3,immortalised,1.026
+CDKN2A,pNF study,ipn97.4,NF1+/+,ipn97.4,7.214,log2(CPM+1),147.5,True,92.67,,97.4,immortalised,0
+CDKN2A,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,4.415,log2(CPM+1),20.33,True,62.35,,95.11c,primary,8.004
+CDKN2A,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,3.127,log2(CPM+1),7.737,True,49.51,,95.12B,primary,3.457
+CDKN2A,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,5.142,log2(CPM+1),34.32,True,77.1,,95.12B,immortalised,0
+CDKN2A,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,7.538,log2(CPM+1),184.9,True,95.26,,95.11c,immortalised,0
+NDUFA6,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,6.039,log2(TPM+1),64.73,True,87.95,19.58,PT-KE06kr,,0
+NDUFA6,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,6.718,log2(TPM+1),104.3,True,91.89,53.89,PT-coZfvw,,7.918
+NDUFA6,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,6.645,log2(TPM+1),99.09,True,92.58,49.65,PT-PbChZp,,0
+NDUFA6,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,6.811,log2(TPM+1),111.3,True,95.62,60.62,PT-DyxJsT,,0
+NDUFA6,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,6.388,log2(TPM+1),82.77,True,92.29,34.97,PT-QHZXgr,,0
+NDUFA6,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,6.422,log2(TPM+1),84.75,True,91.27,36.67,PT-nQk25T,,0
+NDUFA6,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,6.844,log2(TPM+1),113.9,True,93.78,62.11,PT-qqzgSc,,0.853
+NDUFA6,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,5.144,log2(TPM+1),34.35,True,80.38,1.792,PT-WTpRkW,,0.01227
+NDUFA6,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,6.654,log2(TPM+1),99.68,True,91.84,50.31,PT-hmiIEB,,6.764
+NDUFA6,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,7.146,log2(TPM+1),140.6,True,94.17,79.02,PT-hmiIEB,,8.235
+NDUFA6,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,6.454,log2(TPM+1),86.67,True,91.62,38.81,PT-ubIDP3,,0
+NDUFA6,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,7.203,log2(TPM+1),146.3,True,97.01,81.56,PT-RekgLs,,0
+NDUFA6,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,5.769,log2(CPM+1),53.55,True,79.92,,04.4,primary,8.071
+NDUFA6,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,5.551,log2(CPM+1),45.89,True,77.92,,05.5,primary,8.294
+NDUFA6,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,5.498,log2(CPM+1),44.19,True,76.9,,95.11bC,primary,8.188
+NDUFA6,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,5.753,log2(CPM+1),52.92,True,80.95,,95.6,primary,0.1383
+NDUFA6,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,6.616,log2(CPM+1),97.09,True,86.72,,04.4,immortalised,0.1245
+NDUFA6,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),5.734,log2(CPM+1),52.21,True,79.31,,05.5,immortalised,8.513
+NDUFA6,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),5.394,log2(CPM+1),41.06,True,76.82,,05.5,immortalised,6.236
+NDUFA6,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,5.843,log2(CPM+1),56.41,True,76.67,,95.11bC,immortalised,7.068
+NDUFA6,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,5.438,log2(CPM+1),42.36,True,76.23,,95.6,immortalised,0
+NDUFA6,pNF study,pn02.3,NF1+/+,pn02.3,5.63,log2(CPM+1),48.54,True,79.95,,02.3,primary,5.969
+NDUFA6,pNF study,pn97.4,NF1+/+,pn97.4,5.374,log2(CPM+1),40.47,True,75.55,,97.4,primary,7.89
+NDUFA6,pNF study,ipn02.3,NF1+/+,ipn02.3,6.145,log2(CPM+1),69.78,True,83.17,,02.3,immortalised,1.026
+NDUFA6,pNF study,ipn97.4,NF1+/+,ipn97.4,6.357,log2(CPM+1),80.94,True,84.19,,97.4,immortalised,0
+NDUFA6,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,5.669,log2(CPM+1),49.89,True,78.79,,95.11c,primary,8.004
+NDUFA6,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,5.606,log2(CPM+1),47.71,True,79.33,,95.12B,primary,3.457
+NDUFA6,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,4.998,log2(CPM+1),30.96,True,75.29,,95.12B,immortalised,0
+NDUFA6,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,5.779,log2(CPM+1),53.89,True,81.29,,95.11c,immortalised,0
+MORN2,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,6.65,log2(TPM+1),99.43,True,92.15,97.64,PT-KE06kr,,0
+MORN2,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,7.227,log2(TPM+1),148.8,True,94.4,99.61,PT-coZfvw,,7.918
+MORN2,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,5.649,log2(TPM+1),49.16,True,85.67,75.26,PT-PbChZp,,0
+MORN2,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,4.959,log2(TPM+1),30.1,True,83.54,45.76,PT-DyxJsT,,0
+MORN2,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,5.749,log2(TPM+1),52.79,True,87.73,78.93,PT-QHZXgr,,0
+MORN2,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,6.198,log2(TPM+1),72.41,True,89.79,91.83,PT-nQk25T,,0
+MORN2,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,5.607,log2(TPM+1),47.74,True,85.45,73.47,PT-qqzgSc,,0.853
+MORN2,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,4.922,log2(TPM+1),29.32,True,77.56,43.84,PT-WTpRkW,,0.01227
+MORN2,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,5.334,log2(TPM+1),39.33,True,80.23,61.41,PT-hmiIEB,,6.764
+MORN2,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,5.617,log2(TPM+1),48.07,True,83.2,73.78,PT-hmiIEB,,8.235
+MORN2,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,5.552,log2(TPM+1),45.93,True,85.18,70.98,PT-ubIDP3,,0
+MORN2,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,5.582,log2(TPM+1),46.91,True,91.43,72.38,PT-RekgLs,,0
+MORN2,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,3.73,log2(CPM+1),12.27,True,54.44,,04.4,primary,8.071
+MORN2,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,3.472,log2(CPM+1),10.1,True,52.21,,05.5,primary,8.294
+MORN2,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,3.795,log2(CPM+1),12.88,True,55.73,,95.11bC,primary,8.188
+MORN2,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,3.396,log2(CPM+1),9.526,True,52.05,,95.6,primary,0.1383
+MORN2,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,3.458,log2(CPM+1),9.988,True,49.8,,04.4,immortalised,0.1245
+MORN2,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),3.937,log2(CPM+1),14.32,True,57.02,,05.5,immortalised,8.513
+MORN2,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),3.676,log2(CPM+1),11.78,True,54.85,,05.5,immortalised,6.236
+MORN2,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,3.562,log2(CPM+1),10.81,True,49.36,,95.11bC,immortalised,7.068
+MORN2,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,3.436,log2(CPM+1),9.825,True,52.21,,95.6,immortalised,0
+MORN2,pNF study,pn02.3,NF1+/+,pn02.3,3.601,log2(CPM+1),11.14,True,54.52,,02.3,primary,5.969
+MORN2,pNF study,pn97.4,NF1+/+,pn97.4,3.869,log2(CPM+1),13.62,True,56.26,,97.4,primary,7.89
+MORN2,pNF study,ipn02.3,NF1+/+,ipn02.3,3.829,log2(CPM+1),13.21,True,55.63,,02.3,immortalised,1.026
+MORN2,pNF study,ipn97.4,NF1+/+,ipn97.4,3.741,log2(CPM+1),12.37,True,52.11,,97.4,immortalised,0
+MORN2,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,3.934,log2(CPM+1),14.29,True,56.64,,95.11c,primary,8.004
+MORN2,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,3.354,log2(CPM+1),9.224,True,51.54,,95.12B,primary,3.457
+MORN2,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,2.959,log2(CPM+1),6.774,True,52.82,,95.12B,immortalised,0
+MORN2,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,3.811,log2(CPM+1),13.04,True,56.28,,95.11c,immortalised,0
+S1PR5,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,0.6649,log2(TPM+1),0.5854,False,37.36,46.33,PT-KE06kr,,0
+S1PR5,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,2.824,log2(TPM+1),6.083,True,49.29,86.32,PT-coZfvw,,7.918
+S1PR5,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,1.432,log2(TPM+1),1.698,True,35.16,60.93,PT-PbChZp,,0
+S1PR5,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,2.679,log2(TPM+1),5.406,True,52.15,83.87,PT-DyxJsT,,0
+S1PR5,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,0.2014,log2(TPM+1),0.1498,False,28.12,34.97,PT-QHZXgr,,0
+S1PR5,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,0.1202,log2(TPM+1),0.08689,False,28.66,31.16,PT-nQk25T,,0
+S1PR5,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,0.8697,log2(TPM+1),0.8272,False,33.13,51.97,PT-qqzgSc,,0.853
+S1PR5,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,1.873,log2(TPM+1),2.663,True,39.02,70.5,PT-WTpRkW,,0.01227
+S1PR5,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,1.044,log2(TPM+1),1.061,True,36.47,55.2,PT-hmiIEB,,6.764
+S1PR5,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,0.6492,log2(TPM+1),0.5683,False,34.5,46.15,PT-hmiIEB,,8.235
+S1PR5,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,0.6524,log2(TPM+1),0.5717,False,36.24,46.15,PT-ubIDP3,,0
+S1PR5,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,1.068,log2(TPM+1),1.096,True,45.04,55.51,PT-RekgLs,,0
+S1PR5,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,0.05087,log2(CPM+1),0.03589,False,24.36,,04.4,primary,8.071
+S1PR5,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,0.296,log2(CPM+1),0.2277,False,29.34,,05.5,primary,8.294
+S1PR5,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,0,log2(CPM+1),0,False,9.687,,95.11bC,primary,8.188
+S1PR5,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,2.807,log2(CPM+1),5.997,True,47.24,,95.6,primary,0.1383
+S1PR5,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,0.04272,log2(CPM+1),0.03005,False,17.37,,04.4,immortalised,0.1245
+S1PR5,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),0,log2(CPM+1),0,False,9.704,,05.5,immortalised,8.513
+S1PR5,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),0.01657,log2(CPM+1),0.01155,False,19.72,,05.5,immortalised,6.236
+S1PR5,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,0.1414,log2(CPM+1),0.103,False,22.8,,95.11bC,immortalised,7.068
+S1PR5,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,2.499,log2(CPM+1),4.653,True,45.4,,95.6,immortalised,0
+S1PR5,pNF study,pn02.3,NF1+/+,pn02.3,1.334,log2(CPM+1),1.521,True,37.65,,02.3,primary,5.969
+S1PR5,pNF study,pn97.4,NF1+/+,pn97.4,0.09409,log2(CPM+1),0.06739,False,23.92,,97.4,primary,7.89
+S1PR5,pNF study,ipn02.3,NF1+/+,ipn02.3,1.322,log2(CPM+1),1.5,True,41.99,,02.3,immortalised,1.026
+S1PR5,pNF study,ipn97.4,NF1+/+,ipn97.4,0,log2(CPM+1),0,False,7.837,,97.4,immortalised,0
+S1PR5,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,0.9147,log2(CPM+1),0.8852,False,35.41,,95.11c,primary,8.004
+S1PR5,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,2.731,log2(CPM+1),5.641,True,46.41,,95.12B,primary,3.457
+S1PR5,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,2.134,log2(CPM+1),3.39,True,46.48,,95.12B,immortalised,0
+S1PR5,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,2.753,log2(CPM+1),5.74,True,47.18,,95.11c,immortalised,0
+HOXA10,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,5.159,log2(TPM+1),34.73,True,79.63,93.88,PT-KE06kr,,0
+HOXA10,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,3.175,log2(TPM+1),8.033,True,52.54,57.65,PT-coZfvw,,7.918
+HOXA10,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,3.513,log2(TPM+1),10.42,True,58.03,64.69,PT-PbChZp,,0
+HOXA10,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,5.688,log2(TPM+1),50.55,True,90.23,96.98,PT-DyxJsT,,0
+HOXA10,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,3.693,log2(TPM+1),11.94,True,62.52,68.79,PT-QHZXgr,,0
+HOXA10,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,0.267,log2(TPM+1),0.2033,False,32.26,24.52,PT-nQk25T,,0
+HOXA10,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,3.056,log2(TPM+1),7.318,True,53.17,55.03,PT-qqzgSc,,0.853
+HOXA10,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,4.317,log2(TPM+1),18.94,True,69.44,82.12,PT-WTpRkW,,0.01227
+HOXA10,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,2.688,log2(TPM+1),5.442,True,48.68,48.99,PT-hmiIEB,,6.764
+HOXA10,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,3.013,log2(TPM+1),7.07,True,51.95,54.63,PT-hmiIEB,,8.235
+HOXA10,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,1.142,log2(TPM+1),1.207,True,39.8,32.08,PT-ubIDP3,,0
+HOXA10,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,0,log2(TPM+1),0,False,13.38,4.021,PT-RekgLs,,0
+HOXA10,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,0.09464,log2(CPM+1),0.0678,False,26.75,,04.4,primary,8.071
+HOXA10,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,0.5415,log2(CPM+1),0.4555,False,32.5,,05.5,primary,8.294
+HOXA10,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,0.2588,log2(CPM+1),0.1965,False,30.17,,95.11bC,primary,8.188
+HOXA10,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,0.8378,log2(CPM+1),0.7874,False,35.53,,95.6,primary,0.1383
+HOXA10,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,0.9348,log2(CPM+1),0.9116,False,34.69,,04.4,immortalised,0.1245
+HOXA10,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),0.06063,log2(CPM+1),0.04292,False,24.19,,05.5,immortalised,8.513
+HOXA10,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),0,log2(CPM+1),0,False,9.378,,05.5,immortalised,6.236
+HOXA10,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,0.03264,log2(CPM+1),0.02289,False,16.37,,95.11bC,immortalised,7.068
+HOXA10,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,0,log2(CPM+1),0,False,9.318,,95.6,immortalised,0
+HOXA10,pNF study,pn02.3,NF1+/+,pn02.3,2.35,log2(CPM+1),4.099,True,43.76,,02.3,primary,5.969
+HOXA10,pNF study,pn97.4,NF1+/+,pn97.4,0.8186,log2(CPM+1),0.7637,False,34.89,,97.4,primary,7.89
+HOXA10,pNF study,ipn02.3,NF1+/+,ipn02.3,4.285,log2(CPM+1),18.49,True,59.73,,02.3,immortalised,1.026
+HOXA10,pNF study,ipn97.4,NF1+/+,ipn97.4,0.1437,log2(CPM+1),0.1047,False,23.89,,97.4,immortalised,0
+HOXA10,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,2.564,log2(CPM+1),4.915,True,44.66,,95.11c,primary,8.004
+HOXA10,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,3.453,log2(CPM+1),9.951,True,52.44,,95.12B,primary,3.457
+HOXA10,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,3.391,log2(CPM+1),9.491,True,56.98,,95.12B,immortalised,0
+HOXA10,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,4.182,log2(CPM+1),17.16,True,60.68,,95.11c,immortalised,0
+CIMAP1B,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,0.5645,log2(TPM+1),0.4788,False,,21.85,PT-KE06kr,,0
+CIMAP1B,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,1.633,log2(TPM+1),2.102,True,,55.9,PT-coZfvw,,7.918
+CIMAP1B,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,0.2022,log2(TPM+1),0.1505,False,,7.255,PT-PbChZp,,0
+CIMAP1B,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,0.4414,log2(TPM+1),0.3579,False,,16.04,PT-DyxJsT,,0
+CIMAP1B,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,3.334,log2(TPM+1),9.083,True,,88.46,PT-QHZXgr,,0
+CIMAP1B,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,0.3226,log2(TPM+1),0.2505,False,,11.49,PT-nQk25T,,0
+CIMAP1B,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,1.555,log2(TPM+1),1.938,True,,53.28,PT-qqzgSc,,0.853
+CIMAP1B,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,1.324,log2(TPM+1),1.504,True,,46.28,PT-WTpRkW,,0.01227
+CIMAP1B,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,3.968,log2(TPM+1),14.65,True,,93.31,PT-hmiIEB,,6.764
+CIMAP1B,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,3.023,log2(TPM+1),7.126,True,,84.27,PT-hmiIEB,,8.235
+CIMAP1B,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,0,log2(TPM+1),0,False,,1.442,PT-ubIDP3,,0
+CIMAP1B,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,3.055,log2(TPM+1),7.31,True,,84.88,PT-RekgLs,,0
+CIMAP1B,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,1.154,log2(CPM+1),1.226,True,,,04.4,primary,8.071
+CIMAP1B,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,1.09,log2(CPM+1),1.129,True,,,05.5,primary,8.294
+CIMAP1B,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,0.9304,log2(CPM+1),0.9058,False,,,95.11bC,primary,8.188
+CIMAP1B,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,1.678,log2(CPM+1),2.199,True,,,95.6,primary,0.1383
+CIMAP1B,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,0.4076,log2(CPM+1),0.3265,False,,,04.4,immortalised,0.1245
+CIMAP1B,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),0.453,log2(CPM+1),0.3689,False,,,05.5,immortalised,8.513
+CIMAP1B,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),0.8529,log2(CPM+1),0.8062,False,,,05.5,immortalised,6.236
+CIMAP1B,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,1.322,log2(CPM+1),1.5,True,,,95.11bC,immortalised,7.068
+CIMAP1B,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,1.228,log2(CPM+1),1.342,True,,,95.6,immortalised,0
+CIMAP1B,pNF study,pn02.3,NF1+/+,pn02.3,0.4368,log2(CPM+1),0.3536,False,,,02.3,primary,5.969
+CIMAP1B,pNF study,pn97.4,NF1+/+,pn97.4,1.32,log2(CPM+1),1.496,True,,,97.4,primary,7.89
+CIMAP1B,pNF study,ipn02.3,NF1+/+,ipn02.3,0,log2(CPM+1),0,False,,,02.3,immortalised,1.026
+CIMAP1B,pNF study,ipn97.4,NF1+/+,ipn97.4,0.09961,log2(CPM+1),0.07149,False,,,97.4,immortalised,0
+CIMAP1B,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,0.9305,log2(CPM+1),0.906,False,,,95.11c,primary,8.004
+CIMAP1B,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,0.5624,log2(CPM+1),0.4767,False,,,95.12B,primary,3.457
+CIMAP1B,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,0.4346,log2(CPM+1),0.3516,False,,,95.12B,immortalised,0
+CIMAP1B,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,0.07257,log2(CPM+1),0.05158,False,,,95.11c,immortalised,0
+NKAP,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,3.862,log2(TPM+1),13.54,True,64.21,61.19,PT-KE06kr,,0
+NKAP,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,4.795,log2(TPM+1),26.76,True,72.94,94.71,PT-coZfvw,,7.918
+NKAP,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,3.487,log2(TPM+1),10.21,True,57.66,39.86,PT-PbChZp,,0
+NKAP,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,3.918,log2(TPM+1),14.11,True,69.62,64.99,PT-DyxJsT,,0
+NKAP,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,4.686,log2(TPM+1),24.74,True,76.29,93.36,PT-QHZXgr,,0
+NKAP,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,4.53,log2(TPM+1),22.1,True,72.7,91.22,PT-nQk25T,,0
+NKAP,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,4.162,log2(TPM+1),16.9,True,67.79,79.15,PT-qqzgSc,,0.853
+NKAP,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,4.933,log2(TPM+1),29.56,True,77.68,96.63,PT-WTpRkW,,0.01227
+NKAP,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,3.956,log2(TPM+1),14.52,True,62.56,67.35,PT-hmiIEB,,6.764
+NKAP,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,3.691,log2(TPM+1),11.92,True,59.94,51.31,PT-hmiIEB,,8.235
+NKAP,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,3.626,log2(TPM+1),11.35,True,62.43,47.12,PT-ubIDP3,,0
+NKAP,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,3.812,log2(TPM+1),13.05,True,78.08,58.48,PT-RekgLs,,0
+NKAP,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,4.557,log2(CPM+1),22.54,True,64.18,,04.4,primary,8.071
+NKAP,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,4.249,log2(CPM+1),18.01,True,61.06,,05.5,primary,8.294
+NKAP,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,4.328,log2(CPM+1),19.08,True,62.11,,95.11bC,primary,8.188
+NKAP,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,4.552,log2(CPM+1),22.46,True,65.34,,95.6,primary,0.1383
+NKAP,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,4.526,log2(CPM+1),22.03,True,59.57,,04.4,immortalised,0.1245
+NKAP,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),4.402,log2(CPM+1),20.14,True,62.49,,05.5,immortalised,8.513
+NKAP,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),4.431,log2(CPM+1),20.57,True,63.97,,05.5,immortalised,6.236
+NKAP,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,4.691,log2(CPM+1),24.83,True,60.66,,95.11bC,immortalised,7.068
+NKAP,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,4.472,log2(CPM+1),21.19,True,63.83,,95.6,immortalised,0
+NKAP,pNF study,pn02.3,NF1+/+,pn02.3,4.168,log2(CPM+1),16.97,True,61.2,,02.3,primary,5.969
+NKAP,pNF study,pn97.4,NF1+/+,pn97.4,4.432,log2(CPM+1),20.58,True,63.03,,97.4,primary,7.89
+NKAP,pNF study,ipn02.3,NF1+/+,ipn02.3,4.393,log2(CPM+1),20,True,60.94,,02.3,immortalised,1.026
+NKAP,pNF study,ipn97.4,NF1+/+,ipn97.4,4.635,log2(CPM+1),23.85,True,61.16,,97.4,immortalised,0
+NKAP,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,4.149,log2(CPM+1),16.74,True,59.08,,95.11c,primary,8.004
+NKAP,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,4.256,log2(CPM+1),18.11,True,61.44,,95.12B,primary,3.457
+NKAP,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,4.091,log2(CPM+1),16.05,True,64.64,,95.12B,immortalised,0
+NKAP,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,4.361,log2(CPM+1),19.56,True,62.9,,95.11c,immortalised,0
+NENF,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,5.421,log2(TPM+1),41.84,True,82.3,48.86,PT-KE06kr,,0
+NENF,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,5.32,log2(TPM+1),38.96,True,79.24,43.14,PT-coZfvw,,7.918
+NENF,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,6.009,log2(TPM+1),63.41,True,88.67,79.37,PT-PbChZp,,0
+NENF,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,5.855,log2(TPM+1),56.9,True,91.25,72.51,PT-DyxJsT,,0
+NENF,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,5.877,log2(TPM+1),57.75,True,88.87,73.25,PT-QHZXgr,,0
+NENF,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,6.183,log2(TPM+1),71.67,True,89.7,86.41,PT-nQk25T,,0
+NENF,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,6.271,log2(TPM+1),76.25,True,90.56,88.33,PT-qqzgSc,,0.853
+NENF,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,5.366,log2(TPM+1),40.25,True,82.74,46.11,PT-WTpRkW,,0.01227
+NENF,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,5.429,log2(TPM+1),42.09,True,81.26,49.43,PT-hmiIEB,,6.764
+NENF,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,6.098,log2(TPM+1),67.52,True,87.7,83.04,PT-hmiIEB,,8.235
+NENF,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,5.464,log2(TPM+1),43.14,True,84.48,51.14,PT-ubIDP3,,0
+NENF,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,7.461,log2(TPM+1),175.1,True,97.41,99.83,PT-RekgLs,,0
+NENF,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,5.753,log2(CPM+1),52.93,True,79.75,,04.4,primary,8.071
+NENF,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,6.245,log2(CPM+1),74.86,True,85.83,,05.5,primary,8.294
+NENF,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,6.103,log2(CPM+1),67.75,True,83.96,,95.11bC,primary,8.188
+NENF,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,5.463,log2(CPM+1),43.1,True,77.4,,95.6,primary,0.1383
+NENF,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,5.066,log2(CPM+1),32.51,True,66.19,,04.4,immortalised,0.1245
+NENF,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),6.419,log2(CPM+1),84.57,True,86.8,,05.5,immortalised,8.513
+NENF,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),5.518,log2(CPM+1),44.82,True,78.51,,05.5,immortalised,6.236
+NENF,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,5.332,log2(CPM+1),39.28,True,69.34,,95.11bC,immortalised,7.068
+NENF,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,5.698,log2(CPM+1),50.91,True,79.33,,95.6,immortalised,0
+NENF,pNF study,pn02.3,NF1+/+,pn02.3,5.563,log2(CPM+1),46.27,True,79.18,,02.3,primary,5.969
+NENF,pNF study,pn97.4,NF1+/+,pn97.4,5.822,log2(CPM+1),55.59,True,80.92,,97.4,primary,7.89
+NENF,pNF study,ipn02.3,NF1+/+,ipn02.3,5.691,log2(CPM+1),50.65,True,77.54,,02.3,immortalised,1.026
+NENF,pNF study,ipn97.4,NF1+/+,ipn97.4,5.496,log2(CPM+1),44.12,True,72.6,,97.4,immortalised,0
+NENF,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,6.021,log2(CPM+1),63.95,True,82.77,,95.11c,primary,8.004
+NENF,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,5.043,log2(CPM+1),31.98,True,71.94,,95.12B,primary,3.457
+NENF,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,5.007,log2(CPM+1),31.15,True,75.42,,95.12B,immortalised,0
+NENF,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,5.864,log2(CPM+1),57.22,True,82.31,,95.11c,immortalised,0
+HSPA2,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,2.203,log2(TPM+1),3.605,True,48.16,53.58,PT-KE06kr,,0
+HSPA2,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,2.447,log2(TPM+1),4.452,True,46.07,59.13,PT-coZfvw,,7.918
+HSPA2,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,2.265,log2(TPM+1),3.808,True,42.86,54.55,PT-PbChZp,,0
+HSPA2,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,5.036,log2(TPM+1),31.81,True,84.31,91.74,PT-DyxJsT,,0
+HSPA2,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,2.015,log2(TPM+1),3.042,True,43.96,49.74,PT-QHZXgr,,0
+HSPA2,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,3.007,log2(TPM+1),7.037,True,53.89,68.49,PT-nQk25T,,0
+HSPA2,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,3.103,log2(TPM+1),7.594,True,53.69,69.19,PT-qqzgSc,,0.853
+HSPA2,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,4.208,log2(TPM+1),17.48,True,67.8,85.27,PT-WTpRkW,,0.01227
+HSPA2,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,0.9748,log2(TPM+1),0.9653,False,36.01,28.37,PT-hmiIEB,,6.764
+HSPA2,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,2.427,log2(TPM+1),4.377,True,46.5,58.57,PT-hmiIEB,,8.235
+HSPA2,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,3.339,log2(TPM+1),9.117,True,58.82,73.43,PT-ubIDP3,,0
+HSPA2,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,3.308,log2(TPM+1),8.904,True,72.36,73.08,PT-RekgLs,,0
+HSPA2,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,2.948,log2(CPM+1),6.719,True,47.98,,04.4,primary,8.071
+HSPA2,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,3.488,log2(CPM+1),10.22,True,52.4,,05.5,primary,8.294
+HSPA2,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,4.14,log2(CPM+1),16.63,True,59.86,,95.11bC,primary,8.188
+HSPA2,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,3.613,log2(CPM+1),11.23,True,54.09,,95.6,primary,0.1383
+HSPA2,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,2.815,log2(CPM+1),6.037,True,45.37,,04.4,immortalised,0.1245
+HSPA2,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),2.78,log2(CPM+1),5.868,True,47.09,,05.5,immortalised,8.513
+HSPA2,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),2.892,log2(CPM+1),6.423,True,47.75,,05.5,immortalised,6.236
+HSPA2,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,3.418,log2(CPM+1),9.691,True,48.26,,95.11bC,immortalised,7.068
+HSPA2,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,3.034,log2(CPM+1),7.191,True,48.9,,95.6,immortalised,0
+HSPA2,pNF study,pn02.3,NF1+/+,pn02.3,4.259,log2(CPM+1),18.15,True,62.3,,02.3,primary,5.969
+HSPA2,pNF study,pn97.4,NF1+/+,pn97.4,3.787,log2(CPM+1),12.81,True,55.31,,97.4,primary,7.89
+HSPA2,pNF study,ipn02.3,NF1+/+,ipn02.3,3.351,log2(CPM+1),9.201,True,51.87,,02.3,immortalised,1.026
+HSPA2,pNF study,ipn97.4,NF1+/+,ipn97.4,3.86,log2(CPM+1),13.52,True,53.09,,97.4,immortalised,0
+HSPA2,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,4.076,log2(CPM+1),15.86,True,58.27,,95.11c,primary,8.004
+HSPA2,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,4.422,log2(CPM+1),20.44,True,63.69,,95.12B,primary,3.457
+HSPA2,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,2.088,log2(CPM+1),3.252,True,46.13,,95.12B,immortalised,0
+HSPA2,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,3.449,log2(CPM+1),9.921,True,52.64,,95.11c,immortalised,0
+PEX7,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,2.634,log2(TPM+1),5.209,True,51.71,30.24,PT-KE06kr,,0
+PEX7,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,4.049,log2(TPM+1),15.55,True,62.91,94.97,PT-coZfvw,,7.918
+PEX7,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,2.953,log2(TPM+1),6.743,True,50.69,48.86,PT-PbChZp,,0
+PEX7,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,3.145,log2(TPM+1),7.848,True,58.14,59.75,PT-DyxJsT,,0
+PEX7,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,3.212,log2(TPM+1),8.267,True,56.02,63.2,PT-QHZXgr,,0
+PEX7,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,2.422,log2(TPM+1),4.358,True,48.58,20.06,PT-nQk25T,,0
+PEX7,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,3.123,log2(TPM+1),7.713,True,53.94,58.61,PT-qqzgSc,,0.853
+PEX7,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,3.098,log2(TPM+1),7.56,True,52.41,56.86,PT-WTpRkW,,0.01227
+PEX7,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,2.958,log2(TPM+1),6.768,True,51.19,49.26,PT-hmiIEB,,6.764
+PEX7,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,3.128,log2(TPM+1),7.743,True,53.33,59,PT-hmiIEB,,8.235
+PEX7,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,2.898,log2(TPM+1),6.452,True,54.05,45.02,PT-ubIDP3,,0
+PEX7,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,2.334,log2(TPM+1),4.044,True,60.5,16.35,PT-RekgLs,,0
+PEX7,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,2.616,log2(CPM+1),5.129,True,45.74,,04.4,primary,8.071
+PEX7,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,2.368,log2(CPM+1),4.162,True,43.75,,05.5,primary,8.294
+PEX7,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,2.339,log2(CPM+1),4.061,True,44.31,,95.11bC,primary,8.188
+PEX7,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,3.2,log2(CPM+1),8.188,True,50.24,,95.6,primary,0.1383
+PEX7,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,3.064,log2(CPM+1),7.363,True,46.89,,04.4,immortalised,0.1245
+PEX7,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),2.303,log2(CPM+1),3.935,True,44.32,,05.5,immortalised,8.513
+PEX7,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),2.192,log2(CPM+1),3.569,True,43.3,,05.5,immortalised,6.236
+PEX7,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,2.763,log2(CPM+1),5.79,True,43.99,,95.11bC,immortalised,7.068
+PEX7,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,3.175,log2(CPM+1),8.029,True,49.98,,95.6,immortalised,0
+PEX7,pNF study,pn02.3,NF1+/+,pn02.3,3.007,log2(CPM+1),7.036,True,48.84,,02.3,primary,5.969
+PEX7,pNF study,pn97.4,NF1+/+,pn97.4,2.945,log2(CPM+1),6.698,True,47.8,,97.4,primary,7.89
+PEX7,pNF study,ipn02.3,NF1+/+,ipn02.3,3.447,log2(CPM+1),9.905,True,52.5,,02.3,immortalised,1.026
+PEX7,pNF study,ipn97.4,NF1+/+,ipn97.4,2.688,log2(CPM+1),5.445,True,45.22,,97.4,immortalised,0
+PEX7,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,2.549,log2(CPM+1),4.854,True,44.53,,95.11c,primary,8.004
+PEX7,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,2.909,log2(CPM+1),6.513,True,47.77,,95.12B,primary,3.457
+PEX7,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,2.995,log2(CPM+1),6.973,True,53.13,,95.12B,immortalised,0
+PEX7,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,2.858,log2(CPM+1),6.25,True,47.8,,95.11c,immortalised,0
+SCNM1,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,5.748,log2(TPM+1),52.73,True,85.64,67.83,PT-KE06kr,,0
+SCNM1,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,5.881,log2(TPM+1),57.94,True,85.25,74.78,PT-coZfvw,,7.918
+SCNM1,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,5.841,log2(TPM+1),56.31,True,87.43,73.25,PT-PbChZp,,0
+SCNM1,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,5.208,log2(TPM+1),35.97,True,86.09,31.08,PT-DyxJsT,,0
+SCNM1,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,5.618,log2(TPM+1),48.1,True,86.59,58.3,PT-QHZXgr,,0
+SCNM1,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,4.891,log2(TPM+1),28.66,True,77.18,14.12,PT-nQk25T,,0
+SCNM1,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,6.595,log2(TPM+1),95.68,True,92.48,93.31,PT-qqzgSc,,0.853
+SCNM1,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,5.492,log2(TPM+1),44.02,True,84.15,51.01,PT-WTpRkW,,0.01227
+SCNM1,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,5.671,log2(TPM+1),49.94,True,83.83,62.37,PT-hmiIEB,,6.764
+SCNM1,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,5.938,log2(TPM+1),60.32,True,86.18,77.53,PT-hmiIEB,,8.235
+SCNM1,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,4.733,log2(TPM+1),25.59,True,76.45,8.304,PT-ubIDP3,,0
+SCNM1,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,6,log2(TPM+1),63,True,93.52,79.72,PT-RekgLs,,0
+SCNM1,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,4.088,log2(CPM+1),16.01,True,58.43,,04.4,primary,8.071
+SCNM1,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,4.184,log2(CPM+1),17.18,True,60.08,,05.5,primary,8.294
+SCNM1,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,4.098,log2(CPM+1),16.12,True,59.34,,95.11bC,primary,8.188
+SCNM1,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,4.079,log2(CPM+1),15.9,True,59.54,,95.6,primary,0.1383
+SCNM1,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,5,log2(CPM+1),31,True,65.38,,04.4,immortalised,0.1245
+SCNM1,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),4.46,log2(CPM+1),21.01,True,63.19,,05.5,immortalised,8.513
+SCNM1,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),4.446,log2(CPM+1),20.79,True,64.2,,05.5,immortalised,6.236
+SCNM1,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,4.847,log2(CPM+1),27.78,True,62.77,,95.11bC,immortalised,7.068
+SCNM1,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,3.841,log2(CPM+1),13.33,True,56.19,,95.6,immortalised,0
+SCNM1,pNF study,pn02.3,NF1+/+,pn02.3,4.213,log2(CPM+1),17.55,True,61.68,,02.3,primary,5.969
+SCNM1,pNF study,pn97.4,NF1+/+,pn97.4,3.798,log2(CPM+1),12.91,True,55.44,,97.4,primary,7.89
+SCNM1,pNF study,ipn02.3,NF1+/+,ipn02.3,4.534,log2(CPM+1),22.16,True,62.68,,02.3,immortalised,1.026
+SCNM1,pNF study,ipn97.4,NF1+/+,ipn97.4,5.794,log2(CPM+1),54.49,True,76.57,,97.4,immortalised,0
+SCNM1,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,4.159,log2(CPM+1),16.87,True,59.28,,95.11c,primary,8.004
+SCNM1,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,4.267,log2(CPM+1),18.25,True,61.61,,95.12B,primary,3.457
+SCNM1,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,3.881,log2(CPM+1),13.74,True,62.19,,95.12B,immortalised,0
+SCNM1,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,4.18,log2(CPM+1),17.13,True,60.65,,95.11c,immortalised,0
+HOXD9,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,2.899,log2(TPM+1),6.46,True,54.12,83.48,PT-KE06kr,,0
+HOXD9,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,2.686,log2(TPM+1),5.437,True,48.15,79.5,PT-coZfvw,,7.918
+HOXD9,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,2.901,log2(TPM+1),6.468,True,50.01,83.48,PT-PbChZp,,0
+HOXD9,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,2.504,log2(TPM+1),4.673,True,50.1,76.88,PT-DyxJsT,,0
+HOXD9,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,2.066,log2(TPM+1),3.189,True,44.35,68.53,PT-QHZXgr,,0
+HOXD9,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,1.394,log2(TPM+1),1.627,True,41.28,56.95,PT-nQk25T,,0
+HOXD9,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,3.032,log2(TPM+1),7.18,True,52.89,85.97,PT-qqzgSc,,0.853
+HOXD9,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,1.758,log2(TPM+1),2.381,True,37.87,62.63,PT-WTpRkW,,0.01227
+HOXD9,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,1.759,log2(TPM+1),2.385,True,41.19,62.72,PT-hmiIEB,,6.764
+HOXD9,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,1.81,log2(TPM+1),2.507,True,42,63.81,PT-hmiIEB,,8.235
+HOXD9,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,0,log2(TPM+1),0,False,11.08,9.659,PT-ubIDP3,,0
+HOXD9,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,0.208,log2(TPM+1),0.1551,False,33.9,43.09,PT-RekgLs,,0
+HOXD9,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,0.4635,log2(CPM+1),0.3789,False,34.3,,04.4,primary,8.071
+HOXD9,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,0.3254,log2(CPM+1),0.253,False,29.78,,05.5,primary,8.294
+HOXD9,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,1.326,log2(CPM+1),1.507,True,38.91,,95.11bC,primary,8.188
+HOXD9,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,0,log2(CPM+1),0,False,8.053,,95.6,primary,0.1383
+HOXD9,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,1.702,log2(CPM+1),2.254,True,39.48,,04.4,immortalised,0.1245
+HOXD9,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),0.8717,log2(CPM+1),0.8298,False,37.4,,05.5,immortalised,8.513
+HOXD9,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),1.349,log2(CPM+1),1.548,True,39.12,,05.5,immortalised,6.236
+HOXD9,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,0.1414,log2(CPM+1),0.103,False,22.8,,95.11bC,immortalised,7.068
+HOXD9,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,0,log2(CPM+1),0,False,9.318,,95.6,immortalised,0
+HOXD9,pNF study,pn02.3,NF1+/+,pn02.3,1.127,log2(CPM+1),1.184,True,36.47,,02.3,primary,5.969
+HOXD9,pNF study,pn97.4,NF1+/+,pn97.4,0.7701,log2(CPM+1),0.7053,False,34.53,,97.4,primary,7.89
+HOXD9,pNF study,ipn02.3,NF1+/+,ipn02.3,0.6845,log2(CPM+1),0.6072,False,38.51,,02.3,immortalised,1.026
+HOXD9,pNF study,ipn97.4,NF1+/+,ipn97.4,0.5224,log2(CPM+1),0.4363,False,31.36,,97.4,immortalised,0
+HOXD9,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,1.663,log2(CPM+1),2.167,True,39.39,,95.11c,primary,8.004
+HOXD9,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,1.262,log2(CPM+1),1.399,True,37.93,,95.12B,primary,3.457
+HOXD9,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,1.801,log2(CPM+1),2.483,True,44.41,,95.12B,immortalised,0
+HOXD9,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,1.924,log2(CPM+1),2.794,True,42.53,,95.11c,immortalised,0
+JOSD1,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,5.634,log2(TPM+1),48.66,True,84.53,86.54,PT-KE06kr,,0
+JOSD1,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,5.59,log2(TPM+1),47.18,True,82.02,85.01,PT-coZfvw,,7.918
+JOSD1,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,4.839,log2(TPM+1),27.61,True,76.66,35.84,PT-PbChZp,,0
+JOSD1,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,4.815,log2(TPM+1),27.16,True,81.75,34.05,PT-DyxJsT,,0
+JOSD1,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,4.737,log2(TPM+1),25.67,True,76.94,29.63,PT-QHZXgr,,0
+JOSD1,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,4.361,log2(TPM+1),19.54,True,70.55,13.42,PT-nQk25T,,0
+JOSD1,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,4.478,log2(TPM+1),21.28,True,72.4,16.83,PT-qqzgSc,,0.853
+JOSD1,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,4.68,log2(TPM+1),24.64,True,74.57,26.53,PT-WTpRkW,,0.01227
+JOSD1,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,5.747,log2(TPM+1),52.7,True,84.62,90.43,PT-hmiIEB,,6.764
+JOSD1,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,5.568,log2(TPM+1),46.43,True,82.78,84,PT-hmiIEB,,8.235
+JOSD1,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,4.573,log2(TPM+1),22.8,True,74.45,21.33,PT-ubIDP3,,0
+JOSD1,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,3.844,log2(TPM+1),13.36,True,78.41,3.584,PT-RekgLs,,0
+JOSD1,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,6.691,log2(CPM+1),102.3,True,89.31,,04.4,primary,8.071
+JOSD1,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,6.479,log2(CPM+1),88.23,True,87.93,,05.5,primary,8.294
+JOSD1,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,6.594,log2(CPM+1),95.6,True,88.56,,95.11bC,primary,8.188
+JOSD1,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,6.284,log2(CPM+1),76.92,True,86.75,,95.6,primary,0.1383
+JOSD1,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,6.366,log2(CPM+1),81.46,True,83.82,,04.4,immortalised,0.1245
+JOSD1,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),6.543,log2(CPM+1),92.26,True,87.82,,05.5,immortalised,8.513
+JOSD1,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),6.807,log2(CPM+1),111,True,92.05,,05.5,immortalised,6.236
+JOSD1,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,6.86,log2(CPM+1),115.2,True,89.05,,95.11bC,immortalised,7.068
+JOSD1,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,6.514,log2(CPM+1),90.41,True,88.33,,95.6,immortalised,0
+JOSD1,pNF study,pn02.3,NF1+/+,pn02.3,6.543,log2(CPM+1),92.24,True,89.4,,02.3,primary,5.969
+JOSD1,pNF study,pn97.4,NF1+/+,pn97.4,6.648,log2(CPM+1),99.28,True,89.04,,97.4,primary,7.89
+JOSD1,pNF study,ipn02.3,NF1+/+,ipn02.3,7.094,log2(CPM+1),135.6,True,92.2,,02.3,immortalised,1.026
+JOSD1,pNF study,ipn97.4,NF1+/+,ipn97.4,5.732,log2(CPM+1),52.16,True,75.74,,97.4,immortalised,0
+JOSD1,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,6.548,log2(CPM+1),92.56,True,88.03,,95.11c,primary,8.004
+JOSD1,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,6.325,log2(CPM+1),79.2,True,87.42,,95.12B,primary,3.457
+JOSD1,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,6.195,log2(CPM+1),72.25,True,87.81,,95.12B,immortalised,0
+JOSD1,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,6.212,log2(CPM+1),73.11,True,86,,95.11c,immortalised,0
+PARS2,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,1.909,log2(TPM+1),2.754,True,46.14,26.31,PT-KE06kr,,0
+PARS2,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,3.063,log2(TPM+1),7.357,True,51.46,96.02,PT-coZfvw,,7.918
+PARS2,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,2.453,log2(TPM+1),4.476,True,44.75,69.76,PT-PbChZp,,0
+PARS2,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,2.507,log2(TPM+1),4.683,True,50.15,73.65,PT-DyxJsT,,0
+PARS2,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,3.008,log2(TPM+1),7.046,True,53.63,94.32,PT-QHZXgr,,0
+PARS2,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,2.286,log2(TPM+1),3.878,True,47.53,56.25,PT-nQk25T,,0
+PARS2,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,2.482,log2(TPM+1),4.586,True,46.96,71.28,PT-qqzgSc,,0.853
+PARS2,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,2.403,log2(TPM+1),4.29,True,44.21,66.39,PT-WTpRkW,,0.01227
+PARS2,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,1.882,log2(TPM+1),2.687,True,42.09,23.99,PT-hmiIEB,,6.764
+PARS2,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,2.138,log2(TPM+1),3.401,True,44.22,44.84,PT-hmiIEB,,8.235
+PARS2,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,1.671,log2(TPM+1),2.183,True,43.27,11.89,PT-ubIDP3,,0
+PARS2,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,1.129,log2(TPM+1),1.186,True,45.89,1.748,PT-RekgLs,,0
+PARS2,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,2.592,log2(CPM+1),5.029,True,45.61,,04.4,primary,8.071
+PARS2,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,2.986,log2(CPM+1),6.92,True,48.13,,05.5,primary,8.294
+PARS2,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,2.87,log2(CPM+1),6.31,True,47.86,,95.11bC,primary,8.188
+PARS2,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,2.448,log2(CPM+1),4.458,True,44.76,,95.6,primary,0.1383
+PARS2,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,4.12,log2(CPM+1),16.39,True,55.33,,04.4,immortalised,0.1245
+PARS2,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),3.132,log2(CPM+1),7.769,True,49.56,,05.5,immortalised,8.513
+PARS2,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),2.842,log2(CPM+1),6.168,True,47.38,,05.5,immortalised,6.236
+PARS2,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,3.291,log2(CPM+1),8.788,True,47.31,,95.11bC,immortalised,7.068
+PARS2,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,2.515,log2(CPM+1),4.717,True,45.52,,95.6,immortalised,0
+PARS2,pNF study,pn02.3,NF1+/+,pn02.3,2.616,log2(CPM+1),5.132,True,45.64,,02.3,primary,5.969
+PARS2,pNF study,pn97.4,NF1+/+,pn97.4,2.457,log2(CPM+1),4.493,True,44.31,,97.4,primary,7.89
+PARS2,pNF study,ipn02.3,NF1+/+,ipn02.3,2.907,log2(CPM+1),6.5,True,49,,02.3,immortalised,1.026
+PARS2,pNF study,ipn97.4,NF1+/+,ipn97.4,4.203,log2(CPM+1),17.42,True,56.23,,97.4,immortalised,0
+PARS2,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,2.579,log2(CPM+1),4.976,True,44.78,,95.11c,primary,8.004
+PARS2,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,2.296,log2(CPM+1),3.912,True,43.54,,95.12B,primary,3.457
+PARS2,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,1.842,log2(CPM+1),2.586,True,44.68,,95.12B,immortalised,0
+PARS2,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,2.804,log2(CPM+1),5.983,True,47.45,,95.11c,immortalised,0
+MX1,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,1.106,log2(TPM+1),1.152,True,40.75,32.69,PT-KE06kr,,0
+MX1,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,2.664,log2(TPM+1),5.337,True,47.94,60.36,PT-coZfvw,,7.918
+MX1,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,2.986,log2(TPM+1),6.923,True,51.09,66.08,PT-PbChZp,,0
+MX1,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,0.4131,log2(TPM+1),0.3316,False,31.32,14.9,PT-DyxJsT,,0
+MX1,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,6.24,log2(TPM+1),74.6,True,91.45,91.43,PT-QHZXgr,,0
+MX1,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,0.6503,log2(TPM+1),0.5694,False,36.49,21.2,PT-nQk25T,,0
+MX1,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,3.595,log2(TPM+1),11.09,True,59.86,73.03,PT-qqzgSc,,0.853
+MX1,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,1.989,log2(TPM+1),2.97,True,40.08,50.92,PT-WTpRkW,,0.01227
+MX1,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,6.669,log2(TPM+1),100.7,True,91.94,93.84,PT-hmiIEB,,6.764
+MX1,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,6.439,log2(TPM+1),85.79,True,90.21,92.83,PT-hmiIEB,,8.235
+MX1,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,1.742,log2(TPM+1),2.346,True,43.72,47.2,PT-ubIDP3,,0
+MX1,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,0.2382,log2(TPM+1),0.1795,False,34.55,9.353,PT-RekgLs,,0
+MX1,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,4.252,log2(CPM+1),18.05,True,60.46,,04.4,primary,8.071
+MX1,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,5.387,log2(CPM+1),40.84,True,75.8,,05.5,primary,8.294
+MX1,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,3.442,log2(CPM+1),9.869,True,52.27,,95.11bC,primary,8.188
+MX1,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,3.812,log2(CPM+1),13.04,True,56.52,,95.6,primary,0.1383
+MX1,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,2.064,log2(CPM+1),3.182,True,41.31,,04.4,immortalised,0.1245
+MX1,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),5.625,log2(CPM+1),48.36,True,78.04,,05.5,immortalised,8.513
+MX1,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),3.748,log2(CPM+1),12.44,True,55.61,,05.5,immortalised,6.236
+MX1,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,6.663,log2(CPM+1),100.3,True,86.83,,95.11bC,immortalised,7.068
+MX1,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,6.247,log2(CPM+1),74.94,True,85.69,,95.6,immortalised,0
+MX1,pNF study,pn02.3,NF1+/+,pn02.3,4.304,log2(CPM+1),18.76,True,62.88,,02.3,primary,5.969
+MX1,pNF study,pn97.4,NF1+/+,pn97.4,5.474,log2(CPM+1),43.45,True,76.68,,97.4,primary,7.89
+MX1,pNF study,ipn02.3,NF1+/+,ipn02.3,2.28,log2(CPM+1),3.858,True,45.96,,02.3,immortalised,1.026
+MX1,pNF study,ipn97.4,NF1+/+,ipn97.4,2.203,log2(CPM+1),3.604,True,42.31,,97.4,immortalised,0
+MX1,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,4.125,log2(CPM+1),16.45,True,58.8,,95.11c,primary,8.004
+MX1,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,2.195,log2(CPM+1),3.579,True,42.97,,95.12B,primary,3.457
+MX1,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,0.6764,log2(CPM+1),0.5982,False,38.08,,95.12B,immortalised,0
+MX1,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,1.404,log2(CPM+1),1.646,True,40.28,,95.11c,immortalised,0
+RAB9A,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,4.882,log2(TPM+1),28.49,True,76.42,59.09,PT-KE06kr,,0
+RAB9A,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,4.645,log2(TPM+1),24.02,True,71,49.43,PT-coZfvw,,7.918
+RAB9A,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,4.499,log2(TPM+1),21.61,True,72.11,42.74,PT-PbChZp,,0
+RAB9A,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,4.305,log2(TPM+1),18.77,True,75.13,34.57,PT-DyxJsT,,0
+RAB9A,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,5.775,log2(TPM+1),53.77,True,87.95,89.86,PT-QHZXgr,,0
+RAB9A,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,5.976,log2(TPM+1),61.94,True,88.06,92.61,PT-nQk25T,,0
+RAB9A,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,5.073,log2(TPM+1),32.65,True,79.71,69.27,PT-qqzgSc,,0.853
+RAB9A,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,3.935,log2(TPM+1),14.29,True,63.84,19.45,PT-WTpRkW,,0.01227
+RAB9A,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,5.349,log2(TPM+1),39.75,True,80.37,79.33,PT-hmiIEB,,6.764
+RAB9A,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,5.81,log2(TPM+1),55.11,True,85.01,90.47,PT-hmiIEB,,8.235
+RAB9A,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,4.834,log2(TPM+1),27.52,True,77.63,56.99,PT-ubIDP3,,0
+RAB9A,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,3.416,log2(TPM+1),9.672,True,73.68,6.206,PT-RekgLs,,0
+RAB9A,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,5.849,log2(CPM+1),56.64,True,80.79,,04.4,primary,8.071
+RAB9A,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,5.509,log2(CPM+1),44.55,True,77.43,,05.5,primary,8.294
+RAB9A,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,5.328,log2(CPM+1),39.17,True,74.75,,95.11bC,primary,8.188
+RAB9A,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,4.753,log2(CPM+1),25.97,True,68.05,,95.6,primary,0.1383
+RAB9A,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,5.696,log2(CPM+1),50.83,True,74.75,,04.4,immortalised,0.1245
+RAB9A,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),5.285,log2(CPM+1),37.99,True,73.77,,05.5,immortalised,8.513
+RAB9A,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),3.937,log2(CPM+1),14.31,True,57.59,,05.5,immortalised,6.236
+RAB9A,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,4.625,log2(CPM+1),23.67,True,59.94,,95.11bC,immortalised,7.068
+RAB9A,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,4.786,log2(CPM+1),26.58,True,67.54,,95.6,immortalised,0
+RAB9A,pNF study,pn02.3,NF1+/+,pn02.3,4.798,log2(CPM+1),26.82,True,69.24,,02.3,primary,5.969
+RAB9A,pNF study,pn97.4,NF1+/+,pn97.4,5.534,log2(CPM+1),45.33,True,77.42,,97.4,primary,7.89
+RAB9A,pNF study,ipn02.3,NF1+/+,ipn02.3,4.555,log2(CPM+1),22.5,True,63,,02.3,immortalised,1.026
+RAB9A,pNF study,ipn97.4,NF1+/+,ipn97.4,5.219,log2(CPM+1),36.25,True,68.55,,97.4,immortalised,0
+RAB9A,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,5.161,log2(CPM+1),34.78,True,72.1,,95.11c,primary,8.004
+RAB9A,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,4.308,log2(CPM+1),18.81,True,62.12,,95.12B,primary,3.457
+RAB9A,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,3.348,log2(CPM+1),9.185,True,56.56,,95.12B,immortalised,0
+RAB9A,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,4.476,log2(CPM+1),21.25,True,64.43,,95.11c,immortalised,0
+STOX2,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,0.463,log2(TPM+1),0.3784,False,35.3,45.28,PT-KE06kr,,0
+STOX2,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,0.3027,log2(TPM+1),0.2334,False,28.52,38.59,PT-coZfvw,,7.918
+STOX2,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,2.401,log2(TPM+1),4.282,True,44.23,89.77,PT-PbChZp,,0
+STOX2,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,1.648,log2(TPM+1),2.133,True,41.79,78.45,PT-DyxJsT,,0
+STOX2,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,0.008127,log2(TPM+1),0.005649,False,17.81,11.45,PT-QHZXgr,,0
+STOX2,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,0.4858,log2(TPM+1),0.4004,False,34.95,46.46,PT-nQk25T,,0
+STOX2,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,0.01396,log2(TPM+1),0.009723,False,14.2,14.29,PT-qqzgSc,,0.853
+STOX2,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,0.9907,log2(TPM+1),0.9872,False,31.38,61.41,PT-WTpRkW,,0.01227
+STOX2,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,0.4187,log2(TPM+1),0.3367,False,30.7,43.4,PT-hmiIEB,,6.764
+STOX2,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,0.2071,log2(TPM+1),0.1544,False,28.74,33.48,PT-hmiIEB,,8.235
+STOX2,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,0.7842,log2(TPM+1),0.7221,False,37.31,56.82,PT-ubIDP3,,0
+STOX2,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,0,log2(TPM+1),0,False,13.38,3.016,PT-RekgLs,,0
+STOX2,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,2.273,log2(CPM+1),3.832,True,43.81,,04.4,primary,8.071
+STOX2,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,4.243,log2(CPM+1),17.94,True,61,,05.5,primary,8.294
+STOX2,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,3.086,log2(CPM+1),7.489,True,49.32,,95.11bC,primary,8.188
+STOX2,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,0.4002,log2(CPM+1),0.3197,False,31.9,,95.6,primary,0.1383
+STOX2,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,3.426,log2(CPM+1),9.747,True,49.53,,04.4,immortalised,0.1245
+STOX2,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),3.726,log2(CPM+1),12.23,True,54.71,,05.5,immortalised,8.513
+STOX2,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),1.59,log2(CPM+1),2.01,True,40.22,,05.5,immortalised,6.236
+STOX2,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,3.085,log2(CPM+1),7.483,True,46.02,,95.11bC,immortalised,7.068
+STOX2,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,0.0307,log2(CPM+1),0.02151,False,22.56,,95.6,immortalised,0
+STOX2,pNF study,pn02.3,NF1+/+,pn02.3,3.912,log2(CPM+1),14.05,True,58.12,,02.3,primary,5.969
+STOX2,pNF study,pn97.4,NF1+/+,pn97.4,5.809,log2(CPM+1),55.05,True,80.77,,97.4,primary,7.89
+STOX2,pNF study,ipn02.3,NF1+/+,ipn02.3,0.01707,log2(CPM+1),0.01191,False,21.25,,02.3,immortalised,1.026
+STOX2,pNF study,ipn97.4,NF1+/+,ipn97.4,5.493,log2(CPM+1),44.05,True,72.56,,97.4,immortalised,0
+STOX2,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,5.498,log2(CPM+1),44.19,True,76.62,,95.11c,primary,8.004
+STOX2,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,2.084,log2(CPM+1),3.241,True,42.28,,95.12B,primary,3.457
+STOX2,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,3.348,log2(CPM+1),9.185,True,56.56,,95.12B,immortalised,0
+STOX2,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,2.017,log2(CPM+1),3.049,True,43.01,,95.11c,immortalised,0
+C6orf47,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,3.215,log2(TPM+1),8.285,True,57.08,25.35,PT-KE06kr,,0
+C6orf47,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,4.28,log2(TPM+1),18.43,True,65.98,89.82,PT-coZfvw,,7.918
+C6orf47,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,2.872,log2(TPM+1),6.319,True,49.61,10.66,PT-PbChZp,,0
+C6orf47,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,3.247,log2(TPM+1),8.497,True,59.56,26.62,PT-DyxJsT,,0
+C6orf47,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,4.621,log2(TPM+1),23.61,True,75.33,97.03,PT-QHZXgr,,0
+C6orf47,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,4.005,log2(TPM+1),15.05,True,65.85,78.45,PT-nQk25T,,0
+C6orf47,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,3.767,log2(TPM+1),12.62,True,62.27,62.54,PT-qqzgSc,,0.853
+C6orf47,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,3.701,log2(TPM+1),12,True,60.34,57.74,PT-WTpRkW,,0.01227
+C6orf47,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,4.471,log2(TPM+1),21.17,True,69.25,94.97,PT-hmiIEB,,6.764
+C6orf47,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,4.359,log2(TPM+1),19.52,True,68,92.31,PT-hmiIEB,,8.235
+C6orf47,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,3.002,log2(TPM+1),7.013,True,55.26,14.51,PT-ubIDP3,,0
+C6orf47,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,2.974,log2(TPM+1),6.857,True,68.34,14.07,PT-RekgLs,,0
+C6orf47,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,4.905,log2(CPM+1),28.97,True,68.76,,04.4,primary,8.071
+C6orf47,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,4.76,log2(CPM+1),26.09,True,67.7,,05.5,primary,8.294
+C6orf47,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,4.508,log2(CPM+1),21.75,True,64.23,,95.11bC,primary,8.188
+C6orf47,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,4.744,log2(CPM+1),25.79,True,67.91,,95.6,primary,0.1383
+C6orf47,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,4.099,log2(CPM+1),16.14,True,55.15,,04.4,immortalised,0.1245
+C6orf47,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),5.113,log2(CPM+1),33.61,True,71.72,,05.5,immortalised,8.513
+C6orf47,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),4.476,log2(CPM+1),21.25,True,64.52,,05.5,immortalised,6.236
+C6orf47,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,5.011,log2(CPM+1),31.25,True,65.06,,95.11bC,immortalised,7.068
+C6orf47,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,4.896,log2(CPM+1),28.77,True,69.09,,95.6,immortalised,0
+C6orf47,pNF study,pn02.3,NF1+/+,pn02.3,4.308,log2(CPM+1),18.81,True,62.92,,02.3,primary,5.969
+C6orf47,pNF study,pn97.4,NF1+/+,pn97.4,4.755,log2(CPM+1),26.01,True,67.36,,97.4,primary,7.89
+C6orf47,pNF study,ipn02.3,NF1+/+,ipn02.3,4.636,log2(CPM+1),23.86,True,63.97,,02.3,immortalised,1.026
+C6orf47,pNF study,ipn97.4,NF1+/+,ipn97.4,4.33,log2(CPM+1),19.11,True,57.65,,97.4,immortalised,0
+C6orf47,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,4.486,log2(CPM+1),21.41,True,63.14,,95.11c,primary,8.004
+C6orf47,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,4.457,log2(CPM+1),20.96,True,64.13,,95.12B,primary,3.457
+C6orf47,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,4.201,log2(CPM+1),17.4,True,65.94,,95.12B,immortalised,0
+C6orf47,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,4.706,log2(CPM+1),25.1,True,67.28,,95.11c,immortalised,0
+COX6B1,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,8.198,log2(TPM+1),292.8,True,97.67,26.92,PT-KE06kr,,0
+COX6B1,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,9.484,log2(TPM+1),715.2,True,99.02,95.15,PT-coZfvw,,7.918
+COX6B1,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,10.34,log2(TPM+1),1294,True,99.46,99.48,PT-PbChZp,,0
+COX6B1,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,7.765,log2(TPM+1),216.4,True,97.83,9.921,PT-DyxJsT,,0
+COX6B1,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,9.016,log2(TPM+1),516.8,True,98.91,81.64,PT-QHZXgr,,0
+COX6B1,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,8.436,log2(TPM+1),345.4,True,98.06,43.92,PT-nQk25T,,0
+COX6B1,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,9.65,log2(TPM+1),802.5,True,99.2,96.81,PT-qqzgSc,,0.853
+COX6B1,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,8.348,log2(TPM+1),324.9,True,98.13,36.84,PT-WTpRkW,,0.01227
+COX6B1,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,8.655,log2(TPM+1),402.1,True,98.29,58.78,PT-hmiIEB,,6.764
+COX6B1,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,8.38,log2(TPM+1),332.1,True,97.79,39.07,PT-hmiIEB,,8.235
+COX6B1,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,8.967,log2(TPM+1),499.6,True,98.6,79.98,PT-ubIDP3,,0
+COX6B1,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,9.906,log2(TPM+1),958.1,True,99.3,98.25,PT-RekgLs,,0
+COX6B1,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,6.304,log2(CPM+1),78.01,True,85.62,,04.4,primary,8.071
+COX6B1,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,6.683,log2(CPM+1),101.7,True,89.64,,05.5,primary,8.294
+COX6B1,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,6.492,log2(CPM+1),89.03,True,87.75,,95.11bC,primary,8.188
+COX6B1,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,6.375,log2(CPM+1),82.02,True,87.64,,95.6,primary,0.1383
+COX6B1,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,4.185,log2(CPM+1),17.19,True,56.07,,04.4,immortalised,0.1245
+COX6B1,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),6.978,log2(CPM+1),125.1,True,91.46,,05.5,immortalised,8.513
+COX6B1,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),6.29,log2(CPM+1),77.25,True,87.36,,05.5,immortalised,6.236
+COX6B1,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,7.03,log2(CPM+1),129.7,True,90.74,,95.11bC,immortalised,7.068
+COX6B1,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,6.107,log2(CPM+1),67.91,True,84.15,,95.6,immortalised,0
+COX6B1,pNF study,pn02.3,NF1+/+,pn02.3,6.327,log2(CPM+1),79.28,True,87.59,,02.3,primary,5.969
+COX6B1,pNF study,pn97.4,NF1+/+,pn97.4,6.186,log2(CPM+1),71.83,True,84.82,,97.4,primary,7.89
+COX6B1,pNF study,ipn02.3,NF1+/+,ipn02.3,6.503,log2(CPM+1),89.7,True,87.02,,02.3,immortalised,1.026
+COX6B1,pNF study,ipn97.4,NF1+/+,ipn97.4,4.079,log2(CPM+1),15.9,True,55.09,,97.4,immortalised,0
+COX6B1,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,6.496,log2(CPM+1),89.26,True,87.54,,95.11c,primary,8.004
+COX6B1,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,6.134,log2(CPM+1),69.22,True,85.45,,95.12B,primary,3.457
+COX6B1,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,5.813,log2(CPM+1),55.24,True,84.2,,95.12B,immortalised,0
+COX6B1,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,6.549,log2(CPM+1),92.62,True,89.05,,95.11c,immortalised,0
+SLC39A9,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,5.406,log2(TPM+1),41.41,True,82.15,80.77,PT-KE06kr,,0
+SLC39A9,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,6.632,log2(TPM+1),98.17,True,91.38,99.61,PT-coZfvw,,7.918
+SLC39A9,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,5.554,log2(TPM+1),46,True,84.78,86.71,PT-PbChZp,,0
+SLC39A9,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,5.009,log2(TPM+1),31.21,True,84.05,56.08,PT-DyxJsT,,0
+SLC39A9,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,5.641,log2(TPM+1),48.91,True,86.77,89.95,PT-QHZXgr,,0
+SLC39A9,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,6.199,log2(TPM+1),72.48,True,89.8,98.3,PT-nQk25T,,0
+SLC39A9,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,5.643,log2(TPM+1),48.96,True,85.8,89.99,PT-qqzgSc,,0.853
+SLC39A9,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,5.203,log2(TPM+1),35.82,True,81.04,69.1,PT-WTpRkW,,0.01227
+SLC39A9,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,4.716,log2(TPM+1),25.29,True,72.5,36.41,PT-hmiIEB,,6.764
+SLC39A9,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,4.738,log2(TPM+1),25.68,True,72.75,38.11,PT-hmiIEB,,8.235
+SLC39A9,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,5.378,log2(TPM+1),40.6,True,83.67,79.81,PT-ubIDP3,,0
+SLC39A9,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,4.442,log2(TPM+1),20.74,True,83.99,17.48,PT-RekgLs,,0
+SLC39A9,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,7.164,log2(CPM+1),142.4,True,92.75,,04.4,primary,8.071
+SLC39A9,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,7.148,log2(CPM+1),140.8,True,92.94,,05.5,primary,8.294
+SLC39A9,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,7.201,log2(CPM+1),146.1,True,93.03,,95.11bC,primary,8.188
+SLC39A9,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,7.174,log2(CPM+1),143.4,True,93.41,,95.6,primary,0.1383
+SLC39A9,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,7.333,log2(CPM+1),160.2,True,93.19,,04.4,immortalised,0.1245
+SLC39A9,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),7.154,log2(CPM+1),141.4,True,92.64,,05.5,immortalised,8.513
+SLC39A9,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),6.973,log2(CPM+1),124.7,True,93.08,,05.5,immortalised,6.236
+SLC39A9,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,7.836,log2(CPM+1),227.5,True,95.96,,95.11bC,immortalised,7.068
+SLC39A9,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,7.237,log2(CPM+1),149.9,True,93.6,,95.6,immortalised,0
+SLC39A9,pNF study,pn02.3,NF1+/+,pn02.3,7.292,log2(CPM+1),155.7,True,94.39,,02.3,primary,5.969
+SLC39A9,pNF study,pn97.4,NF1+/+,pn97.4,7.344,log2(CPM+1),161.5,True,93.94,,97.4,primary,7.89
+SLC39A9,pNF study,ipn02.3,NF1+/+,ipn02.3,7.238,log2(CPM+1),150,True,93.14,,02.3,immortalised,1.026
+SLC39A9,pNF study,ipn97.4,NF1+/+,ipn97.4,6.943,log2(CPM+1),122,True,90.48,,97.4,immortalised,0
+SLC39A9,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,7.411,log2(CPM+1),169.2,True,94.24,,95.11c,primary,8.004
+SLC39A9,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,7.154,log2(CPM+1),141.4,True,93.77,,95.12B,primary,3.457
+SLC39A9,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,6.706,log2(CPM+1),103.4,True,91.63,,95.12B,immortalised,0
+SLC39A9,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,7.176,log2(CPM+1),143.6,True,93.66,,95.11c,immortalised,0
+TMOD1,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,1.452,log2(TPM+1),1.735,True,42.96,19.06,PT-KE06kr,,0
+TMOD1,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,2.096,log2(TPM+1),3.277,True,43.53,54.15,PT-coZfvw,,7.918
+TMOD1,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,3.369,log2(TPM+1),9.329,True,56.04,86.71,PT-PbChZp,,0
+TMOD1,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,1.192,log2(TPM+1),1.284,True,38.33,7.649,PT-DyxJsT,,0
+TMOD1,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,2.207,log2(TPM+1),3.616,True,45.48,59,PT-QHZXgr,,0
+TMOD1,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,2.697,log2(TPM+1),5.485,True,50.96,73.91,PT-nQk25T,,0
+TMOD1,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,3.926,log2(TPM+1),14.2,True,64.52,91.65,PT-qqzgSc,,0.853
+TMOD1,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,6.418,log2(TPM+1),84.48,True,91.56,98.38,PT-WTpRkW,,0.01227
+TMOD1,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,3.744,log2(TPM+1),12.4,True,60.05,89.9,PT-hmiIEB,,6.764
+TMOD1,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,2.688,log2(TPM+1),5.445,True,48.73,73.69,PT-hmiIEB,,8.235
+TMOD1,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,2.681,log2(TPM+1),5.412,True,51.84,73.6,PT-ubIDP3,,0
+TMOD1,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,2.81,log2(TPM+1),6.014,True,66.5,76.31,PT-RekgLs,,0
+TMOD1,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,0.4883,log2(CPM+1),0.4028,False,34.52,,04.4,primary,8.071
+TMOD1,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,1.13,log2(CPM+1),1.189,True,36.8,,05.5,primary,8.294
+TMOD1,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,2.974,log2(CPM+1),6.856,True,48.51,,95.11bC,primary,8.188
+TMOD1,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,1.222,log2(CPM+1),1.332,True,37.76,,95.6,primary,0.1383
+TMOD1,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,3.177,log2(CPM+1),8.046,True,47.68,,04.4,immortalised,0.1245
+TMOD1,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),0.2634,log2(CPM+1),0.2003,False,31.38,,05.5,immortalised,8.513
+TMOD1,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),0.2725,log2(CPM+1),0.2079,False,30.7,,05.5,immortalised,6.236
+TMOD1,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,3.365,log2(CPM+1),9.305,True,47.87,,95.11bC,immortalised,7.068
+TMOD1,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,1.889,log2(CPM+1),2.703,True,42.1,,95.6,immortalised,0
+TMOD1,pNF study,pn02.3,NF1+/+,pn02.3,1.104,log2(CPM+1),1.15,True,36.35,,02.3,primary,5.969
+TMOD1,pNF study,pn97.4,NF1+/+,pn97.4,1.701,log2(CPM+1),2.251,True,40.1,,97.4,primary,7.89
+TMOD1,pNF study,ipn02.3,NF1+/+,ipn02.3,1.336,log2(CPM+1),1.524,True,42.04,,02.3,immortalised,1.026
+TMOD1,pNF study,ipn97.4,NF1+/+,ipn97.4,5.713,log2(CPM+1),51.44,True,75.42,,97.4,immortalised,0
+TMOD1,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,1.122,log2(CPM+1),1.176,True,36.69,,95.11c,primary,8.004
+TMOD1,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,0.5671,log2(CPM+1),0.4815,False,33.11,,95.12B,primary,3.457
+TMOD1,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,1.349,log2(CPM+1),1.547,True,41.86,,95.12B,immortalised,0
+TMOD1,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,1.681,log2(CPM+1),2.207,True,41.43,,95.11c,immortalised,0
+HDAC8,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,4.737,log2(TPM+1),25.67,True,74.74,64.07,PT-KE06kr,,0
+HDAC8,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,5.551,log2(TPM+1),45.89,True,81.67,97.77,PT-coZfvw,,7.918
+HDAC8,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,4.019,log2(TPM+1),15.21,True,65.51,17.83,PT-PbChZp,,0
+HDAC8,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,5.535,log2(TPM+1),45.36,True,89.04,97.6,PT-DyxJsT,,0
+HDAC8,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,5.245,log2(TPM+1),36.91,True,82.85,91.96,PT-QHZXgr,,0
+HDAC8,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,5.245,log2(TPM+1),36.93,True,81.26,92.09,PT-nQk25T,,0
+HDAC8,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,5.158,log2(TPM+1),34.7,True,80.71,87.72,PT-qqzgSc,,0.853
+HDAC8,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,5.244,log2(TPM+1),36.91,True,81.5,91.91,PT-WTpRkW,,0.01227
+HDAC8,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,0,log2(TPM+1),0,False,7.867,0.04371,PT-hmiIEB,,6.764
+HDAC8,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,0,log2(TPM+1),0,False,9.496,0.04371,PT-hmiIEB,,8.235
+HDAC8,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,4.413,log2(TPM+1),20.3,True,72.32,41.17,PT-ubIDP3,,0
+HDAC8,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,4.501,log2(TPM+1),21.65,True,84.56,46.68,PT-RekgLs,,0
+HDAC8,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,3.949,log2(CPM+1),14.45,True,56.68,,04.4,primary,8.071
+HDAC8,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,3.834,log2(CPM+1),13.26,True,55.99,,05.5,primary,8.294
+HDAC8,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,3.766,log2(CPM+1),12.61,True,55.42,,95.11bC,primary,8.188
+HDAC8,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,4.166,log2(CPM+1),16.96,True,60.47,,95.6,primary,0.1383
+HDAC8,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,4.3,log2(CPM+1),18.7,True,57.21,,04.4,immortalised,0.1245
+HDAC8,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),3.96,log2(CPM+1),14.56,True,57.28,,05.5,immortalised,8.513
+HDAC8,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),3.715,log2(CPM+1),12.13,True,55.22,,05.5,immortalised,6.236
+HDAC8,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,4.284,log2(CPM+1),18.48,True,55.94,,95.11bC,immortalised,7.068
+HDAC8,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,4.07,log2(CPM+1),15.8,True,58.86,,95.6,immortalised,0
+HDAC8,pNF study,pn02.3,NF1+/+,pn02.3,3.648,log2(CPM+1),11.54,True,55.06,,02.3,primary,5.969
+HDAC8,pNF study,pn97.4,NF1+/+,pn97.4,3.652,log2(CPM+1),11.57,True,53.93,,97.4,primary,7.89
+HDAC8,pNF study,ipn02.3,NF1+/+,ipn02.3,4.429,log2(CPM+1),20.54,True,61.35,,02.3,immortalised,1.026
+HDAC8,pNF study,ipn97.4,NF1+/+,ipn97.4,4.443,log2(CPM+1),20.76,True,58.9,,97.4,immortalised,0
+HDAC8,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,3.709,log2(CPM+1),12.07,True,54.1,,95.11c,primary,8.004
+HDAC8,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,3.999,log2(CPM+1),14.99,True,58.38,,95.12B,primary,3.457
+HDAC8,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,3.327,log2(CPM+1),9.038,True,56.32,,95.12B,immortalised,0
+HDAC8,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,4.102,log2(CPM+1),16.17,True,59.59,,95.11c,immortalised,0
+ZNF213,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,2.628,log2(TPM+1),5.18,True,51.64,69.23,PT-KE06kr,,0
+ZNF213,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,2.636,log2(TPM+1),5.217,True,47.7,69.62,PT-coZfvw,,7.918
+ZNF213,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,2.951,log2(TPM+1),6.732,True,50.65,84.79,PT-PbChZp,,0
+ZNF213,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,1.571,log2(TPM+1),1.971,True,41.21,6.075,PT-DyxJsT,,0
+ZNF213,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,2.152,log2(TPM+1),3.443,True,45.02,34.44,PT-QHZXgr,,0
+ZNF213,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,1.987,log2(TPM+1),2.965,True,45.2,23.99,PT-nQk25T,,0
+ZNF213,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,1.325,log2(TPM+1),1.505,True,36.9,2.142,PT-qqzgSc,,0.853
+ZNF213,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,2.217,log2(TPM+1),3.648,True,42.18,39.38,PT-WTpRkW,,0.01227
+ZNF213,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,2.51,log2(TPM+1),4.697,True,47.17,60.53,PT-hmiIEB,,6.764
+ZNF213,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,2.712,log2(TPM+1),5.552,True,48.9,74.21,PT-hmiIEB,,8.235
+ZNF213,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,1.424,log2(TPM+1),1.684,True,41.57,3.409,PT-ubIDP3,,0
+ZNF213,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,3.215,log2(TPM+1),8.287,True,71.29,92.4,PT-RekgLs,,0
+ZNF213,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,3.041,log2(CPM+1),7.232,True,48.62,,04.4,primary,8.071
+ZNF213,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,3.191,log2(CPM+1),8.131,True,49.66,,05.5,primary,8.294
+ZNF213,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,3.186,log2(CPM+1),8.1,True,50.06,,95.11bC,primary,8.188
+ZNF213,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,3.099,log2(CPM+1),7.568,True,49.43,,95.6,primary,0.1383
+ZNF213,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,3.556,log2(CPM+1),10.76,True,50.59,,04.4,immortalised,0.1245
+ZNF213,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),3.142,log2(CPM+1),7.826,True,49.64,,05.5,immortalised,8.513
+ZNF213,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),3.473,log2(CPM+1),10.11,True,52.72,,05.5,immortalised,6.236
+ZNF213,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,3.678,log2(CPM+1),11.8,True,50.13,,95.11bC,immortalised,7.068
+ZNF213,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,3.184,log2(CPM+1),8.087,True,50.05,,95.6,immortalised,0
+ZNF213,pNF study,pn02.3,NF1+/+,pn02.3,2.986,log2(CPM+1),6.92,True,48.66,,02.3,primary,5.969
+ZNF213,pNF study,pn97.4,NF1+/+,pn97.4,3.08,log2(CPM+1),7.458,True,48.75,,97.4,primary,7.89
+ZNF213,pNF study,ipn02.3,NF1+/+,ipn02.3,2.989,log2(CPM+1),6.941,True,49.55,,02.3,immortalised,1.026
+ZNF213,pNF study,ipn97.4,NF1+/+,ipn97.4,2.887,log2(CPM+1),6.398,True,46.35,,97.4,immortalised,0
+ZNF213,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,3.39,log2(CPM+1),9.486,True,50.94,,95.11c,primary,8.004
+ZNF213,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,2.672,log2(CPM+1),5.372,True,45.99,,95.12B,primary,3.457
+ZNF213,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,3.076,log2(CPM+1),7.432,True,53.82,,95.12B,immortalised,0
+ZNF213,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,3.699,log2(CPM+1),11.99,True,54.92,,95.11c,immortalised,0
+SLC67A1,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,4.654,log2(TPM+1),24.17,True,,84.62,PT-KE06kr,,0
+SLC67A1,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,4.081,log2(TPM+1),15.92,True,,71.2,PT-coZfvw,,7.918
+SLC67A1,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,3.925,log2(TPM+1),14.19,True,,66.87,PT-PbChZp,,0
+SLC67A1,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,1.913,log2(TPM+1),2.766,True,,14.38,PT-DyxJsT,,0
+SLC67A1,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,4.592,log2(TPM+1),23.12,True,,83.3,PT-QHZXgr,,0
+SLC67A1,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,2.743,log2(TPM+1),5.697,True,,31.77,PT-nQk25T,,0
+SLC67A1,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,3.47,log2(TPM+1),10.08,True,,53.8,PT-qqzgSc,,0.853
+SLC67A1,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,3.502,log2(TPM+1),10.33,True,,54.76,PT-WTpRkW,,0.01227
+SLC67A1,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,4.897,log2(TPM+1),28.79,True,,88.51,PT-hmiIEB,,6.764
+SLC67A1,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,5.172,log2(TPM+1),35.04,True,,91.96,PT-hmiIEB,,8.235
+SLC67A1,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,3.278,log2(TPM+1),8.702,True,,46.59,PT-ubIDP3,,0
+SLC67A1,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,3.846,log2(TPM+1),13.38,True,,64.42,PT-RekgLs,,0
+SLC67A1,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,4.462,log2(CPM+1),21.04,True,,,04.4,primary,8.071
+SLC67A1,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,4.537,log2(CPM+1),22.21,True,,,05.5,primary,8.294
+SLC67A1,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,3.954,log2(CPM+1),14.5,True,,,95.11bC,primary,8.188
+SLC67A1,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,3.18,log2(CPM+1),8.065,True,,,95.6,primary,0.1383
+SLC67A1,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,1.952,log2(CPM+1),2.869,True,,,04.4,immortalised,0.1245
+SLC67A1,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),5.126,log2(CPM+1),33.92,True,,,05.5,immortalised,8.513
+SLC67A1,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),3.308,log2(CPM+1),8.903,True,,,05.5,immortalised,6.236
+SLC67A1,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,3.301,log2(CPM+1),8.855,True,,,95.11bC,immortalised,7.068
+SLC67A1,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,2.912,log2(CPM+1),6.525,True,,,95.6,immortalised,0
+SLC67A1,pNF study,pn02.3,NF1+/+,pn02.3,1.995,log2(CPM+1),2.985,True,,,02.3,primary,5.969
+SLC67A1,pNF study,pn97.4,NF1+/+,pn97.4,3.76,log2(CPM+1),12.55,True,,,97.4,primary,7.89
+SLC67A1,pNF study,ipn02.3,NF1+/+,ipn02.3,1.343,log2(CPM+1),1.536,True,,,02.3,immortalised,1.026
+SLC67A1,pNF study,ipn97.4,NF1+/+,ipn97.4,1.349,log2(CPM+1),1.548,True,,,97.4,immortalised,0
+SLC67A1,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,3.183,log2(CPM+1),8.081,True,,,95.11c,primary,8.004
+SLC67A1,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,2.184,log2(CPM+1),3.544,True,,,95.12B,primary,3.457
+SLC67A1,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,2.674,log2(CPM+1),5.38,True,,,95.12B,immortalised,0
+SLC67A1,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,3.008,log2(CPM+1),7.045,True,,,95.11c,immortalised,0
+GAREM2,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,2.726,log2(TPM+1),5.616,True,52.59,84.62,PT-KE06kr,,0
+GAREM2,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,2.329,log2(TPM+1),4.025,True,45.14,76.35,PT-coZfvw,,7.918
+GAREM2,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,2.798,log2(TPM+1),5.957,True,48.71,85.58,PT-PbChZp,,0
+GAREM2,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,2.831,log2(TPM+1),6.115,True,54.11,86.15,PT-DyxJsT,,0
+GAREM2,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,0.5395,log2(TPM+1),0.4534,False,33.1,26.14,PT-QHZXgr,,0
+GAREM2,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,0,log2(TPM+1),0,False,11.05,1.049,PT-nQk25T,,0
+GAREM2,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,0.8975,log2(TPM+1),0.8628,False,33.39,36.49,PT-qqzgSc,,0.853
+GAREM2,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,1.696,log2(TPM+1),2.239,True,37.33,57.74,PT-WTpRkW,,0.01227
+GAREM2,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,1.511,log2(TPM+1),1.849,True,39.53,53.54,PT-hmiIEB,,6.764
+GAREM2,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,1.945,log2(TPM+1),2.85,True,42.85,66.26,PT-hmiIEB,,8.235
+GAREM2,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,1.313,log2(TPM+1),1.484,True,40.87,47.2,PT-ubIDP3,,0
+GAREM2,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,1.923,log2(TPM+1),2.792,True,55.52,65.56,PT-RekgLs,,0
+GAREM2,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,2.373,log2(CPM+1),4.179,True,44.35,,04.4,primary,8.071
+GAREM2,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,2.86,log2(CPM+1),6.262,True,47.09,,05.5,primary,8.294
+GAREM2,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,2.97,log2(CPM+1),6.834,True,48.48,,95.11bC,primary,8.188
+GAREM2,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,3.248,log2(CPM+1),8.502,True,50.69,,95.6,primary,0.1383
+GAREM2,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,1.81,log2(CPM+1),2.507,True,39.96,,04.4,immortalised,0.1245
+GAREM2,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),1.803,log2(CPM+1),2.489,True,41.73,,05.5,immortalised,8.513
+GAREM2,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),3.047,log2(CPM+1),7.267,True,48.81,,05.5,immortalised,6.236
+GAREM2,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,0.5101,log2(CPM+1),0.4242,False,30,,95.11bC,immortalised,7.068
+GAREM2,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,2.814,log2(CPM+1),6.03,True,47.44,,95.6,immortalised,0
+GAREM2,pNF study,pn02.3,NF1+/+,pn02.3,3.128,log2(CPM+1),7.744,True,49.95,,02.3,primary,5.969
+GAREM2,pNF study,pn97.4,NF1+/+,pn97.4,1.821,log2(CPM+1),2.534,True,40.86,,97.4,primary,7.89
+GAREM2,pNF study,ipn02.3,NF1+/+,ipn02.3,0.6954,log2(CPM+1),0.6194,False,38.6,,02.3,immortalised,1.026
+GAREM2,pNF study,ipn97.4,NF1+/+,ipn97.4,0.9683,log2(CPM+1),0.9565,False,35.37,,97.4,immortalised,0
+GAREM2,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,2.557,log2(CPM+1),4.884,True,44.59,,95.11c,primary,8.004
+GAREM2,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,3.409,log2(CPM+1),9.619,True,52.02,,95.12B,primary,3.457
+GAREM2,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,3.422,log2(CPM+1),9.716,True,57.32,,95.12B,immortalised,0
+GAREM2,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,1.202,log2(CPM+1),1.301,True,39.38,,95.11c,immortalised,0
+AK9,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,2.294,log2(TPM+1),3.905,True,48.81,77.45,PT-KE06kr,,0
+AK9,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,2.827,log2(TPM+1),6.094,True,49.29,92.18,PT-coZfvw,,7.918
+AK9,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,1.917,log2(TPM+1),2.775,True,39.48,59.97,PT-PbChZp,,0
+AK9,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,1.605,log2(TPM+1),2.041,True,41.43,41.65,PT-DyxJsT,,0
+AK9,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,1.568,log2(TPM+1),1.965,True,40.78,39.34,PT-QHZXgr,,0
+AK9,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,1.642,log2(TPM+1),2.12,True,42.84,43.75,PT-nQk25T,,0
+AK9,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,1.509,log2(TPM+1),1.846,True,38.35,35.88,PT-qqzgSc,,0.853
+AK9,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,2.647,log2(TPM+1),5.265,True,46.87,88.24,PT-WTpRkW,,0.01227
+AK9,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,2.101,log2(TPM+1),3.289,True,43.8,69.54,PT-hmiIEB,,6.764
+AK9,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,1.988,log2(TPM+1),2.967,True,43.16,63.81,PT-hmiIEB,,8.235
+AK9,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,2.678,log2(TPM+1),5.401,True,51.81,89.07,PT-ubIDP3,,0
+AK9,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,1.322,log2(TPM+1),1.501,True,48.23,26.14,PT-RekgLs,,0
+AK9,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,2.757,log2(CPM+1),5.762,True,46.72,,04.4,primary,8.071
+AK9,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,2.881,log2(CPM+1),6.366,True,47.3,,05.5,primary,8.294
+AK9,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,3.067,log2(CPM+1),7.381,True,49.23,,95.11bC,primary,8.188
+AK9,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,2.069,log2(CPM+1),3.197,True,42.36,,95.6,primary,0.1383
+AK9,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,3.155,log2(CPM+1),7.907,True,47.51,,04.4,immortalised,0.1245
+AK9,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),2.178,log2(CPM+1),3.525,True,43.66,,05.5,immortalised,8.513
+AK9,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),1.924,log2(CPM+1),2.794,True,41.93,,05.5,immortalised,6.236
+AK9,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,1.487,log2(CPM+1),1.803,True,37.03,,95.11bC,immortalised,7.068
+AK9,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,2.171,log2(CPM+1),3.504,True,43.37,,95.6,immortalised,0
+AK9,pNF study,pn02.3,NF1+/+,pn02.3,2.574,log2(CPM+1),4.953,True,45.34,,02.3,primary,5.969
+AK9,pNF study,pn97.4,NF1+/+,pn97.4,3.01,log2(CPM+1),7.057,True,48.26,,97.4,primary,7.89
+AK9,pNF study,ipn02.3,NF1+/+,ipn02.3,2.791,log2(CPM+1),5.92,True,48.35,,02.3,immortalised,1.026
+AK9,pNF study,ipn97.4,NF1+/+,ipn97.4,2.545,log2(CPM+1),4.836,True,44.39,,97.4,immortalised,0
+AK9,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,2.974,log2(CPM+1),6.858,True,47.61,,95.11c,primary,8.004
+AK9,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,1.825,log2(CPM+1),2.542,True,40.85,,95.12B,primary,3.457
+AK9,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,1.603,log2(CPM+1),2.039,True,43.25,,95.12B,immortalised,0
+AK9,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,2.458,log2(CPM+1),4.496,True,45.26,,95.11c,immortalised,0
+AK7,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,0.03136,log2(TPM+1),0.02198,False,23.93,3.759,PT-KE06kr,,0
+AK7,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,2.205,log2(TPM+1),3.61,True,44.23,87.98,PT-coZfvw,,7.918
+AK7,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,0.4261,log2(TPM+1),0.3436,False,25.79,32.34,PT-PbChZp,,0
+AK7,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,2.746,log2(TPM+1),5.708,True,52.92,93.84,PT-DyxJsT,,0
+AK7,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,1.849,log2(TPM+1),2.603,True,42.73,81.91,PT-QHZXgr,,0
+AK7,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,0.2732,log2(TPM+1),0.2085,False,32.36,22.33,PT-nQk25T,,0
+AK7,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,1.107,log2(TPM+1),1.154,True,35.12,64.38,PT-qqzgSc,,0.853
+AK7,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,2.657,log2(TPM+1),5.309,True,47,92.88,PT-WTpRkW,,0.01227
+AK7,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,0.01123,log2(TPM+1),0.007815,False,16.7,2.142,PT-hmiIEB,,6.764
+AK7,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,0,log2(TPM+1),0,False,9.496,0.8304,PT-hmiIEB,,8.235
+AK7,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,0.308,log2(TPM+1),0.238,False,32.82,24.56,PT-ubIDP3,,0
+AK7,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,0,log2(TPM+1),0,False,13.38,0.8304,PT-RekgLs,,0
+AK7,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,0.4436,log2(CPM+1),0.36,False,34.1,,04.4,primary,8.071
+AK7,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,0.8524,log2(CPM+1),0.8055,False,34.97,,05.5,primary,8.294
+AK7,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,0.4912,log2(CPM+1),0.4056,False,33.38,,95.11bC,primary,8.188
+AK7,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,0.1766,log2(CPM+1),0.1302,False,27.92,,95.6,primary,0.1383
+AK7,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,0.7046,log2(CPM+1),0.6297,False,32.59,,04.4,immortalised,0.1245
+AK7,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),1.482,log2(CPM+1),1.794,True,40.34,,05.5,immortalised,8.513
+AK7,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),0.6993,log2(CPM+1),0.6238,False,35.59,,05.5,immortalised,6.236
+AK7,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,0.2857,log2(CPM+1),0.219,False,26.67,,95.11bC,immortalised,7.068
+AK7,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,0.2018,log2(CPM+1),0.1501,False,30.51,,95.6,immortalised,0
+AK7,pNF study,pn02.3,NF1+/+,pn02.3,0.6604,log2(CPM+1),0.5805,False,33.21,,02.3,primary,5.969
+AK7,pNF study,pn97.4,NF1+/+,pn97.4,1.283,log2(CPM+1),1.434,True,37.72,,97.4,primary,7.89
+AK7,pNF study,ipn02.3,NF1+/+,ipn02.3,0.3147,log2(CPM+1),0.2438,False,34.08,,02.3,immortalised,1.026
+AK7,pNF study,ipn97.4,NF1+/+,ipn97.4,2.383,log2(CPM+1),4.215,True,43.43,,97.4,immortalised,0
+AK7,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,1.225,log2(CPM+1),1.337,True,37.22,,95.11c,primary,8.004
+AK7,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,0.2714,log2(CPM+1),0.207,False,29.53,,95.12B,primary,3.457
+AK7,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,0.1057,log2(CPM+1),0.07604,False,29.93,,95.12B,immortalised,0
+AK7,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,0.3138,log2(CPM+1),0.243,False,32.87,,95.11c,immortalised,0
+TSGA10,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,1.876,log2(TPM+1),2.67,True,45.94,37.06,PT-KE06kr,,0
+TSGA10,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,2.735,log2(TPM+1),5.655,True,48.61,82.47,PT-coZfvw,,7.918
+TSGA10,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,2.157,log2(TPM+1),3.46,True,41.88,52.19,PT-PbChZp,,0
+TSGA10,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,3.014,log2(TPM+1),7.076,True,56.49,90.08,PT-DyxJsT,,0
+TSGA10,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,2.659,log2(TPM+1),5.314,True,49.72,80.42,PT-QHZXgr,,0
+TSGA10,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,1.366,log2(TPM+1),1.577,True,41.15,13.94,PT-nQk25T,,0
+TSGA10,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,2.769,log2(TPM+1),5.815,True,50.07,83.44,PT-qqzgSc,,0.853
+TSGA10,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,2.396,log2(TPM+1),4.265,True,44.11,66.56,PT-WTpRkW,,0.01227
+TSGA10,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,1.749,log2(TPM+1),2.361,True,41.1,29.33,PT-hmiIEB,,6.764
+TSGA10,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,1.86,log2(TPM+1),2.63,True,42.28,35.84,PT-hmiIEB,,8.235
+TSGA10,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,0.8652,log2(TPM+1),0.8216,False,37.93,2.71,PT-ubIDP3,,0
+TSGA10,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,1.117,log2(TPM+1),1.168,True,45.74,7.43,PT-RekgLs,,0
+TSGA10,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,1.004,log2(CPM+1),1.006,True,37.8,,04.4,primary,8.071
+TSGA10,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,1.737,log2(CPM+1),2.334,True,40.04,,05.5,primary,8.294
+TSGA10,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,1.785,log2(CPM+1),2.445,True,41.22,,95.11bC,primary,8.188
+TSGA10,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,1.081,log2(CPM+1),1.116,True,36.99,,95.6,primary,0.1383
+TSGA10,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,1.608,log2(CPM+1),2.048,True,38.93,,04.4,immortalised,0.1245
+TSGA10,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),1.091,log2(CPM+1),1.13,True,38.48,,05.5,immortalised,8.513
+TSGA10,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),0.7547,log2(CPM+1),0.6873,False,36.04,,05.5,immortalised,6.236
+TSGA10,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,2.118,log2(CPM+1),3.341,True,40.45,,95.11bC,immortalised,7.068
+TSGA10,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,0.8286,log2(CPM+1),0.776,False,36.94,,95.6,immortalised,0
+TSGA10,pNF study,pn02.3,NF1+/+,pn02.3,1.59,log2(CPM+1),2.01,True,39.12,,02.3,primary,5.969
+TSGA10,pNF study,pn97.4,NF1+/+,pn97.4,1.711,log2(CPM+1),2.274,True,40.15,,97.4,primary,7.89
+TSGA10,pNF study,ipn02.3,NF1+/+,ipn02.3,0.6167,log2(CPM+1),0.5334,False,37.94,,02.3,immortalised,1.026
+TSGA10,pNF study,ipn97.4,NF1+/+,ipn97.4,1.403,log2(CPM+1),1.644,True,38.16,,97.4,immortalised,0
+TSGA10,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,1.585,log2(CPM+1),2.001,True,39.06,,95.11c,primary,8.004
+TSGA10,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,0.7872,log2(CPM+1),0.7258,False,34.85,,95.12B,primary,3.457
+TSGA10,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,0.2846,log2(CPM+1),0.2181,False,34.42,,95.12B,immortalised,0
+TSGA10,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,0.7667,log2(CPM+1),0.7014,False,36.98,,95.11c,immortalised,0
+RPP21,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,5.673,log2(TPM+1),50.02,True,84.87,44.06,PT-KE06kr,,0
+RPP21,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,5.961,log2(TPM+1),61.29,True,85.96,62.72,PT-coZfvw,,7.918
+RPP21,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,5.011,log2(TPM+1),31.25,True,78.9,10.49,PT-PbChZp,,0
+RPP21,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,4.969,log2(TPM+1),30.33,True,83.67,9.397,PT-DyxJsT,,0
+RPP21,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,5.654,log2(TPM+1),49.34,True,86.87,43.18,PT-QHZXgr,,0
+RPP21,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,5.52,log2(TPM+1),44.88,True,84.13,33.44,PT-nQk25T,,0
+RPP21,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,5.886,log2(TPM+1),58.13,True,87.9,57.91,PT-qqzgSc,,0.853
+RPP21,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,5.638,log2(TPM+1),48.81,True,85.58,41.56,PT-WTpRkW,,0.01227
+RPP21,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,5.838,log2(TPM+1),56.22,True,85.6,54.94,PT-hmiIEB,,6.764
+RPP21,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,6.038,log2(TPM+1),64.72,True,87.1,67.31,PT-hmiIEB,,8.235
+RPP21,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,4.228,log2(TPM+1),17.74,True,69.99,2.01,PT-ubIDP3,,0
+RPP21,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,6.084,log2(TPM+1),66.85,True,93.87,70.45,PT-RekgLs,,0
+RPP21,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,2.901,log2(CPM+1),6.468,True,47.63,,04.4,primary,8.071
+RPP21,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,2.855,log2(CPM+1),6.237,True,47.06,,05.5,primary,8.294
+RPP21,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,2.629,log2(CPM+1),5.185,True,46.12,,95.11bC,primary,8.188
+RPP21,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,3.277,log2(CPM+1),8.693,True,51,,95.6,primary,0.1383
+RPP21,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,4.43,log2(CPM+1),20.56,True,58.49,,04.4,immortalised,0.1245
+RPP21,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),2.491,log2(CPM+1),4.623,True,45.36,,05.5,immortalised,8.513
+RPP21,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),3.526,log2(CPM+1),10.52,True,53.21,,05.5,immortalised,6.236
+RPP21,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,3.824,log2(CPM+1),13.16,True,51.29,,95.11bC,immortalised,7.068
+RPP21,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,3.015,log2(CPM+1),7.086,True,48.77,,95.6,immortalised,0
+RPP21,pNF study,pn02.3,NF1+/+,pn02.3,3.16,log2(CPM+1),7.937,True,50.28,,02.3,primary,5.969
+RPP21,pNF study,pn97.4,NF1+/+,pn97.4,2.567,log2(CPM+1),4.924,True,44.96,,97.4,primary,7.89
+RPP21,pNF study,ipn02.3,NF1+/+,ipn02.3,3.687,log2(CPM+1),11.88,True,54.4,,02.3,immortalised,1.026
+RPP21,pNF study,ipn97.4,NF1+/+,ipn97.4,3.78,log2(CPM+1),12.74,True,52.47,,97.4,immortalised,0
+RPP21,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,2.771,log2(CPM+1),5.825,True,46.05,,95.11c,primary,8.004
+RPP21,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,3.446,log2(CPM+1),9.897,True,52.36,,95.12B,primary,3.457
+RPP21,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,2.912,log2(CPM+1),6.526,True,52.43,,95.12B,immortalised,0
+RPP21,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,3.413,log2(CPM+1),9.648,True,52.3,,95.11c,immortalised,0
+PNMA3,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,0,log2(TPM+1),0,False,9.846,12.94,PT-KE06kr,,0
+PNMA3,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,0,log2(TPM+1),0,False,6.83,12.94,PT-coZfvw,,7.918
+PNMA3,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,2.915,log2(TPM+1),6.545,True,50.19,98.6,PT-PbChZp,,0
+PNMA3,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,0.1309,log2(TPM+1),0.09499,False,25.66,74.96,PT-DyxJsT,,0
+PNMA3,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,0.07971,log2(TPM+1),0.05681,False,23.96,70.37,PT-QHZXgr,,0
+PNMA3,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,0.03635,log2(TPM+1),0.02552,False,24.86,59.31,PT-nQk25T,,0
+PNMA3,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,0.1877,log2(TPM+1),0.1389,False,23.46,79.5,PT-qqzgSc,,0.853
+PNMA3,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,0.367,log2(TPM+1),0.2897,False,23.9,84.31,PT-WTpRkW,,0.01227
+PNMA3,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,0,log2(TPM+1),0,False,7.867,12.94,PT-hmiIEB,,6.764
+PNMA3,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,0.02404,log2(TPM+1),0.0168,False,20.84,52.97,PT-hmiIEB,,8.235
+PNMA3,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,0.05234,log2(TPM+1),0.03695,False,26.11,65.03,PT-ubIDP3,,0
+PNMA3,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,0,log2(TPM+1),0,False,13.38,12.94,PT-RekgLs,,0
+PNMA3,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,0.01146,log2(CPM+1),0.007976,False,19.11,,04.4,primary,8.071
+PNMA3,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,0.1391,log2(CPM+1),0.1012,False,25.72,,05.5,primary,8.294
+PNMA3,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,0.09153,log2(CPM+1),0.0655,False,25.08,,95.11bC,primary,8.188
+PNMA3,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,0.2503,log2(CPM+1),0.1894,False,29.68,,95.6,primary,0.1383
+PNMA3,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,1.203,log2(CPM+1),1.302,True,36.6,,04.4,immortalised,0.1245
+PNMA3,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),0.0407,log2(CPM+1),0.02861,False,22.59,,05.5,immortalised,8.513
+PNMA3,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),0.01657,log2(CPM+1),0.01155,False,19.72,,05.5,immortalised,6.236
+PNMA3,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,0.4622,log2(CPM+1),0.3776,False,29.34,,95.11bC,immortalised,7.068
+PNMA3,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,0.01031,log2(CPM+1),0.007169,False,19.52,,95.6,immortalised,0
+PNMA3,pNF study,pn02.3,NF1+/+,pn02.3,0.0655,log2(CPM+1),0.04645,False,22.13,,02.3,primary,5.969
+PNMA3,pNF study,pn97.4,NF1+/+,pn97.4,0.271,log2(CPM+1),0.2067,False,28.87,,97.4,primary,7.89
+PNMA3,pNF study,ipn02.3,NF1+/+,ipn02.3,0,log2(CPM+1),0,False,9.953,,02.3,immortalised,1.026
+PNMA3,pNF study,ipn97.4,NF1+/+,ipn97.4,1.994,log2(CPM+1),2.984,True,41.22,,97.4,immortalised,0
+PNMA3,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,0.02185,log2(CPM+1),0.01526,False,18.73,,95.11c,primary,8.004
+PNMA3,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,0.01631,log2(CPM+1),0.01137,False,17.92,,95.12B,primary,3.457
+PNMA3,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,0,log2(CPM+1),0,False,9.657,,95.12B,immortalised,0
+PNMA3,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,0.01829,log2(CPM+1),0.01276,False,21.46,,95.11c,immortalised,0
+TRIM26,DepMap MPNST,HS-PSS,MPNST without CRISPR,ACH-002065,5.177,log2(TPM+1),35.17,True,79.86,83.92,PT-KE06kr,,0
+TRIM26,DepMap MPNST,HS-Sch-2,MPNST with CRISPR,ACH-002066,4.593,log2(TPM+1),23.13,True,70.19,52.58,PT-coZfvw,,7.918
+TRIM26,DepMap MPNST,ST88-14,MPNST without CRISPR,ACH-002691,5.486,log2(TPM+1),43.8,True,84.05,92.48,PT-PbChZp,,0
+TRIM26,DepMap MPNST,S462,MPNST with CRISPR,ACH-002693,3.322,log2(TPM+1),8.998,True,60.67,4.065,PT-DyxJsT,,0
+TRIM26,DepMap MPNST,STS26T,MPNST without CRISPR,ACH-002695,3.646,log2(TPM+1),11.52,True,61.85,7.955,PT-QHZXgr,,0
+TRIM26,DepMap MPNST,MPNST-724,MPNST with CRISPR,ACH-002710,4.574,log2(TPM+1),22.82,True,73.22,51.18,PT-nQk25T,,0
+TRIM26,DepMap MPNST,NCC-MPNST1-C1,MPNST with CRISPR,ACH-002799,3.714,log2(TPM+1),12.13,True,61.52,9.747,PT-qqzgSc,,0.853
+TRIM26,DepMap MPNST,NCC-MPNST2-C1,MPNST with CRISPR,ACH-002800,3.883,log2(TPM+1),13.75,True,63.01,15.08,PT-WTpRkW,,0.01227
+TRIM26,DepMap MPNST,NCC-MPNST3-C1,MPNST with CRISPR,ACH-002801,5.073,log2(TPM+1),32.66,True,77.21,79.68,PT-hmiIEB,,6.764
+TRIM26,DepMap MPNST,NCC-MPNST3-X2-C1,MPNST without CRISPR,ACH-002802,5.117,log2(TPM+1),33.69,True,77.76,81.38,PT-hmiIEB,,8.235
+TRIM26,DepMap MPNST,sNF02.2,MPNST without CRISPR,ACH-003060,3.881,log2(TPM+1),13.73,True,65.63,14.86,PT-ubIDP3,,0
+TRIM26,DepMap MPNST,HS53T,MPNST without CRISPR,ACH-003676,2.987,log2(TPM+1),6.929,True,68.49,1.748,PT-RekgLs,,0
+TRIM26,pNF study,pNF04.4,pNF NF1-/-,pNF04.4,4.932,log2(CPM+1),29.52,True,69.12,,04.4,primary,8.071
+TRIM26,pNF study,pNF05.5,pNF NF1-/-,pNF05.5,4.939,log2(CPM+1),29.68,True,70.21,,05.5,primary,8.294
+TRIM26,pNF study,pNF95.11bC,pNF NF1-/-,pNF95.11bC,5.032,log2(CPM+1),31.72,True,71.01,,95.11bC,primary,8.188
+TRIM26,pNF study,pNF95.6,pNF NF1-/-,pNF95.6,4.771,log2(CPM+1),26.3,True,68.24,,95.6,primary,0.1383
+TRIM26,pNF study,ipNF04.4,pNF NF1-/-,ipNF04.4,5.42,log2(CPM+1),41.81,True,70.97,,04.4,immortalised,0.1245
+TRIM26,pNF study,ipNF05.5 (mixed clone),pNF NF1-/-,ipNF05.5 (mixed clone),5.092,log2(CPM+1),33.11,True,71.41,,05.5,immortalised,8.513
+TRIM26,pNF study,ipNF05.5 (single clone),pNF NF1-/-,ipNF05.5 (single clone),4.681,log2(CPM+1),24.65,True,67.24,,05.5,immortalised,6.236
+TRIM26,pNF study,ipNF95.11bC,pNF NF1-/-,ipNF95.11bC,5.701,log2(CPM+1),51.01,True,74.55,,95.11bC,immortalised,7.068
+TRIM26,pNF study,ipNF95.6,pNF NF1-/-,ipNF95.6,4.918,log2(CPM+1),29.23,True,69.4,,95.6,immortalised,0
+TRIM26,pNF study,pn02.3,NF1+/+,pn02.3,4.745,log2(CPM+1),25.81,True,68.52,,02.3,primary,5.969
+TRIM26,pNF study,pn97.4,NF1+/+,pn97.4,4.81,log2(CPM+1),27.06,True,68.08,,97.4,primary,7.89
+TRIM26,pNF study,ipn02.3,NF1+/+,ipn02.3,5.023,log2(CPM+1),31.51,True,69.06,,02.3,immortalised,1.026
+TRIM26,pNF study,ipn97.4,NF1+/+,ipn97.4,5.172,log2(CPM+1),35.04,True,67.86,,97.4,immortalised,0
+TRIM26,pNF study,pnNF95.11c,NF1+/- non-tumour,pnNF95.11c,4.838,log2(CPM+1),27.61,True,67.93,,95.11c,primary,8.004
+TRIM26,pNF study,pnNF95.12B,NF1+/- non-tumour,pnNF95.12B,4.819,log2(CPM+1),27.23,True,69.1,,95.12B,primary,3.457
+TRIM26,pNF study,sipnNF95.12B,NF1+/- non-tumour,sipnNF95.12B,4.253,log2(CPM+1),18.07,True,66.47,,95.12B,immortalised,0
+TRIM26,pNF study,ipnNF95.11c,NF1+/- non-tumour,ipnNF95.11c,4.908,log2(CPM+1),29.02,True,69.93,,95.11c,immortalised,0

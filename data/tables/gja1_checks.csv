@@ -1,0 +1,31 @@
+check,n_lines,value,note
+r of GJA1 mRNA with the programme score,1144,0.5114,50 genes
+r of GJA1 mRNA with the emt score,1144,0.3012,
+suspension lines that are Lymphoid or Myeloid,167,126.0,a count
+"mean rho, 38 shared genes: all lines, strata = lineage",1144,-0.1199,
+"mean rho, 38 shared genes: adherent lines",910,-0.1335,
+"mean rho, 38 shared genes: suspension lines",167,-0.0005,
+"mean rho, 38 shared genes: GJA1 log2(TPM+1) >= 1",682,-0.1199,
+"mean rho, 38 shared genes: GJA1 log2(TPM+1) >= 3",553,-0.1086,
+"mean rho, 38 shared genes: Avana-only lines",820,-0.1177,
+"mean rho, 38 shared genes: lines with a KY screen",254,-0.1458,
+"mean rho, 38 shared genes: lines without an Avana screen",103,-0.0837,
+"mean rho, 38 shared genes: strata = lineage x growth pattern",1144,-0.1124,
+"mean rho, 38 shared genes: strata = lineage x base medium",1144,-0.1133,
+"mean rho, 38 shared genes: strata = lineage x libraries of the line",1144,-0.1211,
+"mean rho, 38 shared genes: one lineage left out, weakest",1082,-0.1109,without Esophagus/Stomach; 19 lineages tried
+"mean rho, 38 shared genes: one lineage left out, strongest",1048,-0.1287,without Lymphoid; 19 lineages tried
+"mean rho, shared genes with >= 10% of lines dependent",1144,-0.1876,23 genes
+"mean rho, shared genes with < 10% of lines dependent",1144,-0.016,15 genes
+matched gene sets: mean of the mean rho,1144,0.0059,"5000 sets, one of the 100 nearest genes on fraction dependent, log within-lineage SD and mean effect per shared gene"
+matched gene sets: SD,1144,0.0104,"5000 sets, one of the 100 nearest genes on fraction dependent, log within-lineage SD and mean effect per shared gene"
+matched gene sets: lowest,1144,-0.0328,"5000 sets, one of the 100 nearest genes on fraction dependent, log within-lineage SD and mean effect per shared gene"
+matched gene sets: z of the 38 shared genes,1144,-12.0597,"5000 sets, one of the 100 nearest genes on fraction dependent, log within-lineage SD and mean effect per shared gene"
+statins: GJA1 vs statin sensitivity (-AUC),609,0.0953,"bootstrap over lines 2.5% +0.010, 97.5% +0.175; mean z AUC of lovastatin, fluvastatin, simvastatin; mean z effect of HMGCS1, HMGCR, MVK, PMVK, MVD, FDPS"
+statins: GJA1 vs mevalonate dependency (-effect),609,-0.1926,"bootstrap over lines 2.5% -0.276, 97.5% -0.110; mean z AUC of lovastatin, fluvastatin, simvastatin; mean z effect of HMGCS1, HMGCR, MVK, PMVK, MVD, FDPS"
+statins: statin sensitivity vs mevalonate dependency,609,0.1414,"bootstrap over lines 2.5% +0.051, 97.5% +0.222; mean z AUC of lovastatin, fluvastatin, simvastatin; mean z effect of HMGCS1, HMGCR, MVK, PMVK, MVD, FDPS"
+"statins: GJA1 vs statin sensitivity, given the programme",609,-0.011,"bootstrap over lines 2.5% -0.093, 97.5% +0.074; mean z AUC of lovastatin, fluvastatin, simvastatin; mean z effect of HMGCS1, HMGCR, MVK, PMVK, MVD, FDPS"
+"statins: GJA1 vs mevalonate dependency, given the programme",609,-0.2164,"bootstrap over lines 2.5% -0.296, 97.5% -0.132; mean z AUC of lovastatin, fluvastatin, simvastatin; mean z effect of HMGCS1, HMGCR, MVK, PMVK, MVD, FDPS"
+statins: programme vs statin sensitivity,609,0.2202,"bootstrap over lines 2.5% +0.142, 97.5% +0.301; mean z AUC of lovastatin, fluvastatin, simvastatin; mean z effect of HMGCS1, HMGCR, MVK, PMVK, MVD, FDPS"
+statins: programme vs mevalonate dependency,609,-0.0046,"bootstrap over lines 2.5% -0.092, 97.5% +0.080; mean z AUC of lovastatin, fluvastatin, simvastatin; mean z effect of HMGCS1, HMGCR, MVK, PMVK, MVD, FDPS"
+statins: GJA1: statin rho minus knockout rho,609,0.2879,"bootstrap over lines 2.5% +0.178, 97.5% +0.392; mean z AUC of lovastatin, fluvastatin, simvastatin; mean z effect of HMGCS1, HMGCR, MVK, PMVK, MVD, FDPS"

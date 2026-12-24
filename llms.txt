@@ -1,0 +1,168 @@
+# depmap-ferroptosis: results explorer data
+
+> DepMap Public 26Q3 CRISPR gene effect (Chronos) and expression for a ferroptosis gene set (138 screened genes) in 1,144 conventional (2D) cell lines.
+> For 58 anchors (55 selective targets, 3 composites): which mRNAs are higher in the lines that depend LESS on the anchor (the resistant end; a
+> tolerance gene is a resistant-end gene with p_fwer < 0.05).
+> The genes of an anchor are ranked by rho; p_fwer is a column, not a filter.
+> CTRP v2 response to four ferroptosis inducers (RSL3, ML210, ML162, erastin) against the same dependencies and mRNAs.
+> Expression of the targets, of their tolerance genes and of the first 50 mRNAs at either end of every anchor in 12 DepMap MPNST models and the 17 specimens of the pNF cell-line study
+> (9 pNF NF1-/-, 4 NF1+/+, 4 NF1+/- non-tumour).
+> GJA1 (connexin 43) mRNA against every gene dependency: read as a property of the pooled screen format, not as tolerance and not as ferroptosis.
+> Text files only (CSV with a header row, JSON), UTF-8, LF. CSV is RFC 4180: a cell that contains a comma is double-quoted (lines.csv,
+> cell_lines_by_target and others), so use a CSV parser and never split on commas; no cell contains a line break.
+> Every cell of data/tables and data/by_* is the cell text of a result table. data/effect.csv, data/effect_exceptions.csv, data/lines.csv,
+> data/gene_rho, data/drug_rho.csv and data/drug_thresholds.csv are derived (how is stated in their definitions).
+
+All paths are relative to this file. Definition of every column of every file: data/datapackage.json (machine-readable: "columns" keyed by table,
+"resources" with path, bytes, sha256, rows, source, key) and data/README.md (the same, readable). Read the conventions before quoting a number.
+
+## Conventions an agent must not get wrong
+
+- rho is a Spearman correlation within lineage. In tolerance files the line variable is -effect of the anchor; in CTRP files it is -AUC of the drug
+  (AUC: larger = LESS sensitive).
+- Sign: positive rho = mRNA higher in the MORE dependent (or MORE drug-sensitive) lines. The resistant end is the most NEGATIVE rho = mRNA higher in
+  the LESS dependent (or drug-resistant) lines. Do not read a negative rho as "lower in resistant lines".
+- Tolerance gene of an anchor = resistant end (rho < 0) AND p_fwer < 0.05 for that anchor. Their number is n_fwer05_resistant of
+  tolerance_anchors.csv (2,237 anchor-gene pairs; 12 anchors have none). Any other row at the resistant end is a resistant-end gene
+  inside the null, not a tolerance gene: tolerance_top lists 10 genes per end whatever their p_fwer (227 of its 580 resistant-end rows do
+  not pass). The sensitive end is "mRNA higher in more dependent lines".
+- Rank by rho; p_fwer is a column, not a filter. List the genes of an anchor by rank (rank_resistant / rank_sensitive) and give p_fwer beside
+  each; do not drop, hide or dim a row because of its p_fwer, and do not sort anchors into "has an answer / has none" by it. "Tolerance gene"
+  in the report = resistant end and p_fwer < 0.05, a label on a row, not the list. data/by_anchor/pnf_mpnst_ranked/<ANCHOR>.csv holds, for
+  every one of the 58 anchors, its first 50 resistant-end genes whatever their p_fwer and its tolerance genes beyond rank 50 (4,045 anchor-gene
+  pairs; 1,092 of the 2,900 rows with rank <= 50 are tolerance genes). data/by_anchor/pnf_mpnst_ranked_sensitive/<ANCHOR>.csv holds the
+  other end: its first 50 sensitive-end genes whatever their p_fwer (2,900 anchor-gene pairs).
+- Dependent = Chronos gene effect < -0.5; more negative = more dependent. A composite (SEC_AXIS, SREBP_SCD_AXIS, LAT1_AXIS) is a mean z of
+  members, not a gene effect: never call it a gene effect and never judge it against -0.5. Its rank among dependencies is 1 + the number of
+  genes beyond it, so it can share a rank with a gene.
+- Every anchor carries the label loss_is_ferroptosis: established | annotated suppressor | ambiguous | no. It is by annotation, not a result. Quote
+  it with the anchor: a tolerance gene of an anchor that is not "established" (annotated suppressor, ambiguous or no) is not a ferroptosis gene
+  by that fact. "no" includes FerrDb drivers (e.g. PGD): tolerating the loss of a driver says nothing about ferroptosis.
+- p_fwer is family-wise over the genes of ONE anchor or ONE drug (10,000 within-lineage shuffles), not over the 58 anchors. Its floor is 1/10001,
+  written 9.999e-05: report it as "<= 1e-4", never as an exact p. null_max_q95 (tolerance_anchors.csv) is the |rho| a gene must exceed. Numbers
+  are written with 4 significant digits and trailing zeros dropped (0.136 is 0.1360): at the threshold decide by the p_fwer cell.
+- One result, not six: GPX4, SEPSECS, PSTK, EEFSEC and their composite SEC_AXIS, plus SEPHS2 (not a member of SEC_AXIS, but its effect correlates
+  0.61 with it), are one correlated selenocysteine-GPX4 axis. A gene found for several of them is not confirmed several times.
+- RSL3, ML210 and ML162 are one measurement (three GPX4 inhibitors, AUCs correlated 0.86 to 0.90, Spearman within lineage, RNA set); GPX4I is
+  their mean z-scored AUC. Erastin is weak: less range, no dependency at p_fwer < 0.05, and a smaller rho for the selenocysteine-GPX4 dependencies.
+- Two estimators. rho, rank*, p_fwer, n_fwer05_* are the main one (centre on the lineage mean, then rank): quote these unless asked otherwise.
+  Columns ending _rank_first rank first, then centre; they differ in the second decimal and can swap neighbours (GPX4: SCARB1 is rank 1 by rho,
+  AIFM2 by rho_rank_first).
+- Robustness columns (tolerance_top): holds_all_variants = same sign and nominal p < 0.05 in all 23 re-analyses of the same lines. They are
+  sensitivity checks of one association, not replications; most failures are in the 254-line ky_screened subset. weakest_variant is the variant
+  with the smallest |rho|, not necessarily one that fails. reverse_rank = rank of the anchor among 17,085 dependencies for that mRNA. core =
+  p_fwer and p_fwer_rank_first < 0.05, holds_all_variants and reverse_rank <= 10.
+- sgRNA library (lines.csv library): Avana only | Avana + KY | KY only | CD only | other. ky_screened = at least one KY screen (254 lines), not
+  "KY only" (57). Library is a batch variable of the GPX4 effect (wider spread in KY-screened lines); this is stated for GPX4 only.
+- Rank denominators: mRNAs among 15,548 expressed genes; dependencies against a drug among 17,786 screened genes; reverse_rank among 17,085.
+- MPNST and pNF columns are descriptive (expressed or not); these lines cannot test tolerance. Different assays: DepMap is log2(TPM+1), the pNF
+  study is log2(CPM+1) of counts that are not length-normalised. Never compare a level across the two; only within-sample percentiles are
+  comparable, and those carry the assay difference. DepMap files the MPNST models under the lineage Peripheral Nervous System, where the AIFM2
+  association with SEC_AXIS has the opposite sign (rho_pns of tolerance_top.csv). This holds at both ends of an anchor; the MPNST models and
+  the pNF specimens are each read on their own.
+- pnf_lookup (pnf_mpnst_ranked, pnf_mpnst_ranked_sensitive): the pNF table has symbols only, older than those of DepMap. Every gene among the
+  first 50 of either end of an anchor was looked up by Entrez id: symbol = in the pNF table under its DepMap symbol; alias = found under
+  an older symbol; not in table = looked up, no pNF symbol; ambiguous = an alias is a pNF symbol but no single row can be taken; not looked
+  up = in none of the lists (no row with rank <= 50). Rows, resistant end: symbol 3,913, alias 78, not in table 53, ambiguous 1, not looked up 0; sensitive end:
+  symbol 2,809, alias 51, not in table 37, ambiguous 3, not looked up 0. found_in_pnf is True for symbol and alias only. For the other values there is no pNF value:
+  say "not in the pNF table" or "ambiguous in the pNF table", never "not expressed". An alias gene that is not a panel gene has its pNF
+  values and pnf_n_expressed, and no within-sample percentile in either set (wp_mpnst, wp_pnf empty).
+- The replication-dependent histone genes (cluster symbols H2ACn, H2BCn, H4Cn) found under an alias (H2AC8, H2BC15, H2BC9, H4C11, H2BC4,
+  H2BC8) read much higher in the pNF table than in DepMap, as the whole histone family does there: the identity is confirmed; do not read
+  the difference as biology. This does not apply to the other histone genes found under an alias (H1-10, H3-3A, MACROH2A2).
+- The associations are correlations of about 0.2 across cell lines; no gene was tested by perturbation. Counts of genes at p_fwer < 0.05 are one
+  expression programme per anchor, not a number of independent genes.
+- GJA1 (data/tables/gja1_*.csv, report section 13): rho of GJA1 mRNA with -effect within lineage; negative = GJA1 mRNA higher in the lines that
+  depend LESS on the gene. Read the association as a property of the pooled screen format (a knockout cell grows among cells that keep the
+  gene), not as tolerance and not as ferroptosis: GJA1 at the less dependent end of TFRC, DHFR, PGD, HMGCR or DHODH does not say that the
+  cell tolerates the loss. Transfer through gap junctions is inferred, not tested (correlations only: no perturbation of GJA1, no
+  co-culture). Gene sets whose class ends in "post hoc" and the statin test (the "statins:" rows of gja1_checks.csv) were added after the
+  tables were read; shared, control and other were fixed before. Limits to state with a cell: seen in adherent lines only (about 0 in
+  suspension lines); the shared genes that are dependencies of < 10% of lines carry no association, so glutathione and amino-acid synthesis
+  cannot be read; GUK1, RRM1, RRM2 and GGPS1 make small molecules and show nothing; no other connexin shows it; GJA1 is the strongest
+  single mRNA, not the only predictor; for some anchors (KEAP1, FDFT1, CDH1) the rho goes to 0 given the programme and belongs to the
+  co-expressed programme. These cells are rounded to 4 decimals and a rank is written with
+  a decimal (1.0 = rank 1): rank of GJA1 among 15,548 expressed mRNAs, of a dependency among 17,085 genes, 1 = the most negative rho.
+- An empty cell means not computed or not applicable (see the column's description), never zero. Print cell text as it is; do not round again.
+
+## Which file answers which question
+
+- Which ferroptosis genes are dependencies, and which are selective? data/tables/gene_ranking.csv
+- The 58 anchors, their label, lines, null threshold, number of tolerance genes (n_fwer05_resistant): data/tables/tolerance_anchors.csv
+- Both ends of one anchor (first 100 genes of each end and every gene with p_fwer < 0.05 in either estimator, so a row beyond rank 100 can
+  have p_fwer >= 0.05); its tolerance genes are the rows with rho < 0 and p_fwer < 0.05: data/by_anchor/tolerance_expression/<ANCHOR>.csv
+- The 10 genes at each end of one anchor (listed whatever their p_fwer) with their robustness summary: data/by_anchor/tolerance_top/<ANCHOR>.csv
+  (all anchors: data/tables/tolerance_top.csv)
+- Each of those genes under every variant of the analysis: data/by_anchor/tolerance_checks/<ANCHOR>.csv
+- Is the anchor the dependency most associated with that mRNA (reverse direction)? data/by_anchor/tolerance_reverse/<ANCHOR>.csv
+- rho of ANY expressed gene with every anchor and drug: data/gene_rho/<NNN>.csv (resolve the gene below); with the 5 drug variables only, every
+  gene in one file, the same cell text: data/drug_rho.csv
+- A named gene (AIFM2, SCD, SLC7A11, ...) across all 58 anchors: data/tables/controls_named_genes.csv
+- Controls per anchor and per top gene (target mRNA partialled out, sgRNA library, non-dependent lines): data/tables/controls_anchors.csv,
+  data/tables/controls_top_genes.csv
+- Is a dependency associated with drug sensitivity? data/tables/ctrp_dependency.csv; in line subsets: data/tables/controls_ctrp_dependency.csv
+- Which mRNAs go with drug resistance? data/tables/ctrp_expression.csv; subsets: data/tables/controls_ctrp_expression.csv; is it particular to
+  the inducers: data/tables/ctrp_compound_specificity.csv
+- Does loss of an anchor behave like the drug? data/tables/ctrp_anchor_agreement.csv; its top genes against each drug:
+  data/by_anchor/ctrp_tolerance_genes/<ANCHOR>.csv
+- Smallest |rho| that passed p_fwer < 0.05 per drug variable: data/drug_thresholds.csv. A display aid, NOT the shuffle quantile: a rho just
+  below it is undecided unless the gene has a p_fwer cell in ctrp_expression.csv / ctrp_dependency.csv; empty = nothing passed (erastin
+  dependencies).
+- CTRP cell lines, their DepMap match and AUCs: data/tables/ctrp_lines.csv
+- Most and least dependent lines of one gene-set gene (with rank): data/by_target/cell_lines_by_target/<GENE>.csv; lineage enrichment:
+  data/by_target/lineage_by_target/<GENE>.csv
+- Gene effect of every cohort line for the 138 genes, and the mean z of members of the 3 composites: data/effect.csv (wide; one row per
+  ModelID; 4 decimals, the result tables print 4 significant digits); the lines: data/lines.csv
+- Is a line dependent on a gene? Cell text of data/effect.csv < -0.5, unless the cell is listed in data/effect_exceptions.csv (the threshold
+  was applied before rounding). Counts of dependent lines: n_dependent of data/tables/gene_ranking.csv. Never for a composite.
+- Sensitive-against-resistant expression contrast per target: data/tables/de_summary.csv
+- Dependencies that go with or against GPX4, SEC_AXIS, SCD: data/tables/dependency_partners_genomewide.csv
+- Effect of sgRNA library, medium, growth pattern on the dependency: data/tables/annotation_effects.csv
+- Are the targets expressed in MPNST / pNF (medians, number of samples expressing), and do MPNST lines depend on them?
+  data/tables/pnf_mpnst_targets.csv, data/tables/pnf_mpnst_dependency.csv
+- The first 50 resistant-end genes of one anchor (whatever their p_fwer) and its tolerance genes, by rank, with rho, p_fwer and their
+  expression in MPNST / pNF (lines expressing, median within-sample percentile): data/by_anchor/pnf_mpnst_ranked/<ANCHOR>.csv; the same genes
+  per model and specimen, in the same gene order: data/by_anchor/pnf_mpnst_lines/<ANCHOR>.csv. All 58 anchors have these two files.
+- The first 50 sensitive-end genes of one anchor (mRNA higher in the MORE dependent lines; whatever their p_fwer), by rank, with rho, p_fwer
+  and the same expression columns: data/by_anchor/pnf_mpnst_ranked_sensitive/<ANCHOR>.csv; the same genes per model and specimen, in the same
+  gene order: data/by_anchor/pnf_mpnst_lines_sensitive/<ANCHOR>.csv. All 58 anchors have these two files.
+- Was a gene matched to the pNF table, and how (DepMap symbol, older symbol, not in the table, ambiguous)? pnf_lookup of those two ranked
+  files.
+- Tolerance genes only, with every expression column: data/by_anchor/pnf_mpnst_tolerance_all/<ANCHOR>.csv. 46 anchors have this file; the
+  12 without a tolerance gene have none (COQ2, FTH1, GSTP1, LPCAT3, MAP1LC3B, PLA2G6, PRDX6, SLC25A1, SLC38A1, SMURF2, TF, VDAC2): a missing file means "no gene with p_fwer < 0.05 at the
+  resistant end", not an error and not "no ranking" (their ranked genes are in pnf_mpnst_ranked).
+- The 29 MPNST models and pNF-study specimens (patient, NF1, SOX10): data/tables/pnf_mpnst_samples.csv; the 68-gene panel:
+  data/tables/pnf_mpnst_expression.csv
+- One gene in one MPNST model or pNF specimen (value, unit, expressed). A panel gene (the 68 of pnf_mpnst_expression.csv, among them the targets
+  themselves: GPX4, TXNRD1, SLC7A11 ...): data/tables/pnf_mpnst_lines.csv. A ranked gene (first 50 of either end of an anchor, or a tolerance
+  gene): data/by_anchor/pnf_mpnst_lines/<ANCHOR>.csv (resistant end) or data/by_anchor/pnf_mpnst_lines_sensitive/<ANCHOR>.csv (sensitive end) of
+  ANY anchor that lists it (the rows of a gene are the same in every file). Any other gene has
+  no per-sample value here; every target has its summaries in data/tables/pnf_mpnst_targets.csv. Quote `value` with `unit` (log2(TPM+1) or log2(CPM+1)); `linear` is TPM or CPM; expressed =
+  linear >= 1.
+- GJA1 mRNA against each of the 58 anchors (rho, rank of GJA1 among the expressed mRNAs, the same given the EMT score, the programme, 10
+  expression PCs; adherent lines; gene effect (a composite: mean z of members) in the high against the low third of GJA1):
+  data/tables/gja1_targets.csv
+- GJA1 mRNA against the dependencies of a gene set (purine, pyrimidine, mevalonate ...; controls; post hoc producer / consumer sets):
+  data/tables/gja1_sets.csv
+- GJA1 mRNA against every gene dependency (17,085 genes, most negative rho first): data/tables/gja1_dependencies.csv
+- Is GJA1 the only mRNA with this association (every expressed mRNA on the same 38 dependencies; the other connexins)?
+  data/tables/gja1_gene_ranking.csv
+- Does the GJA1 association hold in line subsets, other strata, against matched gene sets, and for statins against knockout?
+  data/tables/gja1_checks.csv; the 50 genes of the programme: data/tables/gja1_programme.csv
+
+<ANCHOR> is a value of the column anchor of data/tables/tolerance_anchors.csv (58, e.g. GPX4, SEC_AXIS). <GENE> is a value of the column gene of
+data/tables/gene_ranking.csv (138). File names are the values, unchanged.
+
+## Resolve a gene to its gene_rho chunk
+
+1. Load data/genes.json: {"chunk_size": 256, "genes": [...15,548 expressed gene symbols, sorted...]}.
+2. i = index of the symbol in "genes" (0-based; absent = the gene is not expressed in the cohort and has no rho).
+3. Chunk = floor(i / chunk_size); file = data/gene_rho/<chunk as 3 digits>.csv (000 to 060); the row whose first cell is the symbol.
+4. Columns: gene, the 58 anchors in the order of tolerance_anchors.csv, then drug_RSL3, drug_ML210, drug_ML162, drug_erastin, drug_GPX4I.
+   Row i of data/drug_rho.csv is the same gene (rows in the order of "genes").
+
+## Source
+
+Analysis repository `depmap-ferroptosis`: methods and definitions in README.md and docs/report.md (sections 10, 11, 12, 13), column definitions in
+the docstrings of scripts/14_tolerance.py, 15_ctrp.py, 16_pnf_mpnst.py, 17_controls.py, 18_pnf_mpnst_lines.py, 19_gja1.py. Data: DepMap Public 26Q3 (CC BY 4.0), CTRP v2, pNF cell line
+RNA-seq (Synapse syn22351884). This folder is written by scripts/site_export.py and checked by scripts/site_check.py.

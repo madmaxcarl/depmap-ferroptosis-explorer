@@ -1,0 +1,21 @@
+anchor,loss_is_ferroptosis,gene,end,rho,rank,p_fwer,rho_rank_first,rank_rank_first,p_fwer_rank_first,weakest_variant,rho_weakest,p_weakest,worst_rank,worst_rank_variant,n_variants,n_variants_p05_same_sign,holds_all_variants,n_variants_same_sign,n_variants_500,n_variants_500_p05_same_sign,holds_all_variants_500,n_lineages,n_lineages_same_sign,n_lineages_p05_same_sign,rho_pns,p_pns,reverse_rank,reverse_n_genes
+PRDX1,annotated suppressor,PRDX2,resistant,-0.3772,1,9.999e-05,-0.3396,1,9.999e-05,without_top20_influential,-0.3451,5.16e-32,1,lineage_x_growth_pattern,23,23,True,23,21,21,True,18,18,9,-0.1171,0.4719,1,17085
+PRDX1,annotated suppressor,SYTL1,resistant,-0.1802,2,0.0002,-0.1972,2,9.999e-05,partial_emt_nrf2,-0.1168,9.327e-05,23,ky_screened,23,23,True,23,21,21,True,18,16,1,-0.1711,0.2911,10,17085
+PRDX1,annotated suppressor,SACK1H,resistant,-0.166,3,0.0021,-0.1721,4,0.0002,partial_emt,-0.1044,0.0004776,142,ky_screened,23,23,True,23,21,21,True,18,15,3,0.07844,0.6304,16,17085
+PRDX1,annotated suppressor,RNF208,resistant,-0.1625,4,0.0031,-0.1675,6,0.0002,ky_screened,-0.108,0.09779,475,ky_screened,23,22,False,23,21,21,True,18,15,4,0.2064,0.2014,4,17085
+PRDX1,annotated suppressor,SAMD10,resistant,-0.1577,5,0.005899,-0.1732,3,9.999e-05,without_top20_influential,-0.1117,0.0002121,103,stranded_only,23,23,True,23,21,21,True,18,15,4,0.09081,0.5774,3,17085
+PRDX1,annotated suppressor,LRRC61,resistant,-0.1572,6,0.006599,-0.1566,11,0.0016,without_top20_influential,-0.1061,0.0004364,36,without_top20_influential,23,23,True,23,21,21,True,,,,,,3,17085
+PRDX1,annotated suppressor,BIK,resistant,-0.1567,7,0.006799,-0.1638,8,0.0004,partial_emt_nrf2,-0.1025,0.0006102,53,stranded_only,23,23,True,23,21,21,True,,,,,,9,17085
+PRDX1,annotated suppressor,ZNF554,resistant,-0.1526,8,0.0117,-0.1476,21,0.008999,without_top20_influential,-0.1113,0.0002212,199,ky_screened,23,23,True,23,21,21,True,,,,,,2,17085
+PRDX1,annotated suppressor,ESRP2,resistant,-0.1519,9,0.0134,-0.1596,10,0.0007999,partial_emt,-0.08092,0.006863,616,ky_screened,23,22,False,23,21,21,True,,,,,,21,17085
+PRDX1,annotated suppressor,CAMSAP3,resistant,-0.1517,10,0.0134,-0.1706,5,0.0002,partial_emt_nrf2,-0.07783,0.009353,203,partial_emt_nrf2,23,23,True,23,21,21,True,,,,,,43,17085
+PRDX1,annotated suppressor,NAV3,sensitive,0.2059,1,9.999e-05,0.1984,1,9.999e-05,partial_emt_nrf2,0.1478,7.243e-07,305,ky_screened,23,23,True,23,21,21,True,18,16,7,0.12,0.4608,11,17085
+PRDX1,annotated suppressor,MPP4,sensitive,0.1759,2,0.0003,0.1524,17,0.0039,without_top20_influential,0.1233,4.238e-05,262,ky_screened,23,23,True,23,21,21,True,18,14,7,0.3322,0.03626,16,17085
+PRDX1,annotated suppressor,IL31RA,sensitive,0.1702,3,0.0007999,0.1405,36,0.0307,ky_screened,0.06971,0.2862,4256,ky_screened,23,22,False,23,21,21,True,18,15,4,0.2631,0.101,27,17085
+PRDX1,annotated suppressor,KCTD4,sensitive,0.1669,4,0.0019,0.1426,31,0.0233,ky_screened,0.06883,0.2924,4317,ky_screened,23,22,False,23,21,21,True,18,13,5,0.4334,0.005208,3,17085
+PRDX1,annotated suppressor,NNMT,sensitive,0.1653,5,0.0024,0.1667,5,0.0002,partial_emt_nrf2,0.1047,0.0004669,200,ky_screened,23,23,True,23,21,21,True,18,15,3,0.1618,0.3187,41,17085
+PRDX1,annotated suppressor,DOCK10,sensitive,0.1648,6,0.0026,0.1551,12,0.0025,without_top20_influential,0.1107,0.0002393,89,unstranded_only,23,23,True,23,21,21,True,,,,,,9,17085
+PRDX1,annotated suppressor,PLEKHO2,sensitive,0.1637,7,0.0029,0.175,3,9.999e-05,partial_emt_nrf2,0.1116,0.0001898,762,ky_screened,23,23,True,23,21,21,True,,,,,,19,17085
+PRDX1,annotated suppressor,IL13RA2,sensitive,0.1635,8,0.003,0.1249,91,0.2493,ky_screened,0.038,0.5613,6670,ky_screened,23,22,False,23,21,21,True,,,,,,2,17085
+PRDX1,annotated suppressor,CCN2,sensitive,0.1547,9,0.008999,0.1776,2,9.999e-05,partial_emt_nrf2,0.09581,0.001366,167,stranded_only,23,23,True,23,21,21,True,,,,,,33,17085
+PRDX1,annotated suppressor,LOXL2,sensitive,0.152,10,0.0129,0.1507,19,0.0049,partial_emt_nrf2,0.07465,0.0127,623,ky_screened,23,23,True,23,21,21,True,,,,,,99,17085
