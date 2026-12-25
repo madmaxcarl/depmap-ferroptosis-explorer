@@ -205,13 +205,12 @@
       if (rest.length) groups.push({ label: NOT_SEL, rows: rest });
       var files = [want.anchors, want.rank, want.agr, want.tg, want.thr];
       set("<h1>Targets</h1>" +
-        '<p class="intro">This site reads DepMap Public 26Q3 CRISPR screens for a ferroptosis gene set. For each target ' +
-        "(a gene, or a composite such as the selenocysteine axis around GPX4) it shows which cell lines depend on it and which mRNAs " +
-        "are higher in the lines that depend less or more, ranked by within-lineage Spearman correlation. Each mRNA is also shown " +
-        "against response to GPX4 inhibitors (CTRP v2) and by its expression in MPNST models and plexiform neurofibroma (pNF) specimens. " +
-        'A separate view covers <a href="#/gja1">GJA1</a> (connexin 43), whose mRNA goes with weaker dependency on enzymes that make ' +
-        "small metabolites. Everything here is correlation across cell lines; nothing was tested by perturbation. " +
-        "Click a target to open it; point at a column header for what the number means.</p>" +
+        '<div class="intro"><p><b>Which cancer cell lines need a ferroptosis gene, and what is different about the ones that do not?</b></p>' +
+        "<ul><li>Pick a gene from the list below (a target).</li>" +
+        "<li>You get two gene lists: genes expressed higher in the cell lines that do not need the target, and genes expressed higher in the lines that do.</li>" +
+        "<li>Each listed gene also shows whether it is expressed in MPNST and plexiform neurofibroma (pNF) cells, and whether GPX4-inhibitor drugs agree.</li></ul>" +
+        "<p>Data: DepMap CRISPR knockout screens and CTRP drug response. These are correlations across cell lines, not experiments. " +
+        "Point at a column name to see what the number means.</p></div>" +
         '<p class="opts">' + toggle(route, "all", null, "selective targets and composites", !all) + " " +
         toggle(route, "all", "1", "all " + (d.rank ? d.rank.rows.length + " " : "") + "gene-set genes", all) + "</p>" +
         App.renderTable({ cols: cols, groups: groups, cls: "click", file: files, help: { thr: thrOf(thr) }, hint: true,
