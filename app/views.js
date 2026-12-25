@@ -205,10 +205,10 @@
       if (rest.length) groups.push({ label: NOT_SEL, rows: rest });
       var files = [want.anchors, want.rank, want.agr, want.tg, want.thr];
       set("<h1>Targets</h1>" +
-        '<div class="intro"><p><b>Which cancer cell lines need a ferroptosis gene, and what is different about the ones that do not?</b></p>' +
+        '<div class="intro"><p><b>Which cancer cell lines depend on a ferroptosis gene for viability, and what distinguishes the lines that do not?</b></p>' +
         "<ul><li>Pick a gene from the list below (a target).</li>" +
-        "<li>You get two gene lists: genes expressed higher in the cell lines that do not need the target, and genes expressed higher in the lines that do.</li>" +
-        "<li>Each listed gene also shows whether it is expressed in MPNST and plexiform neurofibroma (pNF) cells, and whether GPX4-inhibitor drugs agree.</li></ul>" +
+        "<li>You get two gene lists: mRNAs higher in the less dependent lines (knockout costs little viability), and mRNAs higher in the more dependent lines.</li>" +
+        "<li>Each listed mRNA also shows whether it is expressed in MPNST and plexiform neurofibroma (pNF) cells, and whether sensitivity to GPX4 inhibitors agrees.</li></ul>" +
         "<p>Data: DepMap CRISPR knockout screens and CTRP drug response. These are correlations across cell lines, not experiments. " +
         "Point at a column name to see what the number means.</p></div>" +
         '<p class="opts">' + toggle(route, "all", null, "selective targets and composites", !all) + " " +

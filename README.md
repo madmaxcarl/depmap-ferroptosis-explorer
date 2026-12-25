@@ -2,11 +2,11 @@
 
 Site: https://madmaxcarl.github.io/depmap-ferroptosis-explorer/
 
-**Which cancer cell lines need a ferroptosis gene, and what is different about the ones that do not?**
+**Which cancer cell lines depend on a ferroptosis gene for viability, and what distinguishes the lines that do not?**
 
 - Pick a gene from the list (a target).
-- You get two gene lists: genes expressed higher in the cell lines that do not need the target, and genes expressed higher in the lines that do.
-- Each listed gene also shows whether it is expressed in MPNST and plexiform neurofibroma (pNF) cells, and whether GPX4-inhibitor drugs agree.
+- You get two gene lists: mRNAs higher in the less dependent lines (knockout costs little viability), and mRNAs higher in the more dependent lines.
+- Each listed mRNA also shows whether it is expressed in MPNST and plexiform neurofibroma (pNF) cells, and whether sensitivity to GPX4 inhibitors agrees.
 
 Data: DepMap CRISPR knockout screens and CTRP drug response. These are correlations across cell lines, not experiments.
 
