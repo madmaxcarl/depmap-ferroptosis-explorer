@@ -5,6 +5,8 @@
   --chip-est: #1b1d21; --chip-est-fg: #ffffff;
   /* squares: MPNST and pNF fills; the border is the darker or lighter tone that keeps 3:1 against the page */
   --mp: #00b894; --mp-line: #008f72; --pn: #6a4ce2; --pn-line: #6a4ce2;
+  /* the two ends, in the methods view only: resistant = mRNA higher where the lines depend less */
+  --res: #6a4ce2; --sen: #00835f;
   --top: 58px;   /* height of the sticky header; main.js sets the measured value */
 }
 @media (prefers-color-scheme: dark) {
@@ -13,6 +15,7 @@
     --link: #8fb8f0; --val: #7ea9e0; --grey: #747b86; --tick: #f08a80; --hl: #ffa94d; --dep: #7b828c;
     --chip-est: #e4e6ea; --chip-est-fg: #16181c;
     --mp-line: #00b894; --pn-line: #8f78f0;
+    --res: #a890f5; --sen: #2cc08e;
   }
 }
 * { box-sizing: border-box; }
@@ -157,3 +160,22 @@ svg.axis text { font-size: 10px; fill: var(--dim); }
 .intro p { margin: 4px 0; }
 .intro ul { margin: 4px 0 6px; padding-left: 20px; }
 .intro li { margin: 3px 0; }
+
+/* ---- methods view (#/methods): the animation, its transport and its legend ---- */
+#mstage { position: relative; margin: 8px 0 6px; }
+#mcv { display: block; width: 100%; height: 300px; border: 1px solid var(--line); border-radius: 3px; background: var(--bg); }
+#mtag { position: absolute; top: 9px; left: 11px; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; pointer-events: none; }
+button.tg.mt { font: inherit; color: var(--fg); background: var(--bg); cursor: pointer; }
+button.tg.mt:hover { border-color: var(--dim); }
+button.tg.mt.on { background: var(--band); border-color: var(--dim); }
+#mplay { min-width: 64px; font-weight: 600; }
+.mprog { flex: 1 1 90px; min-width: 60px; height: 3px; align-self: center; background: var(--band); border-radius: 2px; overflow: hidden; }
+.mprog i { display: block; height: 100%; width: 0; background: var(--dim); }
+#mread { margin-top: 10px; }
+#mread > div { flex: 1 1 420px; }
+#mbody { font-size: 13px; max-width: 640px; margin: 0; }
+#mfacts { margin-top: 2px; }
+#mfacts dt { font-size: 11px; }
+.mk { display: inline-block; width: 9px; height: 9px; border-radius: 2px; vertical-align: 0; }
+.mk.res { background: var(--res); }
+.mk.sen { background: var(--sen); }

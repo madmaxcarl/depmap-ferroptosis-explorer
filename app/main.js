@@ -36,7 +36,8 @@
     }
     App.keep = same;
     var fn = App.views[r.view];
-    document.title = (fn && r.arg ? r.arg + " - " : fn ? (r.view === "gja1" ? "GJA1 - " : "") : "Not available - ") + TITLE;
+    var vt = { gja1: "GJA1 - ", methods: "Methods - " };
+    document.title = (fn && r.arg ? r.arg + " - " : fn ? (vt[r.view] || "") : "Not available - ") + TITLE;
     if (!fn) {
       restoring = false;
       byId("view").innerHTML = "<h1>Not available</h1><p class=\"na\">no view named " + esc(r.arg || r.view) + '. <a href="#/">Targets</a></p>';

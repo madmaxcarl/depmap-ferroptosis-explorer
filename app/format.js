@@ -44,7 +44,7 @@
   App.isTrue = function (s) { return s === "True" || s === "true" || s === "TRUE"; };
 
   /* ---- routes: #/<view>/<arg>?<key>=<value>&... ; every part passes through encodeURIComponent ---- */
-  App.VIEWS = ["targets", "target", "gene", "line", "drugs", "gja1", "about"];
+  App.VIEWS = ["targets", "target", "gene", "line", "drugs", "gja1", "methods", "about"];
 
   App.buildRoute = function (view, arg, params) {
     var h = "#/";

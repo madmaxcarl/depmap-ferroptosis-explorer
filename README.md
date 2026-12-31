@@ -12,4 +12,4 @@ Data: DepMap CRISPR knockout screens and CTRP drug response. These are correlati
 
 - Page: `index.html`, `app/`. Plain HTML and JavaScript, no build step.
 - Data: `data/` (CSV and JSON; index and column definitions in `data/datapackage.json` and `data/README.md`). For an AI reader: start with `llms.txt`.
-- Generated from the analysis repository at commit f9f84b8. Do not edit here.
+- Generated from the analysis repository at commit c8fe071. Do not edit here.
