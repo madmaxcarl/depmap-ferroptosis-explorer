@@ -34,7 +34,7 @@
     return m[1] + digits + (rest ? "." + rest : "") + "%";
   };
 
-  /* a rank that a table writes with a decimal ("10.0", scripts/19_gja1.py) is shown as the integer ("10"); every other cell as it is */
+  /* a rank that a table writes with a decimal ("10.0", scripts/19_gja1.py, scripts/22_erbb3.py) is shown as the integer ("10"); every other cell as it is */
   App.rankText = function (s) {
     if (s === undefined || s === null) return "";
     var m = /^(\d+)\.0$/.exec(String(s));
@@ -44,7 +44,7 @@
   App.isTrue = function (s) { return s === "True" || s === "true" || s === "TRUE"; };
 
   /* ---- routes: #/<view>/<arg>?<key>=<value>&... ; every part passes through encodeURIComponent ---- */
-  App.VIEWS = ["targets", "target", "gene", "line", "drugs", "gja1", "methods", "about"];
+  App.VIEWS = ["targets", "target", "gene", "line", "drugs", "gja1", "erbb3", "methods", "about"];
 
   App.buildRoute = function (view, arg, params) {
     var h = "#/";

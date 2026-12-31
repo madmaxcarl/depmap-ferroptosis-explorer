@@ -1,0 +1,88 @@
+check,n_lines,value
+"Sec axis, ERBB3: avana_only against ky_screened, difference of Fisher z over its SE",1074,-2.6895
+"Sec axis, ERBB3: avana_only against ky_with_avana, difference of Fisher z over its SE",1017,-2.2672
+"Sec axis, ERBB3: avana_only against ky_without_avana, difference of Fisher z over its SE",877,-0.5394
+"Sec axis, emt score: avana_only against ky_screened, difference of Fisher z over its SE",1074,2.1624
+"Sec axis, emt score: avana_only against ky_with_avana, difference of Fisher z over its SE",1017,1.861
+"Sec axis, emt score: avana_only against ky_without_avana, difference of Fisher z over its SE",877,0.3702
+"Sec axis, ERBB3 programme: avana_only against ky_screened, difference of Fisher z over its SE",1074,-2.0584
+"Sec axis, ERBB3 programme: avana_only against ky_with_avana, difference of Fisher z over its SE",1017,-1.6485
+"Sec axis, ERBB3 programme: avana_only against ky_without_avana, difference of Fisher z over its SE",877,-0.2902
+"Sec axis, AIFM2: avana_only against ky_screened, difference of Fisher z over its SE",1074,0.8094
+"Sec axis, AIFM2: avana_only against ky_with_avana, difference of Fisher z over its SE",1017,0.8926
+"Sec axis, AIFM2: avana_only against ky_without_avana, difference of Fisher z over its SE",877,-0.4583
+all Peripheral Nervous System lines: lines with ERBB3 log2(TPM+1) >= 1,40,7.0
+all Peripheral Nervous System lines: lines with SOX10 log2(TPM+1) >= 1,40,2.0
+all Peripheral Nervous System lines: r of ERBB3 with SOX10 mRNA,40,0.289
+all Peripheral Nervous System lines: r of ERBB3 with MYCN mRNA,40,-0.6602
+all Peripheral Nervous System lines: ERBB3 vs GPX4,40,0.148
+"all Peripheral Nervous System lines: ERBB3 vs GPX4, given SOX10",40,0.1527
+all Peripheral Nervous System lines: SOX10 vs GPX4,40,0.0063
+"all Peripheral Nervous System lines: ERBB3 vs GPX4, given MYCN",40,0.1593
+all Peripheral Nervous System lines: MYCN vs GPX4,40,-0.0432
+all Peripheral Nervous System lines: ERBB3 vs SEPSECS,40,0.2921
+"all Peripheral Nervous System lines: ERBB3 vs SEPSECS, given SOX10",40,0.2999
+all Peripheral Nervous System lines: SOX10 vs SEPSECS,40,0.0176
+"all Peripheral Nervous System lines: ERBB3 vs SEPSECS, given MYCN",40,0.038
+all Peripheral Nervous System lines: MYCN vs SEPSECS,40,-0.4029
+all Peripheral Nervous System lines: ERBB3 vs PSTK,40,0.2079
+"all Peripheral Nervous System lines: ERBB3 vs PSTK, given SOX10",40,0.1861
+all Peripheral Nervous System lines: SOX10 vs PSTK,40,0.1062
+"all Peripheral Nervous System lines: ERBB3 vs PSTK, given MYCN",40,0.0724
+all Peripheral Nervous System lines: MYCN vs PSTK,40,-0.2348
+all Peripheral Nervous System lines: ERBB3 vs EEFSEC,40,0.4456
+"all Peripheral Nervous System lines: ERBB3 vs EEFSEC, given SOX10",40,0.4446
+all Peripheral Nervous System lines: SOX10 vs EEFSEC,40,0.0732
+"all Peripheral Nervous System lines: ERBB3 vs EEFSEC, given MYCN",40,0.2102
+all Peripheral Nervous System lines: MYCN vs EEFSEC,40,-0.463
+all Peripheral Nervous System lines: ERBB3 vs SEPHS2,40,0.1559
+"all Peripheral Nervous System lines: ERBB3 vs SEPHS2, given SOX10",40,0.0972
+all Peripheral Nervous System lines: SOX10 vs SEPHS2,40,0.226
+"all Peripheral Nervous System lines: ERBB3 vs SEPHS2, given MYCN",40,0.1704
+all Peripheral Nervous System lines: MYCN vs SEPHS2,40,-0.0425
+all Peripheral Nervous System lines: ERBB3 vs SEC_AXIS,40,0.3047
+"all Peripheral Nervous System lines: ERBB3 vs SEC_AXIS, given SOX10",40,0.3043
+all Peripheral Nervous System lines: SOX10 vs SEC_AXIS,40,0.0473
+"all Peripheral Nervous System lines: ERBB3 vs SEC_AXIS, given MYCN",40,0.1005
+all Peripheral Nervous System lines: MYCN vs SEC_AXIS,40,-0.3546
+Neuroblastoma lines: lines with ERBB3 log2(TPM+1) >= 1,34,2.0
+Neuroblastoma lines: lines with SOX10 log2(TPM+1) >= 1,34,0.0
+Neuroblastoma lines: r of ERBB3 with SOX10 mRNA,34,0.2554
+Neuroblastoma lines: r of ERBB3 with MYCN mRNA,34,-0.5138
+Neuroblastoma lines: ERBB3 vs GPX4,34,0.1502
+"Neuroblastoma lines: ERBB3 vs GPX4, given SOX10",34,0.1801
+Neuroblastoma lines: SOX10 vs GPX4,34,-0.0907
+"Neuroblastoma lines: ERBB3 vs GPX4, given MYCN",34,0.162
+Neuroblastoma lines: MYCN vs GPX4,34,-0.0218
+Neuroblastoma lines: ERBB3 vs SEPSECS,34,0.193
+"Neuroblastoma lines: ERBB3 vs SEPSECS, given SOX10",34,0.2043
+Neuroblastoma lines: SOX10 vs SEPSECS,34,-0.0178
+"Neuroblastoma lines: ERBB3 vs SEPSECS, given MYCN",34,0.028
+Neuroblastoma lines: MYCN vs SEPSECS,34,-0.3314
+Neuroblastoma lines: ERBB3 vs PSTK,34,0.1771
+"Neuroblastoma lines: ERBB3 vs PSTK, given SOX10",34,0.1851
+Neuroblastoma lines: SOX10 vs PSTK,34,-0.0072
+"Neuroblastoma lines: ERBB3 vs PSTK, given MYCN",34,0.0414
+Neuroblastoma lines: MYCN vs PSTK,34,-0.2782
+Neuroblastoma lines: ERBB3 vs EEFSEC,34,0.4243
+"Neuroblastoma lines: ERBB3 vs EEFSEC, given SOX10",34,0.4414
+Neuroblastoma lines: SOX10 vs EEFSEC,34,-0.0095
+"Neuroblastoma lines: ERBB3 vs EEFSEC, given MYCN",34,0.2478
+Neuroblastoma lines: MYCN vs EEFSEC,34,-0.4579
+Neuroblastoma lines: ERBB3 vs SEPHS2,34,0.2193
+"Neuroblastoma lines: ERBB3 vs SEPHS2, given SOX10",34,0.2141
+Neuroblastoma lines: SOX10 vs SEPHS2,34,0.0489
+"Neuroblastoma lines: ERBB3 vs SEPHS2, given MYCN",34,0.215
+Neuroblastoma lines: MYCN vs SEPHS2,34,-0.0686
+Neuroblastoma lines: ERBB3 vs SEC_AXIS,34,0.2556
+"Neuroblastoma lines: ERBB3 vs SEC_AXIS, given SOX10",34,0.2801
+Neuroblastoma lines: SOX10 vs SEC_AXIS,34,-0.0577
+"Neuroblastoma lines: ERBB3 vs SEC_AXIS, given MYCN",34,0.104
+Neuroblastoma lines: MYCN vs SEC_AXIS,34,-0.3338
+Nerve Sheath Tumor lines: lines with ERBB3 log2(TPM+1) >= 1,6,5.0
+Nerve Sheath Tumor lines: lines with SOX10 log2(TPM+1) >= 1,6,2.0
+Peripheral Nervous System lines: Neuroblastoma,34,34.0
+Peripheral Nervous System lines: Nerve Sheath Tumor,6,6.0
+cohort lines with ERBB3 log2(TPM+1) >= 1,1144,776.0
+expressed genes with rho <= -0.15 against the Sec axis,1144,51.0
+"of those, kept >= 0.6 and programme given the gene > -0.03",1144,23.0

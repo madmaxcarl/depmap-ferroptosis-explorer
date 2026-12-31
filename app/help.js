@@ -23,6 +23,7 @@
      zero, one, lin, unit   the same for one sample; percentile of a gene at 1 TPM or CPM; "TPM" or "CPM"; the unit of the value
      nProg     number of programme genes                           nS, nC    genes of the shared sets / the control sets
      ceTop     how many of the rows shown first are common-essential ("k of the first n rows")
+     gene      the gene of an ERBB3 table that holds one gene (without it the rows are the genes)
    name: optional, the name of the header in its readout when the label alone does not tell two columns apart */
 (function (root) {
   "use strict";
@@ -38,7 +39,9 @@
     ns: "Target that is not a selective dependency: MPNST models and pNF specimens", gene: "mRNA lookup: against the dependency on each target",
     gdrug: "mRNA lookup: against drug response", line: "Cell line: dependencies", lx: "Cell line or specimen: expression",
     drugs: "Drug response: dependency vs drug sensitivity", dmrna: "Drug response: mRNAs", gj: "GJA1: against each target", gjs: "GJA1: by gene set",
-    gjd: "GJA1: every gene dependency", gjm: "GJA1: other mRNAs", gjc: "GJA1: checks"
+    gjd: "GJA1: every gene dependency", gjm: "GJA1: other mRNAs", gjc: "GJA1: checks",
+    eb: "ERBB3: the gene, adjusted for the state", ebs: "ERBB3: the state, adjusted for the gene", ebp: "ERBB3: size of the programme", ebm: "ERBB3: programme genes",
+    ebl: "ERBB3: by lineage group", ebx: "ERBB3: by sgRNA library and other subsets", ebd: "ERBB3: drug response", ebc: "ERBB3: calibration", ebk: "ERBB3: checks"
   };
 
   function has(v) { return v !== undefined && v !== null && v !== ""; }
@@ -569,7 +572,7 @@
 
   /* ---------------- GJA1 ---------------- */
   var GJ_NEG = "Negative = lines with more GJA1 mRNA depend less on ";
-  /* report sections 13 and 14: the reading of the association, and that it is inferred */
+  /* report section 13 and the Limits section: the reading of the association, and that it is inferred */
   var GJ_READ = " Read as rescue by neighbouring cells in the pooled screen (not tested), not as tolerance.";
   var PROG = "the programme score (mean of the mRNAs most co-expressed with GJA1)";
   H["gj.target"] = { role: "context", column: "anchor",
@@ -750,6 +753,340 @@
   H["gjc.note"] = { role: "context", column: "note",
     what: "What the row needs to be read.",
     read: "The number of genes, the lineage left out, how the matched sets were drawn, or the bootstrap interval over lines." };
+
+  /* ---------------- ERBB3 ---------------- */
+  /* c.gene: the gene of a table with one gene; without it the rows are the genes */
+  function EG(c) { return has(c.gene) ? c.gene : "the gene"; }
+  function EM(c) { return has(c.gene) ? c.gene + " mRNA" : "the mRNA"; }
+  var E_DEP = "the dependency", E_LESS = "Negative = mRNA higher in the lines that depend less";
+  var E_STILL = "Still negative = part of the rho remains after the co-expressed genes are adjusted for.";
+  H["eb.gene"] = { role: "context", column: "gene",
+    what: "ERBB3 or a comparison gene; the name opens its mRNA lookup.",
+    read: "ESRP1 and CDH1 are epithelial genes of the EMT score. AIFM2 is a known ferroptosis suppressor at the same end." };
+  H["eb.target"] = { role: "context", column: "anchor",
+    what: "Target gene or composite; the row opens its page.",
+    read: "Order of the file: the most negative rho first." };
+  H["eb.label"] = LABEL;
+  H["eb.bar"] = { role: "context", column: "rho", label: "bar: rho",
+    what: "The rho of the next column on a fixed axis, the same in every table of this view.",
+    read: "A bar to the left = negative rho: more mRNA, weaker dependency. Longer = stronger association." };
+  H["eb.rho"] = function (c) {
+    return { role: "main", column: "rho",
+      what: SP(EM(c), "dependency on the target"),
+      read: E_LESS + " on the target; positive = higher in the lines that depend more. Unadjusted: one bound of the association." };
+  };
+  H["eb.rank"] = function (c) {
+    return { role: "context", column: "rank",
+      what: "Position of " + EG(c) + " when the " + val(c.n, "", " ") + "expressed mRNAs are ordered by rho.",
+      read: "1 = the mRNA most associated with weaker dependency. Larger = other mRNAs have a more negative rho." };
+  };
+  function eRank(col, what) {
+    return function (c) {
+      return { role: "check", column: col,
+        what: "Rank of " + EG(c) + " among the expressed mRNAs when every mRNA is adjusted for " + what + ".",
+        read: "1 = still the mRNA most associated with weaker dependency. Large = other mRNAs come first after the adjustment." };
+    };
+  }
+  H["eb.gE"] = { role: "group", column: "rho_given_emt, rank_given_emt",
+    what: "Adjusted for the EMT score: mean z of VIM, ZEB1, SNAI2, FN1 minus mean z of CDH1, EPCAM, GRHL2, ESRP1.",
+    read: "The score is regressed out of the mRNA and of the dependency. For ESRP1 and CDH1 the gene itself is left out of the score." };
+  H["eb.erho"] = function (c) {
+    return { role: "check", column: "rho_given_emt",
+      what: "rho of " + EM(c) + " with " + E_DEP + ", adjusted for the EMT score.",
+      read: "Close to rho = not explained by the EMT score. Near 0 = the association follows the score. " +
+        "If the gene is part of the epithelial state this removes signal: the other bound." };
+  };
+  H["eb.erank"] = eRank("rank_given_emt", "the EMT score");
+  H["eb.gEp"] = { role: "group", column: "rho_given_epi, rank_given_epi",
+    what: "Adjusted for the epithelial part of the EMT score: mean z of CDH1, EPCAM, GRHL2, ESRP1.",
+    read: "Removes what the mRNA shares with the epithelial genes only. For ESRP1 and CDH1 the gene itself is left out." };
+  H["eb.eprho"] = function (c) {
+    return { role: "check", column: "rho_given_epi",
+      what: "rho of " + EM(c) + " with " + E_DEP + ", adjusted for the epithelial part of the score.",
+      read: "Close to rho = not explained by the epithelial genes of the score. Near 0 = the association follows them." };
+  };
+  H["eb.eprank"] = eRank("rank_given_epi", "the epithelial part of the score");
+  H["eb.gM"] = { role: "group", column: "rho_given_mes, rank_given_mes",
+    what: "Adjusted for the mesenchymal part of the EMT score: mean z of VIM, ZEB1, SNAI2, FN1.",
+    read: "Removes what the mRNA shares with the mesenchymal genes only." };
+  H["eb.mrho"] = function (c) {
+    return { role: "check", column: "rho_given_mes",
+      what: "rho of " + EM(c) + " with " + E_DEP + ", adjusted for the mesenchymal part of the score.",
+      read: "Close to rho = not explained by the mesenchymal genes of the score. Near 0 = the association follows them." };
+  };
+  H["eb.mrank"] = eRank("rank_given_mes", "the mesenchymal part of the score");
+  H["eb.gP"] = function (c) {
+    return { role: "group", column: "the columns with given_programme or programme_given_gene",
+      what: "Adjusted for the programme score: mean z of the " + val(c.nProg, "", " ") + "mRNAs most co-expressed with the gene, the gene left out.",
+      read: "A strict adjustment: the score is defined from the gene, so it removes whatever the gene shares with its co-expressed genes." };
+  };
+  H["eb.prho"] = function (c) {
+    return { role: "check", column: "rho_given_programme",
+      what: "rho of " + EM(c) + " with " + E_DEP + ", adjusted for its programme score.",
+      read: E_STILL + " Near 0 while programme given the gene stays negative = the programme accounts for the rho of the gene." };
+  };
+  H["eb.prank"] = eRank("rank_given_programme", "the programme score of that gene");
+  H["eb.members"] = { role: "check", column: "rho_given_members",
+    what: "The same rho with the programme genes as separate covariates, not as one score.",
+    read: "Stricter than the programme score. Still negative = not explained by any linear combination of the co-expressed genes. Near 0 = not separable from them." };
+  H["eb.gPC"] = { role: "group", column: "rho_given_pc10, rank_given_pc10",
+    what: "Adjusted for the first 10 principal components of the expression matrix (regressed out of both variables).",
+    read: "Removes broad differences in cell state between lines, without using the gene to define them." };
+  H["eb.pcrho"] = function (c) {
+    return { role: "check", column: "rho_given_pc10",
+      what: "rho of " + EM(c) + " with " + E_DEP + ", adjusted for those principal components.",
+      read: "Still negative = not explained by the main axes of expression variation. Near 0 = the association follows broad cell state." };
+  };
+  H["eb.pcrank"] = eRank("rank_given_pc10", "the 10 principal components");
+  /* the state given the gene: a check where the rows are targets or subsets, the number to read where the rows are the genes */
+  function eStateGiven(role, name) {
+    return function (c) {
+      return { role: role, column: "rho_emt_given_gene", name: name,
+        what: "rho of the EMT score with " + E_DEP + ", adjusted for " + EM(c) + ".",
+        read: "Close to the score alone = the gene does not account for the score. Near 0 = it does; " +
+          "adjusting the gene for the score may then remove signal: both rho are bounds." };
+    };
+  }
+  function eProgGiven(role, name) {
+    return function (c) {
+      return { role: role, column: "rho_programme_given_gene", name: name,
+        what: "rho of the programme score with " + E_DEP + ", adjusted for " + EM(c) + ".",
+        read: "Near 0 = the co-expressed genes add nothing beyond the gene. Staying negative = part of the rho of the programme remains after the gene is adjusted for." };
+    };
+  }
+  H["eb.egg"] = eStateGiven("check");
+  H["eb.pgg"] = eProgGiven("check");
+
+  H["ebs.rge"] = function (c) {
+    return { role: "context", column: "r_gene_emt",
+      what: "Correlation of " + EM(c) + " with the EMT score" + LIN,
+      read: "Negative = higher in epithelial lines. Near -1 or 1 = the score predicts most of the mRNA: little of its variation is left for rho given the score." };
+  };
+  H["ebs.gS"] = { role: "group", column: "rho_emt, rho_emt_given_gene",
+    what: "The EMT score in the place of the mRNA: its rho with the dependency, alone and adjusted for the gene.",
+    read: "Positive = lines with a more mesenchymal score depend more on the target. The reverse direction of the gene given the score." };
+  H["ebs.ealone"] = { role: "context", column: "rho_emt",
+    what: "rho of the EMT score with the dependency.",
+    read: "Positive = lines with a more mesenchymal score depend more. The value to compare the score given the gene with." };
+  H["ebs.egiven"] = eStateGiven("main", "given the gene (EMT score)");
+  H["ebs.gEp"] = { role: "group", column: "rho_epi, rho_epi_given_gene",
+    what: "The epithelial part of the EMT score in the place of the mRNA, alone and adjusted for the gene.",
+    read: "Negative = lines with more of the epithelial genes depend less on the target." };
+  H["ebs.epalone"] = { role: "context", column: "rho_epi",
+    what: "rho of the epithelial part of the score with the dependency.",
+    read: "Negative = lines with more of the epithelial genes depend less. The value to compare the next column with." };
+  H["ebs.epgiven"] = function (c) {
+    return { role: "context", column: "rho_epi_given_gene",
+      what: "rho of the epithelial part of the score with " + E_DEP + ", adjusted for " + EM(c) + ".",
+      read: "Near 0 = the gene accounts for what the epithelial genes show. Staying negative = the epithelial genes carry an association without the gene." };
+  };
+  H["ebs.gM"] = { role: "group", column: "rho_mes, rho_mes_given_gene",
+    what: "The mesenchymal part of the EMT score in the place of the mRNA, alone and adjusted for the gene.",
+    read: "Positive = lines with more of the mesenchymal genes depend more on the target." };
+  H["ebs.malone"] = { role: "context", column: "rho_mes",
+    what: "rho of the mesenchymal part of the score with the dependency.",
+    read: "Positive = lines with more of the mesenchymal genes depend more. The value to compare the next column with." };
+  H["ebs.mgiven"] = function (c) {
+    return { role: "context", column: "rho_mes_given_gene",
+      what: "rho of the mesenchymal part of the score with " + E_DEP + ", adjusted for " + EM(c) + ".",
+      read: "Close to the part alone = the stronger dependency of lines with mesenchymal genes is separate from the gene. Near 0 = the gene accounts for it." };
+  };
+  H["ebs.gP"] = { role: "group", column: "rho_programme, rho_programme_given_gene, r_gene_programme",
+    what: "The programme score of the gene in the place of the mRNA, alone and adjusted for the gene.",
+    read: "Programme = mean z of the mRNAs most co-expressed with the gene, the gene left out. Negative = lines with more of it depend less." };
+  H["ebs.palone"] = { role: "context", column: "rho_programme",
+    what: "rho of the programme score with the dependency.",
+    read: "Negative = lines with more of the programme depend less. The value to compare the programme given the gene with." };
+  H["ebs.pgiven"] = eProgGiven("main", "given the gene (programme)");
+  H["ebs.rgp"] = { role: "context", column: "r_gene_programme",
+    what: "Correlation of the mRNA with its programme score" + LIN,
+    read: "Near 1 = the programme predicts most of the mRNA: little of its variation is left for rho given the programme." };
+  H["ebs.rpe"] = { role: "context", column: "r_programme_emt",
+    what: "Correlation of the programme score of the gene with the EMT score" + LIN,
+    read: "Near -1 = the programme score and the EMT score measure the same variation. Near 0 = a programme that the EMT score does not describe." };
+  H["ebs.gA"] = { role: "group", column: "r_gene_aifm2, rho_given_aifm2, rho_aifm2_given_gene",
+    what: "The gene and AIFM2 mRNA, a known ferroptosis suppressor at the same end, each adjusted for the other.",
+    read: "Both keep their rho = two separate associations. Empty in the AIFM2 row." };
+  H["ebs.ra"] = { role: "context", column: "r_gene_aifm2",
+    what: "Correlation of the mRNA with AIFM2 mRNA" + LIN,
+    read: "Near 0 = the two mRNAs vary independently over the lines." };
+  H["ebs.ga"] = { role: "context", column: "rho_given_aifm2",
+    what: "rho of the mRNA with the dependency, adjusted for AIFM2 mRNA.",
+    read: "Close to the rho of the row in the first table = not explained by AIFM2." };
+  H["ebs.ag"] = { role: "context", column: "rho_aifm2_given_gene",
+    what: "rho of AIFM2 mRNA with the dependency, adjusted for the mRNA of the row.",
+    read: "Close to the rho of the AIFM2 row in the first table = AIFM2 is not explained by the gene." };
+
+  H["ebp.n"] = { role: "context", column: "n_genes",
+    what: "Number of co-expressed mRNAs averaged into the programme score.",
+    read: "One row is the programme of the other tables. A result that changes with this number depends on how the programme is defined." };
+  H["ebp.rho"] = function (c) {
+    return { role: "context", column: "rho",
+      what: "The unadjusted rho of " + EM(c) + " for this target, the same in every row.",
+      read: "The value to compare rho given the programme with." };
+  };
+  H["ebp.given"] = function (c) {
+    return { role: "main", column: "rho_given_programme",
+      what: "rho of " + EM(c) + " with " + E_DEP + ", adjusted for a programme score of this size.",
+      read: E_STILL + " Similar in every row = the result does not depend on the size of the programme." };
+  };
+
+  H["ebm.member"] = function (c) {
+    return { role: "context", column: "member",
+      what: "One of the programme genes of " + EG(c) + "; the name opens its mRNA lookup.",
+      read: "Order of the file: the most co-expressed first." };
+  };
+  H["ebm.r"] = function (c) {
+    return { role: "context", column: "r_gene",
+      what: "Correlation of the member mRNA with " + EM(c) + LIN,
+      read: "Near 1 = closely co-expressed: the two are hard to tell apart." };
+  };
+  H["ebm.rho"] = { role: "context", column: "rho_member",
+    what: "rho of the member mRNA with the dependency on the target.",
+    read: E_LESS + ": the member alone shows the association." };
+  H["ebm.mgg"] = function (c) {
+    return { role: "check", column: "rho_member_given_gene",
+      what: "rho of the member mRNA with " + E_DEP + ", adjusted for " + EM(c) + ".",
+      read: "Near 0 = the gene accounts for the member. Staying negative while the gene also keeps part = the two are not separable." };
+  };
+  H["ebm.ggm"] = function (c) {
+    return { role: "main", column: "rho_gene_given_member",
+      what: "rho of " + EM(c) + " with " + E_DEP + ", adjusted for this one member.",
+      read: "Still negative = part of the rho remains after this member is adjusted for. Near 0 = this member accounts for the gene." };
+  };
+
+  H["ebl.subset"] = { role: "context", column: "subset",
+    what: "A lineage group of the cohort lines; the correlation is computed again inside it.",
+    read: "Carcinoma = the epithelial lineages; other = every other lineage; other_solid = other without lymphoid and myeloid lines." };
+  H["ebl.n"] = { role: "context", column: "n_lines",
+    what: "Number of cohort lines in the row.",
+    read: "Fewer lines = a less precise rho." };
+  H["ebl.rho"] = function (c) {
+    return { role: "main", column: "rho",
+      what: "Spearman correlation of " + EM(c) + " with dependency on the target, inside the group of lines.",
+      read: E_LESS + ". Similar in the groups = the association is not limited to epithelial lineages." };
+  };
+  H["ebl.emt"] = { role: "check", column: "rho_given_emt",
+    what: "The same rho adjusted for the EMT score.",
+    read: "Close to rho = not explained by the EMT score in these lines. Near 0 = the association follows the score." };
+  H["ebl.gG"] = { role: "group", column: "the columns with gprogramme; member of erbb3_programme_genes.csv",
+    what: "The programme defined again on the lines of the group: the mRNAs most co-expressed with the gene there.",
+    read: "Its first genes say which cell state the gene goes with in the group." };
+  H["ebl.first"] = { role: "context", column: "member (erbb3_programme_genes.csv)",
+    what: "The first programme genes of the group, most co-expressed first; click for all of them.",
+    read: "Epithelial genes = the gene goes with the epithelial state there. Other genes = another programme, which the EMT score does not describe." };
+  H["ebl.ggp"] = function (c) {
+    return { role: "check", column: "rho_given_gprogramme",
+      what: "rho of " + EM(c) + " with " + E_DEP + ", adjusted for the programme of the group.",
+      read: E_STILL + " Read it with the programme given the gene." };
+  };
+  H["ebl.gpalone"] = { role: "context", column: "rho_gprogramme",
+    what: "rho of the programme score of the group with the dependency.",
+    read: "Negative = lines with more of the programme depend less. The value to compare the next column with." };
+  H["ebl.gpg"] = function (c) {
+    return { role: "check", column: "rho_gprogramme_given_gene",
+      what: "rho of the programme of the group with " + E_DEP + ", adjusted for " + EM(c) + ".",
+      read: "Near 0 = the programme adds nothing beyond the gene. Staying negative while the gene also keeps part = gene and programme are not separable." };
+  };
+  H["ebl.rgg"] = function (c) {
+    return { role: "context", column: "r_gene_gprogramme",
+      what: "Correlation of " + EM(c) + " with the programme score of the group, inside the group.",
+      read: "Near 1 = the programme predicts most of the mRNA: little of its variation is left after the adjustment." };
+  };
+
+  H["ebx.subset"] = { role: "context", column: "subset",
+    what: "A subset of the cohort lines; the correlation is computed again inside it.",
+    read: "Avana only = every screen of the line used the Avana library. KY = at least one screen used the KY library." };
+  H["ebx.rho"] = function (c) {
+    return { role: "main", column: "rho",
+      what: "Spearman correlation of " + EM(c) + " with dependency on the target, inside the subset of lines.",
+      read: E_LESS + ". Much nearer 0 in one subset than in the others = the association is weak in those lines." };
+  };
+  H["ebx.gS"] = { role: "group", column: "rho_emt, rho_programme",
+    what: "The EMT score and the programme score against the dependency, without the gene.",
+    read: "Weaker in the same subset as the gene = the whole epithelial-mesenchymal association is weaker there, not the gene alone." };
+  H["ebx.aifm2"] = { role: "check", column: "rho (the AIFM2 row of the same subset)",
+    what: "The rho of AIFM2 mRNA in the same lines, for comparison.",
+    read: "Similar in every subset = the subset does not weaken every association. Negative = AIFM2 mRNA higher in the lines that depend less." };
+
+  H["ebd.drug"] = { role: "context", column: "drug",
+    what: "The drug variable: one GPX4 inhibitor, the mean of the GPX4 inhibitors, or erastin.",
+    read: "RSL3, ML210 and ML162 are one measurement. The variable is the negative of the AUC: larger = more drug-sensitive." };
+  H["ebd.n"] = { role: "context", column: "n_lines",
+    what: "Number of lines with the drug measured, in the line set of the row.",
+    read: "Fewer lines = a less precise rho." };
+  H["ebd.bar"] = { role: "context", column: "rho", label: "bar: rho",
+    what: "The rho of the next column on the fixed axis of this view.",
+    read: "A bar to the left = negative rho: more mRNA, less drug-sensitive lines. Longer = stronger association." };
+  H["ebd.rho"] = function (c) {
+    return { role: "main", column: "rho",
+      what: "Spearman correlation of " + EM(c) + " with drug sensitivity (the negative of the AUC)" + LIN,
+      read: "Negative = mRNA higher in the less drug-sensitive lines: the direction of a negative rho in the CRISPR screen. Compare with the Sec axis columns." };
+  };
+  H["ebd.prog"] = { role: "check", column: "rho_given_programme",
+    what: "The same rho adjusted for the programme score of the gene (programme genes as defined on the cohort).",
+    read: E_STILL + " Near 0 = not separable from them in the drug data." };
+  H["ebd.pgg"] = function (c) {
+    return { role: "check", column: "rho_programme_given_gene",
+      what: "rho of the programme score with drug sensitivity, adjusted for " + EM(c) + ".",
+      read: "Near 0 = the co-expressed genes add nothing beyond the gene. Staying negative = part of the rho of the programme remains after the gene is adjusted for." };
+  };
+  H["ebd.gS"] = { role: "group", column: "sec_axis_rho, sec_axis_rho_given_emt, sec_axis_rho_given_programme, sec_axis_rho_programme_given_gene",
+    what: "The same columns for the Sec axis of the CRISPR screen, on exactly the lines of the row.",
+    read: "The comparison for the drug columns: the same lines, the other read-out. Empty where the lines have no CRISPR screen." };
+  H["ebd.srho"] = function (c) {
+    return { role: "context", column: "sec_axis_rho",
+      what: "rho of " + EM(c) + " with dependency on the Sec axis, on the lines of the row.",
+      read: E_LESS + ". The value to compare the drug rho of the row with." };
+  };
+  H["ebd.semt"] = { role: "context", column: "sec_axis_rho_given_emt",
+    what: "That rho adjusted for the EMT score.",
+    read: "The value to compare the drug rho given the EMT score with." };
+  H["ebd.sprog"] = { role: "context", column: "sec_axis_rho_given_programme",
+    what: "That rho adjusted for the programme score of the gene.",
+    read: "The value to compare the drug rho given the programme with." };
+  H["ebd.spgg"] = { role: "context", column: "sec_axis_rho_programme_given_gene",
+    what: "rho of the programme score with dependency on the Sec axis, adjusted for the mRNA.",
+    read: "Near 0 = the co-expressed genes add nothing beyond the gene in the CRISPR read-out of these lines." };
+  H["ebd.rds"] = { role: "context", column: "r_drug_sec_axis",
+    what: "Correlation of drug sensitivity with dependency on the Sec axis" + LIN,
+    read: "Positive = more dependent lines are more drug-sensitive. Far below 1 = the two read-outs agree only in part, which limits what the drug data can confirm." };
+  H["ebd.gC"] = { role: "group", column: "rho_given_programme (CDH1 rows), rho (AIFM2 rows)",
+    what: "Two cells of the rows of other genes, for the same drug variable and lines.",
+    read: "CDH1 = an epithelial gene of the EMT score. AIFM2 = a known ferroptosis suppressor." };
+  H["ebd.cdh1"] = { role: "check", column: "rho_given_programme (the CDH1 row)",
+    what: "rho of CDH1 mRNA with drug sensitivity, adjusted for the programme score of CDH1.",
+    read: "What an epithelial gene of the EMT score keeps after the adjustment: the value to compare rho given the programme with." };
+  H["ebd.aifm2"] = { role: "check", column: "rho (the AIFM2 row)",
+    what: "rho of AIFM2 mRNA with drug sensitivity, unadjusted.",
+    read: "Negative = AIFM2 mRNA higher in the less drug-sensitive lines: the size of a known association in the same lines." };
+
+  H["ebc.gene"] = { role: "context", column: "gene",
+    what: "An expressed mRNA with a large negative rho against the Sec axis; the name opens its mRNA lookup.",
+    read: "Every gene of the list is set against its own programme, as ERBB3 is. Order of the file: most negative rho first." };
+  H["ebc.rho"] = { role: "context", column: "rho",
+    what: SP("the mRNA", "dependency on the Sec axis"),
+    read: E_LESS + ". The file lists every expressed mRNA at or below its cut-off." };
+  H["ebc.given"] = { role: "context", column: "rho_given_programme",
+    what: "rho of the mRNA with the dependency, adjusted for its own programme score.",
+    read: "The numerator of kept. " + E_STILL + " Near 0 = not separable from them." };
+  H["ebc.kept"] = { role: "main", column: "kept",
+    what: "rho given the programme divided by rho: the share of the association left after the adjustment.",
+    read: "Near 1 = nothing removed; near 0 = all removed. Genes selected for a large rho often keep most of it: compare ERBB3 with the other rows." };
+  H["ebc.first"] = { role: "context", column: "first_members",
+    what: "The first programme genes of the gene of the row, most co-expressed first.",
+    read: "They say which programme the gene goes with. Genes of one programme appear in each other's lists." };
+
+  H["ebk.check"] = { role: "context", column: "check",
+    what: "What was computed: a comparison of two line subsets, a correlation inside Peripheral Nervous System lines, or a count.",
+    read: "Fisher z rows compare the Avana-only lines with a KY subset. Peripheral Nervous System rows: Spearman correlation over those lines only." };
+  H["ebk.n"] = { role: "context", column: "n_lines",
+    what: "Number of cell lines the value is computed on.",
+    read: "Fewer lines = a less precise value. For a z: the lines of the two subsets together." };
+  H["ebk.value"] = { role: "main", column: "value",
+    what: "The result of the check named in the first column: a z, a correlation or a count.",
+    read: "z = the difference between two subsets over its standard error: far from 0 = the subsets differ. " +
+      "Correlation: negative = mRNA higher in the lines that depend less." };
 
   /* ---------------- lookup and readout text ---------------- */
   App.ROLES = ["main", "check", "context", "group"];

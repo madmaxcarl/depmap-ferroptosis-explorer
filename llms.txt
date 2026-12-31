@@ -8,6 +8,8 @@
 > Expression of the targets, of their tolerance genes and of the first 50 mRNAs at either end of every anchor in 12 DepMap MPNST models and the 17 specimens of the pNF cell-line study
 > (9 pNF NF1-/-, 4 NF1+/+, 4 NF1+/- non-tumour).
 > GJA1 (connexin 43) mRNA against every gene dependency: read as a property of the pooled screen format, not as tolerance and not as ferroptosis.
+> ERBB3 mRNA, the first gene at the less dependent end of SEC_AXIS: is adjusting it for the EMT score an over-adjustment? Tested in both
+> directions (the gene given the state, the state given the gene), with comparison genes; the unadjusted and the adjusted rho are bounds.
 > Text files only (CSV with a header row, JSON), UTF-8, LF. CSV is RFC 4180: a cell that contains a comma is double-quoted (lines.csv,
 > cell_lines_by_target and others), so use a CSV parser and never split on commas; no cell contains a line break.
 > Every cell of data/tables and data/by_* is the cell text of a result table. data/effect.csv, data/effect_exceptions.csv, data/lines.csv,
@@ -83,6 +85,23 @@ All paths are relative to this file. Definition of every column of every file: d
   single mRNA, not the only predictor; for some anchors (KEAP1, FDFT1, CDH1) the rho goes to 0 given the programme and belongs to the
   co-expressed programme. These cells are rounded to 4 decimals and a rank is written with
   a decimal (1.0 = rank 1): rank of GJA1 among 15,548 expressed mRNAs, of a dependency among 17,085 genes, 1 = the most negative rho.
+- ERBB3 and the EMT adjustment (data/tables/erbb3_*.csv). The erbb3_* tables (22_erbb3.py, report section 10, 'ERBB3 and the EMT adjustment') ask
+  whether adjusting ERBB3 mRNA for the EMT score is an over-adjustment. ERBB3 mRNA is the first of the 15,548 expressed genes at the less dependent
+  end of SEC_AXIS, and its rho halves given the EMT score. Every adjustment is made in both directions: the gene given the state (rho_given_*) and
+  the state given the gene (rho_*_given_gene), for ERBB3 and three comparison genes: AIFM2 (the known suppressor at the same end) and ESRP1, CDH1
+  (epithelial genes of the EMT score). Sign as everywhere: negative rho = mRNA higher in the lines that depend LESS on the anchor (erbb3_drug.csv:
+  in the more drug-resistant lines). Estimator: both variables centred on the OncotreeLineage mean of the lines used, ranked over those lines,
+  Pearson; 'given' = partial correlation, the covariate centred and ranked the same way and regressed out of both variables; on a subset of the
+  lines everything is centred and ranked again inside the subset. Reading (SEC_AXIS, all lines): the unadjusted rho of ERBB3 (-0.22) and its
+  adjusted rho (-0.09 to -0.15 over the six adjustments of erbb3_anchors.csv) are bounds; the EMT-adjusted value is one estimate in that range, not
+  a corrected value. CDH1 is -0.04 to +0.02 under the same six adjustments. Limits: ERBB3 is not separated from the co-expressed epithelial genes
+  SACK1H and IQANK1 (erbb3_programme.csv: each keeps part of its rho given the other); outside the carcinoma lineages the programme of ERBB3 is not
+  an epithelial one (SOX10, S100A1, FGFR4 first), and ERBB3 and that programme each keep about half of their rho given the other; the association is
+  weak in the 197 lines screened with both sgRNA libraries (subset ky_with_avana), where the EMT score and the ERBB3 programme are weaker too, and
+  whether the lines or the screens differ is not identified; the drug data have the same direction, are smaller, and neither contradict nor confirm
+  the CRISPR result; a gene that keeps its rho while its programme does not is common among genes selected for a large rho (erbb3_calibration.csv:
+  23 of 51 genes). Correlations only: ERBB3 was not perturbed. Cells are rounded to 4 decimals (not 4 significant digits) and a rank is written with
+  a decimal (1.0 = rank 1). Ranks count from the negative end among the 15,548 expressed genes, every gene with the same adjustment.
 - An empty cell means not computed or not applicable (see the column's description), never zero. Print cell text as it is; do not round again.
 
 ## Which file answers which question
@@ -149,6 +168,20 @@ All paths are relative to this file. Definition of every column of every file: d
   data/tables/gja1_gene_ranking.csv
 - Does the GJA1 association hold in line subsets, other strata, against matched gene sets, and for statins against knockout?
   data/tables/gja1_checks.csv; the 50 genes of the programme: data/tables/gja1_programme.csv
+- Is adjusting ERBB3 mRNA for the EMT score an over-adjustment? ERBB3 and the comparison genes AIFM2, ESRP1, CDH1 against each of the
+  58 anchors: rho and rank, the gene given the EMT score, its epithelial and mesenchymal parts, the programme of the gene, its 50 genes
+  as covariates and 10 expression PCs, and each state given the gene: data/tables/erbb3_anchors.csv
+- The same in subsets of the lines, for the 6 established anchors: by sgRNA library (avana_only, ky_with_avana, ky_without_avana,
+  ky_screened), by lineage group (carcinoma, other, other_solid, with the programme defined inside the group), in and outside CTRP, in the
+  lines expressing the gene, by third of the EMT score: data/tables/erbb3_subsets.csv
+- Does drug response show the same association (RSL3, ML210, ML162, erastin, GPX4I; lines = with_crispr has SEC_AXIS of the CRISPR screen on
+  the same lines)? data/tables/erbb3_drug.csv
+- How common is a gene that keeps its rho given its own programme, among the 51 expressed genes with rho <= -0.15 for SEC_AXIS?
+  data/tables/erbb3_calibration.csv
+- Avana-only lines against the KY subsets as a z, the Peripheral Nervous System lineage (ERBB3 given SOX10 or MYCN mRNA), counts:
+  data/tables/erbb3_checks.csv
+- The 50 genes of each programme (cohort and the three lineage groups): data/tables/erbb3_programme_genes.csv; each cohort programme gene
+  against its gene, one by one: data/tables/erbb3_programme.csv; programmes of 5 to 500 genes: data/tables/erbb3_programme_size.csv
 
 <ANCHOR> is a value of the column anchor of data/tables/tolerance_anchors.csv (58, e.g. GPX4, SEC_AXIS). <GENE> is a value of the column gene of
 data/tables/gene_ranking.csv (138). File names are the values, unchanged.
@@ -164,5 +197,9 @@ data/tables/gene_ranking.csv (138). File names are the values, unchanged.
 ## Source
 
 Analysis repository `depmap-ferroptosis`: methods and definitions in README.md and docs/report.md (sections 10, 11, 12, 13), column definitions in
-the docstrings of scripts/14_tolerance.py, 15_ctrp.py, 16_pnf_mpnst.py, 17_controls.py, 18_pnf_mpnst_lines.py, 19_gja1.py. Data: DepMap Public 26Q3 (CC BY 4.0), CTRP v2, pNF cell line
-RNA-seq (Synapse syn22351884). This folder is written by scripts/site_export.py and checked by scripts/site_check.py.
+the docstrings of scripts/14_tolerance.py, 15_ctrp.py, 16_pnf_mpnst.py, 17_controls.py, 18_pnf_mpnst_lines.py, 19_gja1.py, 22_erbb3.py. Data: DepMap Public 26Q3
+(CC BY 4.0), CTRP v2, pNF cell line RNA-seq (Synapse syn22351884). This folder is written by scripts/site_export.py and checked by
+scripts/site_check.py.
+The page also has a Methods view (index.html#/methods; app/methods.js, its numbers in app/methods_data.js, written and checked by
+scripts/21_methods_demo.py): an animation of how the gene effect and expression tables become the ranked list of mRNAs of one target (GPX4).
+It holds no data beyond the result tables: quote the files under data/, not the animation.

@@ -15,6 +15,10 @@
   /* the six tables of scripts/19_gja1.py; dep and rank are large and are asked for by the GJA1 view only */
   var GJ = { targets: T + "gja1_targets.csv", sets: T + "gja1_sets.csv", checks: T + "gja1_checks.csv", prog: T + "gja1_programme.csv",
     dep: T + "gja1_dependencies.csv", rank: T + "gja1_gene_ranking.csv" };
+  /* the eight tables of scripts/22_erbb3.py that are exported */
+  var ERBB3_VIEW = "ERBB3 view";
+  var EB = { anchors: T + "erbb3_anchors.csv", subsets: T + "erbb3_subsets.csv", drug: T + "erbb3_drug.csv", cal: T + "erbb3_calibration.csv", checks: T + "erbb3_checks.csv",
+    prog: T + "erbb3_programme.csv", pgenes: T + "erbb3_programme_genes.csv", psize: T + "erbb3_programme_size.csv" };
   var GJ_SHARED = "shared, without PGD, HMGCR, DHODH", GJ_CONTROL = "control, all sets";     /* rows of gja1_sets.csv behind gja1_gene_ranking.csv */
   /* OmicsSomaticMutationsMatrixDamaging (scripts/16_pnf_mpnst.py): small variants only */
   var NF1_CODE = { "0": "no damaging small variant called", "1": "summed allele fraction of the damaging variants <= 0.95", "2": "summed allele fraction of the damaging variants > 0.95" };
@@ -562,7 +566,7 @@
       var ids = sampleIds(d.samples);
       App.samplesById = ids.all;
       var isTarget = !!by(d.rank, "gene")[G] || !!by(d.anchors, "anchor")[G];
-      var links = [isTarget ? link("target", G, "target page for " + G) : "", G === "GJA1" ? link("gja1", "", GJA1_VIEW) : ""].filter(Boolean);
+      var links = [isTarget ? link("target", G, "target page for " + G) : "", G === "GJA1" ? link("gja1", "", GJA1_VIEW) : "", G === "ERBB3" ? link("erbb3", "", ERBB3_VIEW) : ""].filter(Boolean);
       var tlink = links.length ? '<p class="secnav">' + links.join(" ") + "</p>" : "";
       var h1 = "<h1>" + esc(G) + ' <span class="dim">mRNA</span></h1>' + tlink;
       if (!d.genes || !d.genes.genes) { set(h1 + na(want.genes)); return; }
@@ -967,7 +971,7 @@
         (sephs2 && gpx4 ? link("target", "SEPHS2") + ' (a post hoc set) has the association (rho <span class="rd">' + esc(sephs2.rho) + "</span>, rank " + esc(App.rankText(sephs2.rank)) +
           "): its dependency may be partly rescued in the same way. " + link("target", "GPX4") +
           ' does not have it (rho <span class="rd">' + esc(gpx4.rho) + "</span>)." : "") + "</li></ul>" +
-        '<p class="cap">Report sections 13 and 14 (docs/report.md).</p>' + (d.targets ? App.fileNote(GJ.targets) : ""));
+        '<p class="cap">Report section 13 and the Limits section (docs/report.md).</p>' + (d.targets ? App.fileNote(GJ.targets) : ""));
       set(h);
 
       function fill(id, html) { var el = document.getElementById(id); if (el) el.innerHTML = html; }
@@ -1050,10 +1054,352 @@
     });
   };
 
-  /* ================= 7. About / data ================= */
+  /* ================= 7. ERBB3 ================= */
+  var EB_SEC = { all: "ERBB3 and the comparison genes, all lines", prog: "The programme", lineage: "By lineage group", library: "By sgRNA library", drug: "Drug response",
+    cal: "Calibration", checks: "Checks", reading: "Reading" };
+  var EB_W = 80, EB_TICKS = [-0.4, 0, 0.4], EB_FIRST = 20, EB_MEMBERS = 10, EB_NAMES = 6;
+  /* the subsets of erbb3_subsets.csv and the line sets of erbb3_drug.csv, as scripts/22_erbb3.py defines them */
+  var EB_SUBSET = { all: "all cohort lines", avana_only: "Avana screens only", ky_screened: "at least one KY screen", ky_with_avana: "KY and Avana screens",
+    ky_without_avana: "KY, no Avana screen", carcinoma: "carcinoma lineages", other: "other lineages", other_solid: "other, without lymphoid and myeloid",
+    in_ctrp: "in the CTRP RNA set", not_in_ctrp: "not in the CTRP RNA set", expressed: "the gene is expressed, log2(TPM+1) >= 1",
+    emt_low: "lowest third of the EMT score (epithelial)", emt_mid: "middle third of the EMT score", emt_high: "highest third of the EMT score (mesenchymal)" };
+  var EB_GROUPS = ["carcinoma", "other", "other_solid"], EB_LIBRARY = ["avana_only", "ky_screened", "ky_with_avana", "ky_without_avana"];
+  var EB_LINES = { with_crispr: "CTRP lines that are cohort lines: both read-outs", rna_set: "every CTRP line with RNA-seq and the drug",
+    without_crispr: "CTRP lines without a CRISPR screen" };
+  function ebBar(key, help) {
+    return { key: "_bar", labelHTML: App.axisSVG(App.AXIS.rhoBoth, EB_W, EB_TICKS), cls: "barc", help: help,
+      html: function (r) { return App.rhoBar({ rho: r[key], axis: App.AXIS.rhoBoth, w: EB_W }); } };
+  }
+  function distinctCells(tab, key) {
+    var seen = Object.create(null), out = [];
+    if (tab) tab.objs.forEach(function (r) { if (!(r[key] in seen)) { seen[r[key]] = 1; out.push(r[key]); } });
+    return out;
+  }
+  function rd(cell) { return '<span class="rd">' + esc(cell) + "</span>"; }
+  /* the smallest and the largest of some cells, as their cell text */
+  function cellSpan(cells) {
+    var c = cells.filter(function (x) { return x !== undefined && x !== "" && isFinite(num(x)); }).sort(function (a, b) { return num(a) - num(b); });
+    return c.length ? rd(c[0]) + " to " + rd(c[c.length - 1]) : "";
+  }
+
+  /* The two limits Ming asked to have at the top of the ERBB3 view. Every number is a cell of erbb3_anchors, erbb3_drug or erbb3_checks. */
+  function ebCaveats(d) {
+    function a(anchor) { return d.A ? d.A.objs.filter(function (r) { return r.gene === "ERBB3" && r.anchor === anchor; })[0] : null; }
+    var chk = Object.create(null);
+    if (d.K) d.K.objs.forEach(function (r) { chk[r.check] = r; });
+    function v(name) { return chk[name] ? esc(chk[name].value) : ""; }
+    function n(name) { return chk[name] ? esc(App.rankText(chk[name].value)) : ""; }
+    function nl(name) { return chk[name] ? esc(chk[name].n_lines) : ""; }
+    var sec = a("SEC_AXIS"), gpx = a("GPX4");
+    var drug = d.D ? d.D.objs.filter(function (r) { return r.gene === "ERBB3" && r.drug === "GPX4I" && r.lines === "with_crispr"; })[0] : null;
+    var PNS = "all Peripheral Nervous System lines: ", NB = "Neuroblastoma lines: ", NST = "Nerve Sheath Tumor lines: ";
+    var one = "<li><b>Direction only.</b> ERBB3 mRNA is higher in the lines that depend less" +
+      (sec ? ": Sec axis rho " + esc(sec.rho) + " (rank " + esc(App.rankText(sec.rank)) + ")" : "") +
+      (gpx ? ", GPX4 " + esc(gpx.rho) + " (rank " + esc(App.rankText(gpx.rank)) + ")" : "") +
+      (drug ? ", GPX4 inhibitors " + esc(drug.rho) + " on the " + esc(drug.n_lines) + " lines with both read-outs" : "") +
+      ". This is a correlation over cell lines. No gene was perturbed: whether changing ERBB3 changes the dependency was not tested.</li>";
+    var two = !d.K ? "" : "<li><b>Peripheral Nervous System lineage: not informative for pNF or MPNST.</b> The sign is the opposite there (ERBB3 against the Sec axis " +
+      v(PNS + "ERBB3 vs SEC_AXIS") + ", " + nl(PNS + "ERBB3 vs SEC_AXIS") + " lines), but " + nl(NB + "ERBB3 vs SEC_AXIS") + " of them are neuroblastoma lines, of which " +
+      n(NB + "lines with ERBB3 log2(TPM+1) >= 1") + " express ERBB3 and " + n(NB + "lines with SOX10 log2(TPM+1) >= 1") + " express SOX10, and the value is " +
+      v(PNS + "ERBB3 vs SEC_AXIS, given MYCN") + " when MYCN mRNA is adjusted for. Of the " + nl(NST + "lines with ERBB3 log2(TPM+1) >= 1") + " nerve sheath tumour lines " +
+      n(NST + "lines with ERBB3 log2(TPM+1) >= 1") + " express ERBB3 (" + n(NST + "lines with SOX10 log2(TPM+1) >= 1") +
+      " express SOX10): too few to rank. This lineage says nothing either way about Schwann-lineage cells.</li>";
+    return '<div class="caveat"><p><b>Read these two limits first</b></p><ul>' + one + two + "</ul>" +
+      '<p class="cap">Numbers: cells of ' + esc(EB.anchors) + ", " + esc(EB.drug) + " and " + esc(EB.checks) + " (expressed = log2(TPM+1) of 1 or more).</p></div>";
+  }
+
+  App.views.erbb3 = function (route, tok) {
+    var H1 = '<h1>ERBB3 <span class="dim">mRNA and the EMT adjustment</span></h1>';
+    hold(H1 + '<p class="loading">loading</p>');
+    var want = { A: EB.anchors, S: EB.subsets, D: EB.drug, C: EB.cal, K: EB.checks, P: EB.prog, G: EB.pgenes, Z: EB.psize,
+      anchors: T + "tolerance_anchors.csv", genes: "data/genes.json" };
+    return App.need(want).then(function (d) {
+      if (stale(tok)) return;
+      var anchors = by(d.anchors, "anchor"), genes = distinctCells(d.A, "gene"), six = distinctCells(d.S, "anchor");
+      var g = genes.indexOf(route.params.gene) >= 0 ? route.params.gene : "ERBB3", t = six.indexOf(route.params.t) >= 0 ? route.params.t : "SEC_AXIS";
+      var nExpr = d.genes && d.genes.genes ? count(d.genes.genes.length) : "";
+      function comp(name) { return !!anchors[name] && anchors[name].kind === "composite"; }
+      function rk(key) { return function (r) { return App.rankText(r[key]); }; }     /* a rank written "10.0" is shown as 10 */
+      function sec(k, body) { return '<section id="sec-' + k + '" tabindex="-1"><h2>' + esc(EB_SEC[k]) + "</h2>" + body + "</section>"; }
+      function rows(tab, test) { return tab ? tab.objs.filter(test) : []; }
+      function file(f) { return '<a href="' + esc(f) + '">' + esc(f) + "</a>"; }
+      function geneLink(k) { return link("gene", k); }
+      function subsetCell(r) { return esc(r.subset) + (EB_SUBSET[r.subset] ? dim(EB_SUBSET[r.subset]) : ""); }
+      /* the programme genes of a gene on the cohort or in a lineage group, in the order of the file (most co-expressed first) */
+      var members = Object.create(null);
+      if (d.G) d.G.objs.forEach(function (r) { var k = r.gene + "|" + r.group; (members[k] = members[k] || []).push(r.member); });
+      function names(gene, group, n) { return (members[gene + "|" + group] || []).slice(0, n).join(", "); }
+      var nProg = members[g + "|cohort"] ? members[g + "|cohort"].length : "";
+      var hx = { gene: g, n: nExpr, nProg: nProg }, hx4 = { n: nExpr, nProg: nProg };       /* hx4: a table whose rows are the genes */
+      var E = "given the EMT score", EP = "given the epithelial part", M = "given the mesenchymal part", P = "given the programme", PC = "given 10 expression PCs";
+      /* the gene given the state: every column of the first table; without the two parts of the score where the rows are the targets */
+      function givenCols(full, gene) {
+        function pair(group, ghelp, k, hr, hk) {
+          return [{ key: "rho_given_" + k, group: group, ghelp: ghelp, label: "rho", cls: "n", help: hr },
+            { key: "rank_given_" + k, group: group, ghelp: ghelp, label: "rank", cls: "n", help: hk, text: rk("rank_given_" + k) }];
+        }
+        var c = [ebBar("rho", "eb.bar"), { key: "rho", label: "rho", cls: "n", help: "eb.rho" },
+          { key: "rank", label: "rank" + (nExpr ? ", of " + nExpr : ""), cls: "n", help: "eb.rank", text: rk("rank") }].concat(pair(E, "eb.gE", "emt", "eb.erho", "eb.erank"));
+        if (full) c = c.concat(pair(EP, "eb.gEp", "epi", "eb.eprho", "eb.eprank"), pair(M, "eb.gM", "mes", "eb.mrho", "eb.mrank"));
+        else c.push({ key: "rho_emt_given_gene", label: "EMT score given " + gene, cls: "n", help: "eb.egg" });
+        c = c.concat(pair(P, "eb.gP", "programme", "eb.prho", "eb.prank"));
+        if (full) c.push({ key: "rho_given_members", label: "given the " + (nProg ? nProg + " " : "") + "programme genes", cls: "n", help: "eb.members" });
+        else c.push({ key: "rho_programme_given_gene", label: "programme given " + gene, cls: "n", help: "eb.pgg" });
+        return c.concat(pair(PC, "eb.gPC", "pc10", "eb.pcrho", "eb.pcrank"));
+      }
+      function opts(label, key, all, cur, def) {
+        return '<p class="opts"><span class="dim">' + esc(label) + "</span> " + all.map(function (k) { return toggle(route, key, k === def ? null : k, k, k === cur); }).join(" ") + "</p>";
+      }
+      var top = rows(d.A, function (r) { return r.gene === "ERBB3" && r.anchor === "SEC_AXIS"; })[0];
+      var h = H1 + "<p>Is adjusting ERBB3 mRNA for the EMT score an over-adjustment? " +
+        (top ? "For the Sec axis ERBB3 mRNA has rho " + esc(top.rho) + " (rank " + esc(App.rankText(top.rank)) + (nExpr ? " of " + nExpr : "") + ") and " + esc(top.rho_given_emt) +
+          " when the EMT score is adjusted for. " : "") +
+        "If ERBB3 is part of what the epithelial state does, that adjustment removes signal. Both directions are computed: the gene given the state, and the state given the gene. " +
+        "Comparison genes: ESRP1 and CDH1 (epithelial genes of the EMT score) and AIFM2 (a known ferroptosis suppressor at the same end).</p>" +
+        "<p>rho within lineage; negative = mRNA higher in the lines that depend less on the target.</p>" +
+        ebCaveats(d) +
+        '<p class="secnav">' + Object.keys(EB_SEC).map(function (k) {
+          return '<a href="' + App.buildRoute("erbb3", "", { sec: k }) + '" data-scroll="sec-' + k + '">' + esc(EB_SEC[k]) + "</a>";
+        }).join(" ") + " " + link("gene", "ERBB3", "mRNA lookup for ERBB3") + "</p>" +
+        (genes.length ? opts("gene of the tables with one gene", "gene", genes, g, "ERBB3") : "") +
+        (six.length ? opts("target of the tables with one target", "t", six, t, "SEC_AXIS") : "");
+
+      /* 2. all lines: the genes against one target (both directions), then one gene against every target */
+      var four = rows(d.A, function (r) { return r.anchor === t; }), mine = rows(d.A, function (r) { return r.gene === g; });
+      var all = !!route.params.all, S1 = "EMT score", S2 = "epithelial part", S3 = "mesenchymal part", S4 = "programme", S5 = "AIFM2";
+      var geneCol = { key: "gene", label: "mRNA", help: "eb.gene", html: function (r) { return geneLink(r.gene); } };
+      var body = !d.A ? na(EB.anchors) :
+        "<h3>" + esc("The genes against " + t + ": the gene, adjusted for the state") + "</h3>" +
+        App.renderTable({ file: EB.anchors, rows: four, help: hx4, hint: true, cols: [geneCol].concat(givenCols(true)) }) +
+        '<p class="cap">' + esc("Rows of the file with anchor = " + t + ", in its order. Bar: rho, fixed axis. Given = adjusted for: the covariate is regressed out of the mRNA and of the dependency. " +
+          "EMT score = mean z of VIM, ZEB1, SNAI2, FN1 minus mean z of CDH1, EPCAM, GRHL2, ESRP1; for ESRP1 and CDH1 the gene itself is left out. " +
+          "Programme = mean z of the " + (nProg ? nProg + " " : "") + "expressed mRNAs most co-expressed with the gene, the gene left out: one programme per gene. " +
+          "Rank: among the expressed mRNAs, every mRNA with the same covariate, 1 = most negative rho.") + "</p>" +
+        "<h3>" + esc("The genes against " + t + ": the state, adjusted for the gene") + "</h3>" +
+        App.renderTable({ file: EB.anchors, rows: four, help: hx4, cols: [geneCol,
+          { key: "r_gene_emt", label: "r of the gene with the EMT score", cls: "n", help: "ebs.rge" },
+          { key: "rho_emt", group: S1, ghelp: "ebs.gS", label: "alone", cls: "n", help: "ebs.ealone" },
+          { key: "rho_emt_given_gene", group: S1, ghelp: "ebs.gS", label: "given the gene", cls: "n", help: "ebs.egiven" },
+          { key: "rho_epi", group: S2, ghelp: "ebs.gEp", label: "alone", cls: "n", help: "ebs.epalone" },
+          { key: "rho_epi_given_gene", group: S2, ghelp: "ebs.gEp", label: "given the gene", cls: "n", help: "ebs.epgiven" },
+          { key: "rho_mes", group: S3, ghelp: "ebs.gM", label: "alone", cls: "n", help: "ebs.malone" },
+          { key: "rho_mes_given_gene", group: S3, ghelp: "ebs.gM", label: "given the gene", cls: "n", help: "ebs.mgiven" },
+          { key: "rho_programme", group: S4, ghelp: "ebs.gP", label: "alone", cls: "n", help: "ebs.palone" },
+          { key: "rho_programme_given_gene", group: S4, ghelp: "ebs.gP", label: "given the gene", cls: "n", help: "ebs.pgiven" },
+          { key: "r_gene_programme", group: S4, ghelp: "ebs.gP", label: "r with the gene", cls: "n", help: "ebs.rgp" },
+          { key: "r_programme_emt", label: "r of the programme with the EMT score", cls: "n", help: "ebs.rpe" },
+          { key: "r_gene_aifm2", group: S5, ghelp: "ebs.gA", label: "r with the gene", cls: "n", help: "ebs.ra" },
+          { key: "rho_given_aifm2", group: S5, ghelp: "ebs.gA", label: "gene given AIFM2", cls: "n", help: "ebs.ga" },
+          { key: "rho_aifm2_given_gene", group: S5, ghelp: "ebs.gA", label: "AIFM2 given the gene", cls: "n", help: "ebs.ag" }] }) +
+        '<p class="cap">' + esc("The same rows. Alone = the state variable against the dependency on " + t + ", in the place of the mRNA; given the gene = adjusted for the mRNA of the row. " +
+          "A state that goes to 0 given the gene while the gene keeps its rho given the state: the gene accounts statistically for the rho of the state; the reverse: the state accounts for the rho of the gene; both keep part: not separable. " +
+          "With the programme as the state, the first pattern is common among genes selected for a large rho (Calibration). " +
+          "The AIFM2 columns are empty in the AIFM2 row.") + "</p>" +
+        "<h3>" + esc(g + " against each target") + "</h3>" +
+        App.renderTable({ cls: "click", file: EB.anchors, help: hx, rows: all ? mine : mine.slice(0, EB_FIRST),
+          rowAttrs: function (r) { return ' data-href="' + App.buildRoute("target", r.anchor) + '"'; },
+          tail: mine.length > EB_FIRST ? '<tr class="more"><td colspan="13">' + toggle(route, "all", all ? null : "1",
+            all ? "show the first " + EB_FIRST + " rows" : "show all " + mine.length + " rows", false) + "</td></tr>" : "",
+          cols: [{ key: "anchor", label: "target", help: "eb.target",
+            html: function (r) { return comp(r.anchor) ? '<span title="composite: ' + esc(anchors[r.anchor].members) + '">' + link("target", r.anchor) + "</span>" : link("target", r.anchor); } },
+            { key: "loss_is_ferroptosis", label: "loss is ferroptosis", help: "eb.label", html: function (r) { return App.chip(r.loss_is_ferroptosis); } }].concat(givenCols(false, g)) }) +
+        '<p class="cap">' + esc("Rows of the file with gene = " + g + ", in its order: most negative rho first; the first " + EB_FIRST + " rows, then every row on request. " +
+          "The lines are those screened for the target. The established targets (GPX4 and the selenocysteine genes) are one correlated axis: one result, not several.") + "</p>";
+      h += sec("all", body);
+
+      /* 3. the programme of the gene: its size, and its genes one at a time */
+      var sizes = rows(d.Z, function (r) { return r.gene === g && r.anchor === t; }), mem = rows(d.P, function (r) { return r.gene === g && r.anchor === t; }), allMem = !!route.params.mem;
+      h += sec("prog", (!d.Z ? na(EB.psize) :
+        "<h3>" + esc("Size of the programme: " + g + " against " + t) + "</h3>" +
+        App.renderTable({ file: EB.psize, rows: sizes, help: hx, cols: [
+          { key: "n_genes", label: "genes in the programme", cls: "n", help: "ebp.n" },
+          { key: "rho", label: "rho", cls: "n", help: "ebp.rho" },
+          { key: "rho_given_programme", label: "rho given the programme", cls: "n", help: "ebp.given" },
+          { key: "rho_programme", group: S4, ghelp: "ebs.gP", label: "alone", cls: "n", help: "ebs.palone" },
+          { key: "rho_programme_given_gene", group: S4, ghelp: "ebs.gP", label: "given the gene", cls: "n", help: "ebs.pgiven" },
+          { key: "r_gene_programme", group: S4, ghelp: "ebs.gP", label: "r with the gene", cls: "n", help: "ebs.rgp" }] }) +
+        '<p class="cap">' + esc("The programme score from the first n mRNAs most co-expressed with " + g + ", for each n of the file. The other tables use the programme of " +
+          (nProg ? nProg + " " : "") + "genes.") + "</p>") +
+        (!d.P ? na(EB.prog) :
+        "<h3>" + esc("The programme genes one at a time: " + g + " against " + t) + "</h3>" +
+        App.renderTable({ file: EB.prog, rows: allMem ? mem : mem.slice(0, EB_MEMBERS), help: hx,
+          tail: mem.length > EB_MEMBERS ? '<tr class="more"><td colspan="5">' + toggle(route, "mem", allMem ? null : "1",
+            allMem ? "show the first " + EB_MEMBERS + " rows" : "show all " + mem.length + " rows", false) + "</td></tr>" : "",
+          cols: [
+            { key: "member", label: "programme gene", help: "ebm.member", html: function (r) { return geneLink(r.member); } },
+            { key: "r_gene", label: "r with " + g, cls: "n", help: "ebm.r" },
+            { key: "rho_member", label: "rho of the member", cls: "n", help: "ebm.rho" },
+            { key: "rho_member_given_gene", label: "member given " + g, cls: "n", help: "ebm.mgg" },
+            { key: "rho_gene_given_member", label: g + " given the member", cls: "n", help: "ebm.ggm" }] }) +
+        '<p class="cap">' + esc("Order of the file: most co-expressed with " + g + " first. Each row adjusts for one programme gene only. The genes of every programme, on the cohort and in each lineage group: ") +
+          file(EB.pgenes) + ".</p>"));
+
+      /* 4. lineage groups, with the programme defined inside the group */
+      var sub = Object.create(null), aifm2 = Object.create(null);
+      rows(d.S, function (r) { return r.anchor === t; }).forEach(function (r) { if (r.gene === g) sub[r.subset] = r; if (r.gene === "AIFM2") aifm2[r.subset] = r; });
+      function subs(list) { return list.map(function (k) { return sub[k]; }).filter(Boolean); }
+      var GP = "programme defined in the group", CP = "cohort programme";
+      h += sec("lineage", !d.S ? na(EB.subsets) : App.renderTable({ file: [EB.subsets].concat(d.G ? [EB.pgenes] : []), rows: subs(EB_GROUPS), help: hx, cols: [
+        { key: "subset", label: "lines", cls: "wrap", help: "ebl.subset", html: subsetCell },
+        { key: "n_lines", label: "n", cls: "n", help: "ebl.n" },
+        ebBar("rho", "eb.bar"),
+        { key: "rho", label: "rho", cls: "n", help: "ebl.rho" },
+        { key: "rho_given_emt", label: "rho given the EMT score", cls: "n", help: "ebl.emt" },
+        { key: "r_gene_emt", label: "r of " + g + " with the EMT score", cls: "n", help: "ebs.rge" },
+        { key: "_first", group: GP, ghelp: "ebl.gG", label: "first genes", cls: "gl wrap", help: "ebl.first", html: function (r) {
+          var m = members[g + "|" + r.subset] || [];
+          return m.length ? "<details><summary>" + esc(m.slice(0, EB_NAMES).join(", ")) + "</summary><div>" + esc(m.join(", ")) + "</div></details>" : "";
+        } },
+        { key: "rho_given_gprogramme", group: GP, ghelp: "ebl.gG", label: "rho given the programme", cls: "n", help: "ebl.ggp" },
+        { key: "rho_gprogramme", group: GP, ghelp: "ebl.gG", label: "programme alone", cls: "n", help: "ebl.gpalone" },
+        { key: "rho_gprogramme_given_gene", group: GP, ghelp: "ebl.gG", label: "programme given " + g, cls: "n", help: "ebl.gpg" },
+        { key: "r_gene_gprogramme", group: GP, ghelp: "ebl.gG", label: "r with " + g, cls: "n", help: "ebl.rgg" },
+        { key: "rho_given_programme", group: CP, ghelp: "eb.gP", label: "rho given the programme", cls: "n", help: "eb.prho" },
+        { key: "rho_programme_given_gene", group: CP, ghelp: "eb.gP", label: "programme given " + g, cls: "n", help: "eb.pgg" }] }) +
+        '<p class="cap">' + esc(g + " against " + t + " inside each lineage group: lineage means and ranks are computed again inside the group. " +
+          "Carcinoma = the epithelial lineages of the script; other = every other lineage; other_solid = other without Lymphoid and Myeloid. " +
+          "First genes: the mRNAs most co-expressed with " + g + " inside the group, most co-expressed first; click for all of them. " +
+          "Cohort programme = the programme defined on all lines, as in the tables above.") + "</p>");
+
+      /* 5. sgRNA library; the other subsets of the file on request */
+      var more = !!route.params.subsets;
+      var groups = [{ label: "all lines", rows: subs(["all"]) }, { label: "sgRNA library of the screens of the line", rows: subs(EB_LIBRARY) }];
+      if (more) groups.push({ label: "drug data", rows: subs(["in_ctrp", "not_in_ctrp"]) }, { label: "expression of the gene", rows: subs(["expressed"]) },
+        { label: "thirds of the EMT score of the gene", rows: subs(["emt_low", "emt_mid", "emt_high"]) });
+      var SA = "state alone";
+      h += sec("library", !d.S ? na(EB.subsets) : App.renderTable({ file: EB.subsets, groups: groups, help: hx,
+        tail: '<tr class="more"><td colspan="12">' + toggle(route, "subsets", more ? null : "1", more ? "hide the other subsets" : "show the other subsets of the file", false) + "</td></tr>",
+        cols: [
+          { key: "subset", label: "lines", cls: "wrap", help: "ebx.subset", html: subsetCell },
+          { key: "n_lines", label: "n", cls: "n", help: "ebl.n" },
+          ebBar("rho", "eb.bar"),
+          { key: "rho", label: "rho", cls: "n", help: "ebx.rho" },
+          { key: "rho_given_emt", label: "rho given the EMT score", cls: "n", help: "ebl.emt" },
+          { key: "rho_given_programme", label: "rho given the programme", cls: "n", help: "eb.prho" },
+          { key: "rho_emt", group: SA, ghelp: "ebx.gS", label: "EMT score", cls: "n", help: "ebs.ealone" },
+          { key: "rho_programme", group: SA, ghelp: "ebx.gS", label: "programme", cls: "n", help: "ebs.palone" },
+          { key: "rho_emt_given_gene", label: "EMT score given " + g, cls: "n", help: "eb.egg" },
+          { key: "rho_programme_given_gene", label: "programme given " + g, cls: "n", help: "eb.pgg" },
+          { key: "r_gene_emt", label: "r of " + g + " with the EMT score", cls: "n", help: "ebs.rge" },
+          { key: "_aifm2", label: "AIFM2: rho", cls: "n", help: "ebx.aifm2", text: function (r) { return aifm2[r.subset] ? aifm2[r.subset].rho : ""; } }] }) +
+        '<p class="cap">' + esc(g + " against " + t + " inside a subset of the cohort lines; lineage means and ranks are computed again inside the subset. " +
+          "ky_screened = ky_with_avana and ky_without_avana together. The programme is the cohort programme. AIFM2: rho = the rho cell of the AIFM2 row of the same subset. " +
+          "Difference between the Avana-only lines and each KY subset as a z: Checks. Whether the lines or the screens differ is not identified.") + "</p>");
+
+      /* 6. drug response: the lines with both read-outs first */
+      var drug = Object.create(null), cmp = Object.create(null), allSets = !!route.params.lines;
+      if (d.D) d.D.objs.forEach(function (r) {
+        if (r.gene === g) (drug[r.lines] = drug[r.lines] || []).push(r);
+        if (r.gene === "CDH1" || r.gene === "AIFM2") cmp[r.gene + "|" + r.drug + "|" + r.lines] = r;
+      });
+      function other(gene, key) { return function (r) { var x = cmp[gene + "|" + r.drug + "|" + r.lines]; return x ? x[key] : ""; }; }
+      var SX = "Sec axis (CRISPR), same lines", CG = "comparison genes";
+      h += sec("drug", !d.D ? na(EB.drug) : App.renderTable({ file: EB.drug, help: hx,
+        groups: (allSets ? ["with_crispr", "rna_set", "without_crispr"] : ["with_crispr"]).map(function (k) {
+          return { labelHTML: esc(k) + dim(EB_LINES[k]), rows: drug[k] || [] };
+        }),
+        tail: '<tr class="more"><td colspan="14">' + toggle(route, "lines", allSets ? null : "1", allSets ? "hide the other line sets" : "show the other line sets of the file", false) + "</td></tr>",
+        cols: [
+          { key: "drug", label: "drug variable", help: "ebd.drug", text: function (r) { return DRUG_NAME[r.drug] || r.drug; } },
+          { key: "n_lines", label: "n", cls: "n", help: "ebd.n" },
+          ebBar("rho", "ebd.bar"),
+          { key: "rho", label: "rho", cls: "n", help: "ebd.rho" },
+          { key: "rho_given_emt", label: "rho given the EMT score", cls: "n", help: "ebl.emt" },
+          { key: "rho_given_programme", label: "rho given the programme", cls: "n", help: "ebd.prog" },
+          { key: "rho_programme_given_gene", label: "programme given " + g, cls: "n", help: "ebd.pgg" },
+          { key: "sec_axis_rho", group: SX, ghelp: "ebd.gS", label: "rho", cls: "n", help: "ebd.srho" },
+          { key: "sec_axis_rho_given_emt", group: SX, ghelp: "ebd.gS", label: "given the EMT score", cls: "n", help: "ebd.semt" },
+          { key: "sec_axis_rho_given_programme", group: SX, ghelp: "ebd.gS", label: "given the programme", cls: "n", help: "ebd.sprog" },
+          { key: "sec_axis_rho_programme_given_gene", group: SX, ghelp: "ebd.gS", label: "programme given " + g, cls: "n", help: "ebd.spgg" },
+          { key: "r_drug_sec_axis", label: "r of the two read-outs", cls: "n", help: "ebd.rds" },
+          { key: "_cdh1", group: CG, ghelp: "ebd.gC", label: "CDH1 given its programme", cls: "n", help: "ebd.cdh1", text: other("CDH1", "rho_given_programme") },
+          { key: "_aifm2", group: CG, ghelp: "ebd.gC", label: "AIFM2: rho", cls: "n", help: "ebd.aifm2", text: other("AIFM2", "rho") }] }) +
+        '<p class="cap">' + esc("Drug variable = the negative of the AUC (CTRP v2); GPX4 inhibitors = the mean over RSL3, ML210 and ML162. Negative rho = " + g +
+          " mRNA higher in the less drug-sensitive lines: the direction of a negative rho in the CRISPR screen. Order of the file. " +
+          "The programme genes are those defined on the cohort. Sec axis columns: the CRISPR read-out on exactly the lines of the row, so the two read-outs are compared on the same lines. " +
+          "RSL3, ML210 and ML162 are one measurement.") + "</p>");
+
+      /* 7. calibration: every gene with a large rho against the Sec axis, each against its own programme */
+      var allCal = !!route.params.cal, cal = d.C ? d.C.objs : [], chk = by(d.K, "check");
+      var calNote = d.K ? d.K.objs.filter(function (r) { return /^expressed genes with rho|^of those, kept/.test(r.check); }).map(function (r) {
+        return r.check + ": " + App.rankText(r.value);
+      }).join("; ") : "";
+      h += sec("cal", !d.C ? na(EB.cal) : App.renderTable({ file: EB.cal, rows: allCal ? cal : cal.slice(0, EB_FIRST), help: hx4,
+        tail: cal.length > EB_FIRST ? '<tr class="more"><td colspan="10">' + toggle(route, "cal", allCal ? null : "1",
+          allCal ? "show the first " + EB_FIRST + " rows" : "show all " + cal.length + " rows", false) + "</td></tr>" : "",
+        cols: [
+          { key: "gene", label: "mRNA", help: "ebc.gene", html: function (r) { return geneLink(r.gene); } },
+          ebBar("rho", "eb.bar"),
+          { key: "rho", label: "rho", cls: "n", help: "ebc.rho" },
+          { key: "rank", label: "rank" + (nExpr ? ", of " + nExpr : ""), cls: "n", help: "eb.rank", text: rk("rank") },
+          { key: "rho_given_programme", label: "rho given its programme", cls: "n", help: "ebc.given" },
+          { key: "kept", label: "kept", cls: "n", help: "ebc.kept" },
+          { key: "rho_programme", group: S4, ghelp: "ebs.gP", label: "alone", cls: "n", help: "ebs.palone" },
+          { key: "rho_programme_given_gene", group: S4, ghelp: "ebs.gP", label: "given the gene", cls: "n", help: "ebs.pgiven" },
+          { key: "r_gene_programme", group: S4, ghelp: "ebs.gP", label: "r with the gene", cls: "n", help: "ebs.rgp" },
+          { key: "first_members", label: "first programme genes", cls: "wrap", help: "ebc.first" }] }) +
+        '<p class="cap">' + esc("Sec axis, all lines: every expressed mRNA of the file, most negative rho first, each against its own programme (the mRNAs most co-expressed with it). " +
+          "Kept = rho given the programme divided by rho. How common is the pattern of ERBB3 (the gene keeps most of its rho, its programme keeps little given the gene) among genes selected for a large rho? " +
+          (calNote ? "Checks: " + calNote + ". " : "") + "What is particular to ERBB3 is the contrast with CDH1 and ESRP1 in the first tables, not this pattern.") + "</p>");
+
+      /* 8. checks, the table as it is */
+      function ck(name) { return chk[name] ? App.rankText(chk[name].value) : ""; }
+      var NB = "Neuroblastoma lines: lines with ", NS = "Nerve Sheath Tumor lines: lines with ", TPM = " log2(TPM+1) >= 1";
+      var pns = chk[NB + "ERBB3" + TPM] && chk[NS + "ERBB3" + TPM] && chk[NB + "SOX10" + TPM] && chk[NS + "SOX10" + TPM];
+      h += sec("checks", !d.K ? na(EB.checks) : App.renderTable({ file: EB.checks, rows: d.K.objs, cols: [
+        { key: "check", label: "check", help: "ebk.check" }, { key: "n_lines", label: "lines", cls: "n", help: "ebk.n" },
+        { key: "value", label: "value", cls: "n", help: "ebk.value" }] }) +
+        '<p class="cap">' + esc("The value cells are those of the file: a count is written with a decimal. Sec axis rows: the rho of the Avana-only lines against the rho of a KY subset, as the difference of Fisher z over its standard error; negative for ERBB3 = more negative rho in the Avana-only lines. " +
+          "Peripheral Nervous System rows: plain Spearman correlation of ERBB3 mRNA with the dependency over those lines only, not within lineage, alone and given SOX10 or MYCN mRNA. " +
+          (pns ? ck(NB + "ERBB3" + TPM) + " of the " + chk[NB + "ERBB3" + TPM].n_lines + " neuroblastoma lines express ERBB3 and " + ck(NB + "SOX10" + TPM) + " SOX10; " +
+            ck(NS + "ERBB3" + TPM) + " of the " + chk[NS + "ERBB3" + TPM].n_lines + " nerve sheath tumour lines express ERBB3 and " + ck(NS + "SOX10" + TPM) + " SOX10: " +
+            "the lineage does not test ERBB3 in Schwann-lineage cells." : "")) + "</p>");
+
+      /* 9. reading: the report subsection; every number is a cell of the tables above (ERBB3, the Sec axis) */
+      function cellOf(tab, test) { return rows(tab, test)[0]; }
+      function a4(gene) { return cellOf(d.A, function (r) { return r.gene === gene && r.anchor === "SEC_AXIS"; }); }
+      function s4(gene, subset) { return cellOf(d.S, function (r) { return r.gene === gene && r.anchor === "SEC_AXIS" && r.subset === subset; }); }
+      function p4(member) { return cellOf(d.P, function (r) { return r.gene === "ERBB3" && r.anchor === "SEC_AXIS" && r.member === member; }); }
+      function d4(lines) { return cellOf(d.D, function (r) { return r.gene === "ERBB3" && r.drug === "GPX4I" && r.lines === lines; }); }
+      function kept(r) { return cellSpan([r.rho_given_emt, r.rho_given_epi, r.rho_given_mes, r.rho_given_programme, r.rho_given_members, r.rho_given_pc10]); }
+      function zOf(what, subset) { var r = chk["Sec axis, " + what + ": avana_only against " + subset + ", difference of Fisher z over its SE"]; return r ? r.value : ""; }
+      var e = a4("ERBB3"), c1 = a4("CDH1"), e1 = a4("ESRP1"), li = [];
+      var nP = members["ERBB3|cohort"] ? members["ERBB3|cohort"].length + " " : "";
+      if (e) li.push("Sec axis, all lines. ERBB3 mRNA: rho " + rd(e.rho) + " (rank " + esc(App.rankText(e.rank)) + (nExpr ? " of " + nExpr : "") + "). Adjusted for the EMT score, for its epithelial or its mesenchymal part, for the programme of ERBB3, " +
+        "for the " + nP + "programme genes as covariates or for 10 expression PCs, it keeps " + kept(e) + ". The unadjusted and the adjusted values are bounds: " +
+        "the EMT-adjusted value (" + rd(e.rho_given_emt) + ") is one estimate in that range, not a corrected value.");
+      if (c1 && e1) li.push("Under the same adjustments " + geneLink("CDH1") + " (rho " + rd(c1.rho) + ") is left with " + kept(c1) + " and " + geneLink("ESRP1") + " (rho " + rd(e1.rho) + ") with " + kept(e1) +
+        ". ERBB3 has an association with weaker dependency on the selenocysteine genes that these epithelial genes of the EMT score do not have once the state is adjusted for.");
+      if (e) li.push("ERBB3 accounts for the epithelial part of the EMT score (" + rd(e.rho_epi) + " alone, " + rd(e.rho_epi_given_gene) + " given ERBB3), not for the mesenchymal part (" +
+        rd(e.rho_mes) + " alone, " + rd(e.rho_mes_given_gene) + " given ERBB3): the stronger dependency of lines with mesenchymal genes is separate from ERBB3.");
+      var ca = s4("ERBB3", "carcinoma"), ot = s4("ERBB3", "other");
+      if (ca && ot) li.push("Carcinoma lineages (" + rd(ca.n_lines) + " lines): the programme of ERBB3 is epithelial (" + esc(names("ERBB3", "carcinoma", 4)) + "); ERBB3 keeps " + rd(ca.rho_given_gprogramme) +
+        " of " + rd(ca.rho) + " given it, the programme " + rd(ca.rho_gprogramme_given_gene) + " given ERBB3. Other lineages (" + rd(ot.n_lines) + " lines): ERBB3 is co-expressed with " +
+        esc(names("ERBB3", "other", EB_NAMES)) + ", not with epithelial genes (r with the EMT score " + rd(ot.r_gene_emt) + "), so the EMT adjustment changes little (" + rd(ot.rho_given_emt) + " of " + rd(ot.rho) +
+        "). Given the programme of those lines ERBB3 keeps " + rd(ot.rho_given_gprogramme) + " and the programme " + rd(ot.rho_gprogramme_given_gene) + " given ERBB3: not separable.");
+      var m1 = p4("SACK1H"), m2 = p4("IQANK1");
+      if (m1 && m2) li.push("Single co-expressed genes are not separable from ERBB3 either: given ERBB3, " + geneLink("SACK1H") + " and " + geneLink("IQANK1") + " keep " + rd(m1.rho_member_given_gene) + " and " +
+        rd(m2.rho_member_given_gene) + "; given them, ERBB3 keeps " + rd(m1.rho_gene_given_member) + " and " + rd(m2.rho_gene_given_member) + ".");
+      var av = s4("ERBB3", "avana_only"), both = s4("ERBB3", "ky_with_avana"), ky = s4("ERBB3", "ky_without_avana"), fa = s4("AIFM2", "avana_only"), fb = s4("AIFM2", "ky_with_avana");
+      if (av && both && ky && fa && fb) li.push("sgRNA library: rho " + rd(both.rho) + " in the " + rd(both.n_lines) + " lines screened with both libraries, " + rd(av.rho) + " in the " + rd(av.n_lines) +
+        " Avana-only lines (z " + rd(zOf("ERBB3", "ky_with_avana")) + "). The EMT score is weaker there too (" + rd(both.rho_emt) + " against " + rd(av.rho_emt) + "); AIFM2 is not (" + rd(fb.rho) + " against " + rd(fa.rho) +
+        "). The " + rd(ky.n_lines) + " KY-only lines: " + rd(ky.rho) + " (z " + rd(zOf("ERBB3", "ky_without_avana")) + "; few lines). Whether the lines or the screens differ is not identified.");
+      var dc = d4("with_crispr"), da = d4("rna_set"), dn = d4("without_crispr");
+      if (dc && da && dn) li.push("Drug response, GPX4 inhibitors, the " + rd(dc.n_lines) + " lines with both read-outs: rho " + rd(dc.rho) + ", " + rd(dc.rho_given_programme) + " given the programme; the Sec axis on the same lines: " +
+        rd(dc.sec_axis_rho) + " and " + rd(dc.sec_axis_rho_given_programme) + ". The two read-outs correlate at " + rd(dc.r_drug_sec_axis) + ". All " + rd(da.n_lines) + " CTRP lines: " + rd(da.rho) + "; the " + rd(dn.n_lines) +
+        " lines without a CRISPR screen: " + rd(dn.rho) + ". Same direction as the CRISPR screen, smaller: the drug data neither contradict the CRISPR result nor confirm it.");
+      li.push("Correlations over cell lines; no gene was perturbed. A perturbation is needed: ERBB3 knockdown, then RSL3 or ML210 with and without ferrostatin-1.");
+      h += sec("reading", "<ul>" + li.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul>" +
+        '<p class="cap">Report section 10, ERBB3 and the EMT adjustment (docs/report.md). The numbers are cells of ' +
+        [EB.anchors, EB.subsets, EB.prog, EB.drug, EB.checks].map(file).join(", ") + ": ERBB3 against the Sec axis, whatever the gene and target chosen above.</p>");
+      set(h);
+    });
+  };
+
+  /* ================= 8. About / data ================= */
   App.views.about = function (route, tok) {
     var files = [
-      ["data/tables/<name>.csv", "result tables, complete (targets, anchors, drug response, controls, MPNST / pNF, GJA1)"],
+      ["data/tables/<name>.csv", "result tables, complete (targets, anchors, drug response, controls, MPNST / pNF, GJA1, ERBB3)"],
       ["data/by_anchor/tolerance_expression/<ANCHOR>.csv", "both ends of one target: rho, ranks, p_fwer, rho with EMT / NRF2 removed (first 100 genes of each end and every gene with p_fwer < 0.05 in either estimator)"],
       ["data/by_anchor/tolerance_top/<ANCHOR>.csv", "the first 10 genes of each end, whatever their p_fwer, with the summary of their checks"],
       ["data/by_anchor/tolerance_checks/<ANCHOR>.csv", "those genes under each variant of the analysis and inside each lineage"],
@@ -1080,6 +1426,14 @@
       [GJ.rank, "every expressed mRNA against the same small-molecule and control sets"],
       [GJ.checks, "the mean rho of GJA1 under other strata and line subsets, matched gene sets, statins against knockout"],
       [GJ.prog, "the programme: the mRNAs most correlated with GJA1, and their correlation"],
+      [EB.anchors, "ERBB3, AIFM2, ESRP1 and CDH1 mRNA against the dependency on each target: rho and rank, adjusted for the EMT score, its two parts, the programme and 10 expression PCs; the state given the gene"],
+      [EB.subsets, "the same genes against the established targets inside subsets of the lines: sgRNA library, lineage group (with the programme defined in the group), CTRP, expression, thirds of the EMT score"],
+      [EB.drug, "the same genes against the drug variables, with the Sec axis on the same lines"],
+      [EB.cal, "every mRNA with a large negative rho against the Sec axis, each against its own programme"],
+      [EB.checks, "Avana-only lines against the KY subsets (z); ERBB3 inside the Peripheral Nervous System lines; counts"],
+      [EB.prog, "the programme genes of each gene one at a time, against the established targets"],
+      [EB.pgenes, "the programme genes of each gene, on the cohort and in each lineage group"],
+      [EB.psize, "the programme adjustment with programmes of other sizes"],
       ["data/datapackage.json", "index of every file: bytes, sha256, rows, source, definition of every column"],
       ["data/README.md", "the same dictionary, readable"],
       ["llms.txt", "entry file for an AI agent"]
@@ -1087,7 +1441,7 @@
     var h = "<h1>About / data</h1>" +
       "<p>DepMap Public 26Q3 CRISPR gene effect (Chronos) and expression for a ferroptosis gene set in conventional (2D) cell lines; " +
       "CTRP v2 response to RSL3, ML210, ML162 and erastin; expression of the targets and of the mRNAs at either end of each target (first 50 by rho; resistant end also every mRNA with p_fwer &lt; 0.05) in DepMap MPNST models and in the specimens of the pNF Cell Line Characterization data set; " +
-      "GJA1 mRNA against every gene dependency. " +
+      "GJA1 mRNA against every gene dependency; ERBB3 mRNA and the adjustment for the EMT score. " +
       "Methods and results: docs/report.md and README.md of the repository.</p>" +
       "<h2>Conventions</h2><ul>" +
       "<li>rho = Spearman within lineage (both variables centred on the lineage mean).</li>" +
@@ -1101,8 +1455,10 @@
       "rho, EMT + NRF2 removed and in the mRNA lookup; no row is hidden or grey because of its p_fwer.</li>" +
       "<li>GJA1: negative rho = GJA1 mRNA higher in the lines that depend less. The association is read as a property of the pooled screen format, not as tolerance and not as ferroptosis; " +
       "transfer through gap junctions is inferred, not tested (correlations only); the gene sets marked post hoc and the statin test were added after the tables were read. " + link("gja1", "", GJA1_VIEW) + ".</li>" +
+      "<li>ERBB3: negative rho = ERBB3 mRNA higher in the lines that depend less. Given = adjusted for (regressed out of the mRNA and of the dependency). The unadjusted rho and the rho adjusted for the EMT score " +
+      "or for the programme are bounds, not a corrected value; correlations only, no perturbation. " + link("erbb3", "", ERBB3_VIEW) + ".</li>" +
       "<li>Cell text is printed as it is in the CSV file, except: the smallest p_fwer (9.999e-05) is shown as &lt;= 1e-4, a fraction of lines as a percentage (the decimal point moved, not rounded), " +
-      "and a rank that a GJA1 table writes with a decimal (10.0) as 10. " +
+      "and a rank that a GJA1 table writes with a decimal (10.0) as 10 (the same in the ERBB3 tables). " +
       "Gene effect per line is the cell of data/effect.csv (4 decimals); other tables hold the same values with 4 significant digits.</li></ul>" +
       "<h2>Caveats</h2><ul>" +
       "<li>Correlation over cell lines; no gene was tested by perturbation. Lists are ordered by rho; a difference between neighbouring ranks is not a result.</li>" +

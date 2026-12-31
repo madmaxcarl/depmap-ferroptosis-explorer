@@ -336,7 +336,44 @@
   }));
 
   S.push({
-    tag: "Step 7", name: "all mRNAs", title: "Repeat for every expressed gene, then sort",
+    tag: "Step 7", name: "four genes", title: "Four genes from the same tolerance end",
+    body: "<p>Nothing about the method is particular to AIFM2. Every one of the 15,548 mRNAs is put through the same two rank columns against GPX4, and these are the four that come out nearest the top.</p>" +
+      "<p>In each panel the horizontal axis is how much a line depends on GPX4 and the vertical axis is that gene\u2019s mRNA, both ranked within lineage. Each panel is square, so the tilt of the line <b>is</b> the rho. SCD and ERBB3 sit at ranks 4 and 7, beside the known one.</p>",
+    facts: function () {
+      return M.reg.map(function (g) {
+        return [g.gene + ", rank " + g.rank, (g.rho > 0 ? "+" : "\u2212") + Math.abs(g.rho).toFixed(2)];
+      });
+    },
+    draw: function (t) {
+      var p = pad(), n = M.reg.length, gap = Math.max(14, W * 0.025);
+      var side = Math.min((W - p.l - p.r - gap * (n - 1)) / n, H - p.t - p.b - 76);
+      var ox = (W - (side * n + gap * (n - 1))) / 2, oy = p.t + Math.max(0, (H - p.t - p.b - 76 - side) / 2) + 26;
+      for (var k = 0; k < n; k++) {
+        var g = M.reg[k], bx = ox + k * (side + gap);
+        var grow = ph(t, 0.04 + k * 0.06, 0.40 + k * 0.06), fit = ph(t, 0.52 + k * 0.06, 0.74 + k * 0.06);
+        seg(bx, oy, bx + side, oy, P.line, 1); seg(bx, oy + side, bx + side, oy + side, P.line, 1);
+        seg(bx, oy, bx, oy + side, P.line, 1); seg(bx + side, oy, bx + side, oy + side, P.line, 1);
+        for (var i = 0; i < g.pts.length; i++) {
+          var u = cl(grow * (g.pts.length + 6) - i * 0.2);
+          if (u <= 0) continue;
+          dot(bx + 7 + g.pts[i][0] * (side - 14), oy + side - 7 - g.pts[i][1] * (side - 14), dr(), P.res, 0.45 * u);
+        }
+        if (fit > 0.02) {                       /* square panel, so the drawn slope is the rho itself */
+          var half = (side - 14) / 2, cx = bx + side / 2, cy = oy + side / 2;
+          seg(cx - half * fit, cy + g.rho * half * fit, cx + half * fit, cy - g.rho * half * fit, P.res, 2.4, null, fit);
+          txt((g.rho > 0 ? "+" : "\u2212") + Math.abs(g.rho).toFixed(2), bx + side - 8, oy + side - 10,
+            { size: fs(12), align: "right", mono: true, color: P.fg, alpha: fit });
+        }
+        txt("#" + g.rank, bx + 8, oy - 8, { size: fs(11), color: P.dim });
+        txt(g.gene, bx + side / 2, oy + side + 20, { size: fs(12.5), weight: 600, align: "center", color: P.res });
+      }
+      txt("x: dependency on GPX4", ox, oy + side + 44, { size: fs(10.5), color: P.dim });
+      txt("y: the gene\u2019s mRNA", ox + side * n + gap * (n - 1), oy + side + 44, { size: fs(10.5), align: "right", color: P.dim });
+    }
+  });
+
+  S.push({
+    tag: "Step 8", name: "all mRNAs", title: "Repeat for every expressed gene, then sort",
     body: "<p>The same correlation is computed for all <b>15,548</b> mRNAs expressed in at least 5% of lines. Most land near zero; sorting them puts the two ends at the edges.</p>" +
       "<p>To say which edge is more than chance, the dependency column is shuffled within lineage 10,000 times and the largest rho anywhere in the genome is kept each time. For GPX4 that null reaches <b>0.136</b> in 95% of shuffles, so the genes beyond it are the ones the tables count: <b>73 at the resistant end, 147 at the sensitive end</b>. Each end is listed by rho; p_fwer is a column, not a filter.</p>",
     facts: function () { return [["Genes tested", n0(M.n_expressed) + " expressed"], ["Shuffles", "10,000, within lineage"], ["Null reaches", "|rho| = " + M.gpx4.null_max_q95.toFixed(3)], ["Beyond it", M.gpx4.n_res + " resistant, " + M.gpx4.n_sen + " sensitive"]]; },
@@ -381,7 +418,7 @@
   });
 
   S.push({
-    tag: "Step 8", name: "58 targets", title: "Every target gets the same run",
+    tag: "Step 9", name: "58 anchors", title: "Every target gets the same run",
     body: "<p>Steps 3 to 7 are repeated for all 58 anchors. Each gets its own two lists, its own shuffle null and a label saying whether losing it is ferroptosis at all, so a gene at the resistant end of SOX10 is not read as a ferroptosis suppressor.</p>" +
       "<p>The listed genes are then recomputed under 23 variants: other strata, line subsets by library, growth pattern, medium and RNA-seq protocol, and covariates. A gene that keeps its sign and its significance in every variant with at least 500 lines is marked as holding throughout.</p>",
     facts: function () {

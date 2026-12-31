@@ -36,7 +36,7 @@
     }
     App.keep = same;
     var fn = App.views[r.view];
-    var vt = { gja1: "GJA1 - ", methods: "Methods - " };
+    var vt = { gja1: "GJA1 - ", erbb3: "ERBB3 - ", methods: "Methods - " };
     document.title = (fn && r.arg ? r.arg + " - " : fn ? (vt[r.view] || "") : "Not available - ") + TITLE;
     if (!fn) {
       restoring = false;
@@ -202,6 +202,7 @@
     if (d.anchors) d.anchors.objs.forEach(function (a) { seen[a.anchor] = 1; add(a.anchor, "target, loss is ferroptosis: " + a.loss_is_ferroptosis, "target", a.anchor, a.kind === "composite" ? a.members : ""); });
     if (d.rank) d.rank.objs.forEach(function (g) { if (!seen[g.gene]) add(g.gene, "gene-set gene, not a selective dependency", "target", g.gene); });
     add("GJA1 view", "GJA1 mRNA against every gene dependency", "gja1", "", "GJA1 CONNEXIN");
+    add("ERBB3 view", "ERBB3 mRNA and the adjustment for the EMT score", "erbb3", "", "ERBB3 HER3 EMT");
     if (d.lines) d.lines.objs.forEach(function (l) { stripped[l.ModelID] = l.StrippedCellLineName; });
     /* a screened MPNST model is also a cohort line: listed once, found by either name */
     if (d.samples) d.samples.objs.forEach(function (s) { sample[s.id] = 1; add(s.line, groupOf(s), "line", s.id, s.id + (stripped[s.id] ? " " + stripped[s.id] : "")); });
@@ -224,8 +225,8 @@
     if (idx) return idx;
     idx = App.need({ genes: "data/genes.json", lines: "data/lines.csv", anchors: "data/tables/tolerance_anchors.csv",
       rank: "data/tables/gene_ranking.csv", samples: "data/tables/pnf_mpnst_samples.csv" }).then(App.searchItems);
-    /* without a data file only the view entry is there: the next search asks again */
-    idx.then(function (items) { if (items.length < 2) idx = null; });
+    /* without a data file only the two view entries are there: the next search asks again */
+    idx.then(function (items) { if (items.length < 3) idx = null; });
     return idx;
   }
   function groupOf(s) {
