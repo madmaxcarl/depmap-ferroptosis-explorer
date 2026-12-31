@@ -156,7 +156,7 @@
       }
       /* the two tables sit in the middle of what is left over */
       var oy = p.t + head - 6 + Math.max(0, avail - chh * (two ? ls.length : ls.length * 2)) / 2;
-      table(p.l, oy, M.patch.effect, 0.1, -2, P.val, "CRISPR gene effect", "more negative = the line needs the gene", ph(t, 0.02, 0.5));
+      table(p.l, oy, M.patch.effect, 0.1, -2, P.val, "CRISPR gene effect", "more negative = knockout costs more viability", ph(t, 0.02, 0.5));
       table(two ? p.l + tw + 40 : p.l, two ? oy : oy + ls.length * chh + head + 14, M.patch.expr, 0, 7, P.hl, "mRNA", "log2(TPM+1), the same lines", ph(t, 0.3, 0.82));
       txt("12 of " + n0(M.n_cohort) + " lines x 10 of the genes, as they are in the files", p.l, H - 12, { size: fs(11), color: P.dim, alpha: ph(t, 0.86, 1) });
     }
